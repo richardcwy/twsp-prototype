@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RQO 平台介面設計方案</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}
+body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171C}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:16px;height:56px;padding:0 20px;background:#14171C;color:#fff;border-bottom:1px solid #000;overflow-x:auto}
+.top b{white-space:nowrap;font-size:15px}
+.top nav{display:flex;gap:4px}
+.top nav a{display:flex;flex-direction:column;justify-content:center;white-space:nowrap;color:#C9CED8;text-decoration:none;font-size:13px;padding:4px 10px;border-radius:8px;line-height:1.25}
+.top nav a span{font-size:10.5px;color:#9AA1AD}
+.top nav a:hover,.top nav a.on{background:#2B303A;color:#fff}
+.screen{display:none}.screen.on{display:block}
+@media (max-width:720px){.screen nav[aria-label="主選單"]{max-width:none!important;flex:1 1 100%!important;flex-direction:row!important;justify-content:space-around;padding:6px 0!important;border-right:0!important;border-bottom:1px solid #E3E6EB}.screen nav[aria-label="主選單"]>div:first-child{display:none!important}.screen main{padding:20px 16px 40px!important}.note{display:none}}
+.note{font-size:12px;color:#9AA1AD;white-space:nowrap;margin-left:auto}
+#s-main{margin:0;background:#F5F6F8}
+#s-main a{color:#2A4FD7;text-decoration:none}
+#s-main a:hover{color:#1D3BA8}
+#s-main .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-main .nav:hover{background:#ECEEF2;color:#14171C}
+#s-main .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-main .btn{font:inherit;font-size:13px;border-radius:8px;padding:0 14px;height:36px;cursor:pointer}
+#s-catalog{margin:0;background:#F5F6F8}
+#s-catalog a{color:#2A4FD7;text-decoration:none}
+#s-catalog a:hover{color:#1D3BA8}
+#s-catalog .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-catalog .nav:hover{background:#ECEEF2;color:#14171C}
+#s-catalog .svc{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:18px;color:#14171C}
+#s-catalog .svc:hover{border-color:#2A4FD7;color:#14171C}
+#s-catalog .chip{font-size:12px;border-radius:6px;padding:2px 8px;white-space:nowrap}
+#s-catalog .f{display:flex;align-items:center;gap:8px;font-size:14px;padding:6px 0}
+#s-servicedetail{margin:0;background:#F5F6F8}
+#s-servicedetail a{color:#2A4FD7;text-decoration:none}
+#s-servicedetail a:hover{color:#1D3BA8}
+#s-servicedetail .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-servicedetail .nav:hover{background:#ECEEF2;color:#14171C}
+#s-servicedetail .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-servicedetail .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
+#s-servicedetail .row{display:flex;gap:12px;padding:12px 0;border-top:1px solid #EEF0F3;font-size:14px;line-height:1.55}
+#s-approval{margin:0;background:#F5F6F8}
+#s-approval a{color:#2A4FD7;text-decoration:none}
+#s-approval a:hover{color:#1D3BA8}
+#s-approval .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-approval .nav:hover{background:#ECEEF2;color:#14171C}
+#s-approval .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-approval .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
+#s-approval .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;border:1px solid #E3E6EB;border-radius:10px}
+#s-approval .t th,#s-approval .t td{padding:10px 12px;border-bottom:1px solid #EEF0F3;text-align:left}
+#s-approval .t tbody tr:last-child td,#s-approval .t tbody tr:last-child th{border-bottom:0}
+#s-approval .t thead th{background:#F7F8FA;font-weight:600;font-size:13px;color:#3F4654}
+#s-approval .t tfoot td{border-top:1px solid #E3E6EB;border-bottom:0;font-weight:600}
+#s-fo{margin:0}
+#s-fo a{color:#2A4FD7;text-decoration:none}
+#s-fo .big{display:flex;flex-direction:column;justify-content:space-between;height:104px;border-radius:16px;padding:14px;box-sizing:border-box;font-size:18px;font-weight:700;color:#14171C}
+#s-fo .tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;color:#5B6270;padding-top:8px}
+#s-rd{margin:0;background:#F5F6F8}
+#s-rd a{color:#2A4FD7;text-decoration:none}
+#s-rd a:hover{color:#1D3BA8}
+#s-rd .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-rd .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:20px}
+#s-rd .li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid #EEF0F3;font-size:14px;flex-wrap:wrap}
+#s-rd .mono{font-family:'JetBrains Mono',monospace;font-size:13px}
+#s-hr{margin:0;background:#F5F6F8}
+#s-hr a{color:#2A4FD7;text-decoration:none}
+#s-hr a:hover{color:#1D3BA8}
+#s-hr .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-hr .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:20px}
+#s-hr .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px}
+#s-hr .t th,#s-hr .t td{padding:12px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:top}
+#s-hr .t thead th{font-size:13px;color:#3F4654;font-weight:600;background:#F7F8FA}
+#s-hr .t tbody tr:last-child td,#s-hr .t tbody tr:last-child th{border-bottom:0}
+#s-itconsole{margin:0;background:#F5F6F8}
+#s-itconsole a{color:#2A4FD7;text-decoration:none}
+#s-itconsole a:hover{color:#1D3BA8}
+#s-itconsole .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:20px}
+#s-itconsole .step{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:8px;font-size:14px;color:#3F4654}
+#s-itconsole .ck{display:flex;gap:12px;padding:12px 0;border-top:1px solid #EEF0F3;font-size:14px;line-height:1.55}
+#s-itconsole .mono{font-family:'JetBrains Mono',monospace;font-size:13px}
+#s-reference{margin:0;background:#fff}
+#s-reference .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;line-height:1.55;border:1px solid #E3E6EB;border-radius:12px}
+#s-reference .t th,#s-reference .t td{padding:12px 14px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:top}
+#s-reference .t thead th{background:#F7F8FA;font-size:13px;color:#3F4654;font-weight:600}
+#s-reference .t tbody tr:last-child td,#s-reference .t tbody tr:last-child th{border-bottom:0}
+</style>
+</head>
+<body>
+<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-main"><span>辦公室同仁</span>首頁工作台</a><a href="#s-catalog"><span>辦公室同仁</span>服務目錄</a><a href="#s-servicedetail"><span>辦公室同仁</span>服務詳情與授權</a><a href="#s-approval"><span>辦公室同仁</span>簽核詳情</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-reference"><span>設計說明</span>參考對照</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<section class="screen" id="s-main" aria-label="首頁工作台">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
+<a class="nav" href="#s-main" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
+<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
+<a class="nav" href="#s-catalog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>訊息</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
+<header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<label style="flex: 1 1 420px; max-width: 640px; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #D5D9E0; border-radius: 10px; height: 44px; padding: 0 14px; box-sizing: border-box">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6270" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+<span style="position: absolute; left: -9999px">搜尋或提問</span>
+<input type="text" placeholder="搜尋服務、文件、同事，或直接問 RQO 助理" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent; color: #14171C">
+<span style="font-size: 12px; color: #5B6270; border: 1px solid #D5D9E0; border-radius: 6px; padding: 2px 6px">Ctrl K</span>
+</label>
+<div style="display: flex; align-items: center; gap: 12px">
+<button class="btn" aria-label="通知，3 則未讀" style="background: #fff; border: 1px solid #E3E6EB; width: 40px; padding: 0; position: relative"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="1.8" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span style="position: absolute; top: 6px; right: 7px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span></button>
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 36px; height: 36px; border-radius: 18px; background: #DCE3FB; color: #2A4FD7; font-weight: 600; display: flex; align-items: center; justify-content: center">明</div><div style="font-size: 13px; line-height: 1.35"><div style="font-weight: 600">王小明</div><div style="color: #5B6270">財務部 · 新竹</div></div></div>
+</div>
+</header>
+
+<section style="margin-top: 28px">
+<h1 style="margin: 0; font-size: 26px; font-weight: 700">早安，小明</h1>
+<p style="margin: 6px 0 0; color: #5B6270; font-size: 14px">今天有 4 件待辦，其中 1 件今天到期。所有服務的待辦與通知都集中在這裡，不必再一個一個系統登入。</p>
+</section>
+
+<div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 20px; align-items: start">
+
+<section class="card" style="padding: 20px; grid-column: span 2" aria-labelledby="todo-h">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+<h2 id="todo-h" style="margin: 0; font-size: 17px">統一待辦</h2>
+<div style="display: flex; gap: 6px; font-size: 13px"><span style="background: #14171C; color: #fff; border-radius: 999px; padding: 5px 12px">全部 4</span><span style="background: #F0F2F5; border-radius: 999px; padding: 5px 12px">待我簽核 2</span><span style="background: #F0F2F5; border-radius: 999px; padding: 5px 12px">我發起的 3</span></div>
+</div>
+<div style="margin-top: 14px; display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 14px 0; border-top: 1px solid #EEF0F3">
+<div style="flex: 1 1 320px; min-width: 0"><div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><span style="font-size: 12px; color: #B45309; background: #FEF3E2; border-radius: 6px; padding: 2px 8px; font-weight: 500">今天到期</span><span style="font-size: 12px; color: #5B6270">來自 採購系統</span></div><div style="font-weight: 600; font-size: 15px; margin-top: 6px">採購單 PO-2026-1184：筆電 12 台，NT$ 486,000</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">申請人 陳怡君 · 資訊處 · 第 2 關，共 3 關</div></div>
+<div style="display: flex; gap: 8px"><a class="btn" href="#s-approval" style="display: inline-flex; align-items: center; border: 1px solid #D5D9E0; color: #14171C; background: #fff">查看</a><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">同意</button></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 14px 0; border-top: 1px solid #EEF0F3">
+<div style="flex: 1 1 320px; min-width: 0"><div style="display: flex; gap: 8px; align-items: center"><span style="font-size: 12px; color: #5B6270">來自 假勤系統</span></div><div style="font-weight: 600; font-size: 15px; margin-top: 6px">林志豪 特休 12/23–12/24（2 天）</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">代理人 黃美玲 已確認 · 你是直屬主管</div></div>
+<div style="display: flex; gap: 8px"><button class="btn" style="border: 1px solid #D5D9E0; background: #fff">退回</button><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">同意</button></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 14px 0; border-top: 1px solid #EEF0F3">
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-size: 12px; color: #5B6270">來自 學習平台</div><div style="font-weight: 600; font-size: 15px; margin-top: 6px">年度資安教育訓練（40 分鐘）</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">12/31 前完成</div></div>
+<a class="btn" href="#" style="display: inline-flex; align-items: center; border: 1px solid #D5D9E0; color: #14171C; background: #fff">開始</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 14px 0 0; border-top: 1px solid #EEF0F3">
+<div style="flex: 1 1 320px; min-width: 0"><div style="font-size: 12px; color: #5B6270">我發起的 · 來自 報帳系統</div><div style="font-weight: 600; font-size: 15px; margin-top: 6px">11 月差旅報帳 NT$ 8,420</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">目前在 會計 張雅婷 · 已等待 1 天</div></div>
+<a class="btn" href="#" style="display: inline-flex; align-items: center; color: #2A4FD7">追蹤進度</a>
+</div>
+</div>
+</section>
+
+<section class="card" style="padding: 20px" aria-labelledby="ai-h">
+<h2 id="ai-h" style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>RQO 助理</h2>
+<p style="margin: 8px 0 14px; font-size: 13px; color: #5B6270; line-height: 1.6">助理只能看到你本來就看得到的資料，做的每件事都會留下紀錄。</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<button class="btn" style="text-align: left; height: auto; padding: 10px 12px; background: #F5F7FF; border: 1px solid #DCE3FB; line-height: 1.5">幫我整理今天要簽的單，哪些金額超過我的權限？</button>
+<button class="btn" style="text-align: left; height: auto; padding: 10px 12px; background: #F5F7FF; border: 1px solid #DCE3FB; line-height: 1.5">下週二下午訂一間 6 人會議室</button>
+<button class="btn" style="text-align: left; height: auto; padding: 10px 12px; background: #F5F7FF; border: 1px solid #DCE3FB; line-height: 1.5">差旅報帳要附哪些單據？</button>
+</div>
+</section>
+
+<section class="card" style="padding: 20px" aria-labelledby="fav-h">
+<div style="display: flex; justify-content: space-between; align-items: center"><h2 id="fav-h" style="margin: 0; font-size: 17px">常用服務</h2><a href="#s-catalog" style="font-size: 13px">全部服務</a></div>
+<div style="margin-top: 14px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #E8F5EC; color: #15803D; display: flex; align-items: center; justify-content: center; font-weight: 700">假</span>請假</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #FEF3E2; color: #B45309; display: flex; align-items: center; justify-content: center; font-weight: 700">帳</span>報帳</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #EEF2FF; color: #2A4FD7; display: flex; align-items: center; justify-content: center; font-weight: 700">購</span>採購申請</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #F3EEFE; color: #6D3FD4; display: flex; align-items: center; justify-content: center; font-weight: 700">會</span>會議室</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #E6F4F6; color: #0E7490; display: flex; align-items: center; justify-content: center; font-weight: 700">修</span>IT 報修</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #F0F2F5; color: #14171C; display: flex; align-items: center; justify-content: center; font-weight: 700">薪</span>薪資單</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #FCEDF2; color: #BE185D; display: flex; align-items: center; justify-content: center; font-weight: 700">訪</span>訪客登記</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #E8F5EC; color: #15803D; display: flex; align-items: center; justify-content: center; font-weight: 700">差</span>差旅</a>
+</div>
+</section>
+
+<section class="card" style="padding: 20px" aria-labelledby="news-h">
+<h2 id="news-h" style="margin: 0; font-size: 17px">公告</h2>
+<div style="margin-top: 10px">
+<a href="#" style="display: block; padding: 12px 0; border-bottom: 1px solid #EEF0F3; color: #14171C"><div style="display: flex; gap: 8px; align-items: center"><span style="font-size: 12px; color: #fff; background: #C2410C; border-radius: 6px; padding: 2px 8px">須確認已讀</span><span style="font-size: 12px; color: #5B6270">資安處 · 12/18</span></div><div style="font-weight: 600; font-size: 14px; margin-top: 6px">1/1 起所有服務改用公司帳號單一登入</div></a>
+<a href="#" style="display: block; padding: 12px 0; border-bottom: 1px solid #EEF0F3; color: #14171C"><div style="font-size: 12px; color: #5B6270">人資處 · 12/16</div><div style="font-weight: 600; font-size: 14px; margin-top: 6px">2027 年度行事曆與補班日</div></a>
+<a href="#" style="display: block; padding: 12px 0 0; color: #14171C"><div style="font-size: 12px; color: #5B6270">財務部 · 12/12</div><div style="font-weight: 600; font-size: 14px; margin-top: 6px">年底關帳：報帳截止 12/27</div></a>
+</div>
+</section>
+
+<section class="card" style="padding: 20px" aria-labelledby="act-h">
+<h2 id="act-h" style="margin: 0; font-size: 17px">動態</h2>
+<div style="margin-top: 10px; font-size: 13px; line-height: 1.55">
+<div style="padding: 10px 0; border-bottom: 1px solid #EEF0F3"><b>IT 報修</b> 你的工單 #55102 已結案 <span style="color: #5B6270">· 10 分鐘前</span></div>
+<div style="padding: 10px 0; border-bottom: 1px solid #EEF0F3"><b>文件</b> 李佩珊 在「Q4 預算」提到你 <span style="color: #5B6270">· 1 小時前</span></div>
+<div style="padding: 10px 0 0"><b>會議室</b> 明天 10:00 新竹 A3-12 預約成功 <span style="color: #5B6270">· 昨天</span></div>
+</div>
+</section>
+
+</div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-catalog" aria-label="服務目錄">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
+<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
+<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
+<a class="nav" href="#s-catalog" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>訊息</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
+<h1 style="margin: 0; font-size: 26px">服務目錄</h1>
+<p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">公司所有內部服務都在這裡登錄。先找有沒有現成的，再決定要不要自己做。等級標示服務整合到什麼程度：L1 已登錄、L2 已整合、L3 已認證。</p>
+
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+<label style="flex: 1 1 360px; max-width: 560px; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #D5D9E0; border-radius: 10px; height: 44px; padding: 0 14px; box-sizing: border-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6270" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="text" aria-label="搜尋服務" placeholder="搜尋服務名稱、用途或負責團隊" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent"></label>
+<div style="display: flex; gap: 6px; flex-wrap: wrap; font-size: 13px"><span style="background: #14171C; color: #fff; border-radius: 999px; padding: 7px 14px">全部 186</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">我可以使用 142</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">AI agent 23</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">最近新增</span></div>
+</div>
+
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<aside aria-label="篩選" style="flex: 1 1 200px; max-width: 220px; font-size: 14px">
+<div style="font-weight: 600; font-size: 13px; color: #5B6270; margin-bottom: 6px">適用客群</div>
+<label class="f"><input type="checkbox" checked> 辦公室同仁</label>
+<label class="f"><input type="checkbox"> 工廠作業人員 FO</label>
+<label class="f"><input type="checkbox"> 研發 RD</label>
+<label class="f"><input type="checkbox"> 人資 HR</label>
+<label class="f"><input type="checkbox"> 資訊 IT</label>
+<div style="font-weight: 600; font-size: 13px; color: #5B6270; margin: 18px 0 6px">類別</div>
+<label class="f"><input type="checkbox"> 假勤與人事</label>
+<label class="f"><input type="checkbox"> 財務與採購</label>
+<label class="f"><input type="checkbox"> 行政與總務</label>
+<label class="f"><input type="checkbox"> 生產與品質</label>
+<label class="f"><input type="checkbox"> 開發工具</label>
+<div style="font-weight: 600; font-size: 13px; color: #5B6270; margin: 18px 0 6px">整合等級</div>
+<label class="f"><input type="checkbox"> L3 已認證</label>
+<label class="f"><input type="checkbox"> L2 已整合</label>
+<label class="f"><input type="checkbox"> L1 只有登錄</label>
+</aside>
+
+<div style="flex: 999 1 560px; min-width: 0">
+<div style="background: #EEF2FF; border: 1px solid #DCE3FB; border-radius: 12px; padding: 16px 18px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center">
+<div style="min-width: 0; flex: 1 1 380px"><div style="font-weight: 600">財務部常用</div><div style="font-size: 13px; color: #3F4654; margin-top: 4px">依你的部門與角色推薦。推薦只看你本來就有權使用的服務。</div></div>
+<a href="#" style="font-size: 13px">管理推薦設定</a>
+</div>
+
+<div style="margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px">
+
+<a class="svc" href="#s-servicedetail">
+<div style="display: flex; gap: 12px; align-items: center"><span style="width: 44px; height: 44px; border-radius: 10px; background: #EEF2FF; color: #2A4FD7; display: flex; align-items: center; justify-content: center; font-weight: 700">購</span><div style="min-width: 0"><div style="font-weight: 600">採購申請</div><div style="font-size: 12px; color: #5B6270">採購處 · 供應鏈系統組</div></div></div>
+<div style="font-size: 13px; color: #3F4654; line-height: 1.55">請購、比價、下單一條龍，簽核關卡依金額自動決定。</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip" style="background: #E8F5EC; color: #15803D">L3 已認證</span><span class="chip" style="background: #F0F2F5; color: #3F4654">機密</span><span class="chip" style="background: #F0F2F5; color: #3F4654">辦公室同仁</span></div>
+</a>
+
+<a class="svc" href="#">
+<div style="display: flex; gap: 12px; align-items: center"><span style="width: 44px; height: 44px; border-radius: 10px; background: #FEF3E2; color: #B45309; display: flex; align-items: center; justify-content: center; font-weight: 700">帳</span><div style="min-width: 0"><div style="font-weight: 600">費用報帳</div><div style="font-size: 12px; color: #5B6270">財務部 · 會計系統組</div></div></div>
+<div style="font-size: 13px; color: #3F4654; line-height: 1.55">拍照上傳單據，自動辨識金額與發票號碼。</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip" style="background: #E8F5EC; color: #15803D">L3 已認證</span><span class="chip" style="background: #F0F2F5; color: #3F4654">機密</span><span class="chip" style="background: #F0F2F5; color: #3F4654">全員</span></div>
+</a>
+
+<a class="svc" href="#">
+<div style="display: flex; gap: 12px; align-items: center"><span style="width: 44px; height: 44px; border-radius: 10px; background: #F3EEFE; color: #6D3FD4; display: flex; align-items: center; justify-content: center; font-weight: 700">合</span><div style="min-width: 0"><div style="font-weight: 600">合約審閱助理</div><div style="font-size: 12px; color: #5B6270">法務處 · AI agent</div></div></div>
+<div style="font-size: 13px; color: #3F4654; line-height: 1.55">比對公司範本，標出風險條款。以你的身分執行，看不到你沒權限的合約。</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip" style="background: #EEF2FF; color: #2A4FD7">L2 已整合</span><span class="chip" style="background: #F3EEFE; color: #6D3FD4">AI agent</span><span class="chip" style="background: #F0F2F5; color: #3F4654">極機密</span></div>
+</a>
+
+<a class="svc" href="#">
+<div style="display: flex; gap: 12px; align-items: center"><span style="width: 44px; height: 44px; border-radius: 10px; background: #F3EEFE; color: #6D3FD4; display: flex; align-items: center; justify-content: center; font-weight: 700">會</span><div style="min-width: 0"><div style="font-weight: 600">會議室與座位</div><div style="font-size: 12px; color: #5B6270">總務處 · 行政系統組</div></div></div>
+<div style="font-size: 13px; color: #3F4654; line-height: 1.55">查空檔、預約、現場掃碼簽到，未簽到 15 分鐘自動釋放。</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip" style="background: #EEF2FF; color: #2A4FD7">L2 已整合</span><span class="chip" style="background: #F0F2F5; color: #3F4654">一般</span><span class="chip" style="background: #F0F2F5; color: #3F4654">全員</span></div>
+</a>
+
+<a class="svc" href="#">
+<div style="display: flex; gap: 12px; align-items: center"><span style="width: 44px; height: 44px; border-radius: 10px; background: #E6F4F6; color: #0E7490; display: flex; align-items: center; justify-content: center; font-weight: 700">修</span><div style="min-width: 0"><div style="font-weight: 600">IT 報修</div><div style="font-size: 12px; color: #5B6270">資訊處 · 服務台</div></div></div>
+<div style="font-size: 13px; color: #3F4654; line-height: 1.55">電腦、帳號、網路問題開單，可直接和服務台對話。</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip" style="background: #E8F5EC; color: #15803D">L3 已認證</span><span class="chip" style="background: #F0F2F5; color: #3F4654">一般</span><span class="chip" style="background: #F0F2F5; color: #3F4654">全員</span></div>
+</a>
+
+<a class="svc" href="#">
+<div style="display: flex; gap: 12px; align-items: center"><span style="width: 44px; height: 44px; border-radius: 10px; background: #F0F2F5; color: #14171C; display: flex; align-items: center; justify-content: center; font-weight: 700">庫</span><div style="min-width: 0"><div style="font-weight: 600">舊版庫存查詢</div><div style="font-size: 12px; color: #5B6270">物流處 · 2014 年系統</div></div></div>
+<div style="font-size: 13px; color: #3F4654; line-height: 1.55">需另外登入，不會出現在統一待辦。新版排定 2027 Q2 上線。</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip" style="background: #F0F2F5; color: #5B6270; border: 1px dashed #C4C9D2">L1 只有登錄</span><span class="chip" style="background: #F0F2F5; color: #3F4654">機密</span></div>
+</a>
+
+</div>
+</div>
+</div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-servicedetail" aria-label="服務詳情與授權">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
+<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
+<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
+<a class="nav" href="#s-catalog" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>訊息</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
+<a href="#s-catalog" style="font-size: 13px">← 服務目錄</a>
+<header style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
+<div style="display: flex; gap: 16px; align-items: center; min-width: 0">
+<span style="width: 64px; height: 64px; border-radius: 14px; background: #EEF2FF; color: #2A4FD7; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 24px">購</span>
+<div style="min-width: 0"><h1 style="margin: 0; font-size: 26px">採購申請</h1><div style="font-size: 14px; color: #5B6270; margin-top: 4px">負責團隊 採購處 供應鏈系統組 · 維護者 周建宏</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; font-size: 12px"><span style="background: #E8F5EC; color: #15803D; border-radius: 6px; padding: 2px 8px">L3 已認證</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">資料分級：機密</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">v4.2 · 12/02 更新</span></div></div>
+</div>
+<div style="display: flex; gap: 10px"><a class="btn" href="#" style="display: inline-flex; align-items: center; border: 1px solid #D5D9E0; color: #14171C; background: #fff">聯絡負責團隊</a><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">開始使用</button></div>
+</header>
+
+<div role="tablist" aria-label="服務資訊" style="margin-top: 24px; display: flex; gap: 24px; border-bottom: 1px solid #E3E6EB; font-size: 14px">
+<button role="tab" aria-selected="false" style="font: inherit; background: none; border: 0; padding: 10px 0; color: #5B6270; cursor: pointer">概覽</button>
+<button role="tab" aria-selected="true" style="font: inherit; background: none; border: 0; border-bottom: 2px solid #2A4FD7; padding: 10px 0; color: #14171C; font-weight: 600; cursor: pointer">權限與資料</button>
+<button role="tab" aria-selected="false" style="font: inherit; background: none; border: 0; padding: 10px 0; color: #5B6270; cursor: pointer">服務水準</button>
+<button role="tab" aria-selected="false" style="font: inherit; background: none; border: 0; padding: 10px 0; color: #5B6270; cursor: pointer">版本紀錄</button>
+</div>
+
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<section class="card" style="flex: 999 1 520px; min-width: 0; padding: 22px" aria-labelledby="perm-h">
+<h2 id="perm-h" style="margin: 0; font-size: 18px">這個服務會用到哪些權限</h2>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">分成三種：代表你做事、以服務自己的身分做事、只限某一個範圍。你只需要同意第一種，另外兩種由管理員或範圍負責人核准。</p>
+
+<h3 style="margin: 22px 0 4px; font-size: 15px; display: flex; gap: 8px; align-items: center"><span style="width: 24px; height: 24px; border-radius: 12px; background: #EEF2FF; color: #2A4FD7; font-size: 13px; display: inline-flex; align-items: center; justify-content: center">1</span>代表你做事（需要你同意）</h3>
+<div class="row"><span style="flex: 0 0 22px; color: #15803D">✓</span><div>讀取你的姓名、部門與直屬主管，用來決定簽核關卡</div></div>
+<div class="row"><span style="flex: 0 0 22px; color: #15803D">✓</span><div>在你的統一待辦建立項目、發通知給你</div></div>
+<div class="row"><span style="flex: 0 0 22px; color: #15803D">✓</span><div>以你的名義送出你按下「送出」的請購單</div></div>
+
+<h3 style="margin: 22px 0 4px; font-size: 15px; display: flex; gap: 8px; align-items: center"><span style="width: 24px; height: 24px; border-radius: 12px; background: #F0F2F5; font-size: 13px; display: inline-flex; align-items: center; justify-content: center">2</span>以服務自己的身分（管理員已核准）</h3>
+<div class="row"><span style="flex: 0 0 22px; color: #5B6270">•</span><div>讀取全公司部門樹與主管關係 <span style="color: #5B6270">· 資安處 核准於 2026/09/03</span></div></div>
+<div class="row"><span style="flex: 0 0 22px; color: #5B6270">•</span><div>寫入 ERP 採購模組 <span style="color: #5B6270">· 資安處 核准於 2026/09/03</span></div></div>
+
+<h3 style="margin: 22px 0 4px; font-size: 15px; display: flex; gap: 8px; align-items: center"><span style="width: 24px; height: 24px; border-radius: 12px; background: #F0F2F5; font-size: 13px; display: inline-flex; align-items: center; justify-content: center">3</span>只限某個範圍（由範圍負責人同意）</h3>
+<div class="row"><span style="flex: 0 0 22px; color: #5B6270">•</span><div>讀取「財務部採購群組」的訊息，用來把群組裡的請購對話轉成草稿 <span style="color: #5B6270">· 群組擁有者 許文華 同意</span></div></div>
+
+<div style="margin-top: 20px; background: #F7F8FA; border-radius: 10px; padding: 14px 16px; font-size: 13px; color: #3F4654; line-height: 1.6">服務日後如果多要權限，會暫停使用，等你或管理員重新同意。你可以隨時在「我的 › 已授權的服務」撤回同意。</div>
+<div style="margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap"><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">同意並開始使用</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">先不要</button></div>
+</section>
+
+<aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section class="card" style="padding: 20px" aria-labelledby="scope-h">
+<h2 id="scope-h" style="margin: 0; font-size: 16px">誰能用、能看到誰</h2>
+<div style="margin-top: 12px; font-size: 13px; color: #5B6270">可用範圍（誰看得到這個服務）</div>
+<div style="font-size: 14px; margin-top: 4px; line-height: 1.55">全公司正職員工，不含外包與訪客帳號</div>
+<div style="margin-top: 14px; font-size: 13px; color: #5B6270">資料範圍（服務能讀取哪些人的資料）</div>
+<div style="font-size: 14px; margin-top: 4px; line-height: 1.55">全公司部門樹；個人資料只讀到姓名、部門、主管，不含手機與住址</div>
+</section>
+<section class="card" style="padding: 20px" aria-labelledby="sla-h">
+<h2 id="sla-h" style="margin: 0; font-size: 16px">服務狀態</h2>
+<div style="display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 14px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #15803D"></span>正常運作</div>
+<div style="font-size: 13px; color: #5B6270; margin-top: 8px; line-height: 1.6">服務水準目標 99.9% · 值班窗口 供應鏈系統組<br>每次存取都記錄在稽核紀錄</div>
+</section>
+</aside>
+</div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-approval" aria-label="簽核詳情">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
+<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
+<a class="nav" href="#s-approval" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
+<a class="nav" href="#s-catalog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>訊息</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+</nav>
+
+<aside aria-label="待辦清單" style="flex: 1 1 300px; max-width: 320px; background: #fff; border-right: 1px solid #E3E6EB; padding: 20px 0">
+<div style="padding: 0 20px; font-size: 18px; font-weight: 700">待我簽核</div>
+<div style="padding: 0 20px; font-size: 13px; color: #5B6270; margin-top: 4px">2 件 · 來自 2 個服務</div>
+<div style="margin-top: 14px">
+<a href="#s-approval" style="display: block; padding: 14px 20px; background: #EEF2FF; border-left: 3px solid #2A4FD7; color: #14171C"><div style="font-size: 12px; color: #B45309">今天到期 · 採購系統</div><div style="font-weight: 600; font-size: 14px; margin-top: 4px">PO-2026-1184 筆電 12 台</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">陳怡君 · NT$ 486,000</div></a>
+<a href="#" style="display: block; padding: 14px 20px; color: #14171C; border-bottom: 1px solid #EEF0F3"><div style="font-size: 12px; color: #5B6270">假勤系統</div><div style="font-weight: 600; font-size: 14px; margin-top: 4px">林志豪 特休 2 天</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">12/23–12/24</div></a>
+</div>
+<div style="padding: 18px 20px 0; font-size: 13px; color: #5B6270">已處理 · 本週 7 件</div>
+</aside>
+
+<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
+<div style="font-size: 13px; color: #5B6270">採購系統 · 由 採購申請 服務提供</div>
+<h1 style="margin: 6px 0 0; font-size: 24px">採購單 PO-2026-1184：筆電 12 台</h1>
+<div style="margin-top: 8px; font-size: 14px; color: #5B6270">申請人 陳怡君（資訊處）· 送出 12/17 09:12 · 今天 18:00 前未處理會通知你的代理人</div>
+
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+
+<section class="card" style="padding: 18px 20px; background: #F5F7FF; border-color: #DCE3FB" aria-labelledby="sum-h">
+<h2 id="sum-h" style="margin: 0; font-size: 15px; display: flex; gap: 8px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>RQO 助理摘要</h2>
+<ul style="margin: 10px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.7; color: #2B303A">
+<li>新人到職用筆電，與 11 月人資核定的 12 個名額一致。</li>
+<li>單價與 2026 年度合約價相同，未超出資訊處預算餘額。</li>
+<li>金額在你的核決權限內（經理 NT$ 500,000 以下），下一關是財務長。</li>
+</ul>
+<div style="margin-top: 8px; font-size: 12px; color: #5B6270">摘要僅供參考，依據是你有權看到的資料；決定仍由你做。</div>
+</section>
+
+<section class="card" style="padding: 20px" aria-labelledby="items-h">
+<h2 id="items-h" style="margin: 0 0 12px; font-size: 16px">品項</h2>
+<table class="t">
+<thead><tr><th scope="col" style="width: 46%">品項</th><th scope="col" style="width: 14%; text-align: right">數量</th><th scope="col" style="width: 20%; text-align: right">單價</th><th scope="col" style="width: 20%; text-align: right">小計</th></tr></thead>
+<tbody>
+<tr><td>14 吋商用筆電（合約品項 IT-NB-14）</td><td style="text-align: right">12</td><td style="text-align: right">38,500</td><td style="text-align: right">462,000</td></tr>
+<tr><td>USB-C 擴充座</td><td style="text-align: right">12</td><td style="text-align: right">2,000</td><td style="text-align: right">24,000</td></tr>
+</tbody>
+<tfoot><tr><td>合計（未稅）</td><td><br></td><td><br></td><td style="text-align: right">NT$ 486,000</td></tr></tfoot>
+</table>
+<div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px"><a href="#" style="border: 1px solid #E3E6EB; border-radius: 8px; padding: 8px 12px">報價單.pdf</a><a href="#" style="border: 1px solid #E3E6EB; border-radius: 8px; padding: 8px 12px">到職名單（僅簽核人可見）</a></div>
+</section>
+
+<section class="card" style="padding: 20px" aria-labelledby="act-h">
+<h2 id="act-h" style="margin: 0; font-size: 16px">你的決定</h2>
+<label style="display: block; margin-top: 12px; font-size: 13px; color: #5B6270">意見（退回時必填）<textarea rows="3" style="display: block; width: 100%; box-sizing: border-box; margin-top: 6px; font: inherit; font-size: 14px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 10px"></textarea></label>
+<div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap"><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">同意</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">退回</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">加簽</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">轉交</button></div>
+</section>
+</div>
+
+<section class="card" style="flex: 1 1 280px; min-width: 0; padding: 20px" aria-labelledby="flow-h">
+<h2 id="flow-h" style="margin: 0; font-size: 16px">簽核流程</h2>
+<ol style="list-style: none; margin: 14px 0 0; padding: 0; font-size: 14px">
+<li style="display: flex; gap: 12px; padding-bottom: 18px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; background: #15803D; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center">✓</span><div><div style="font-weight: 600">申請</div><div style="color: #5B6270; font-size: 13px">陳怡君 · 12/17 09:12</div></div></li>
+<li style="display: flex; gap: 12px; padding-bottom: 18px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; background: #15803D; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center">✓</span><div><div style="font-weight: 600">部門主管</div><div style="color: #5B6270; font-size: 13px">吳俊傑 同意 · 12/17 14:40</div><div style="font-size: 13px; margin-top: 4px; background: #F7F8FA; border-radius: 8px; padding: 8px 10px">名額已與人資確認。</div></div></li>
+<li style="display: flex; gap: 12px; padding-bottom: 18px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; background: #2A4FD7; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center">3</span><div><div style="font-weight: 600">財務部經理（你）</div><div style="color: #B45309; font-size: 13px">等待中 · 今天到期</div></div></li>
+<li style="display: flex; gap: 12px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; border: 1px solid #C4C9D2; color: #5B6270; font-size: 13px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">4</span><div><div style="font-weight: 600">財務長</div><div style="color: #5B6270; font-size: 13px">金額超過 NT$ 300,000 才需要</div></div></li>
+</ol>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #EEF0F3; font-size: 13px; color: #5B6270; line-height: 1.6">關卡依「組織主資料」裡的主管關係與核決權限自動算出。主管異動時，進行中的單會自動改派。</div>
+</section>
+</div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-fo" aria-label="現場版（手機）"><div style="display:flex;justify-content:center;padding:32px 16px;background:#E9EBEF;min-height:calc(100vh - 57px);box-sizing:border-box"><div style="box-shadow:0 8px 30px rgba(20,23,28,.15);border-radius:24px;overflow:hidden;height:844px">
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F5F6F8; font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; display: flex; flex-direction: column; overflow: hidden">
+<header style="background: #14171C; color: #fff; padding: 20px 20px 18px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 13px; color: #C9CED8">新竹三廠 · B 線</span><button aria-label="切換語言" style="font: inherit; font-size: 13px; color: #fff; background: #2B303A; border: 0; border-radius: 999px; padding: 6px 12px">中文 ▾</button></div>
+<div style="font-size: 24px; font-weight: 700; margin-top: 10px">阮氏芳，早安</div>
+<div style="margin-top: 12px; background: #2B303A; border-radius: 12px; padding: 12px 14px; display: flex; justify-content: space-between; align-items: center"><div><div style="font-size: 12px; color: #C9CED8">今天早班</div><div style="font-size: 18px; font-weight: 600; margin-top: 2px">08:00 – 17:00</div></div><div style="font-size: 13px; color: #86EFAC">07:52 已刷卡上班</div></div>
+</header>
+
+<main style="flex: 1; padding: 16px 16px 0; display: flex; flex-direction: column; gap: 14px; overflow: hidden">
+<a href="#" style="display: flex; gap: 12px; align-items: center; background: #FEF3E2; border: 1px solid #F6D9AE; border-radius: 14px; padding: 14px; color: #14171C"><span style="width: 40px; height: 40px; border-radius: 20px; background: #B45309; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700">1</span><div style="flex: 1; min-width: 0"><div style="font-weight: 700; font-size: 16px">班長交辦：換線 5S 確認</div><div style="font-size: 13px; color: #3F4654; margin-top: 2px">10:30 前完成，按一下拍照回報</div></div></a>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<a class="big" href="#" style="background: #E8F5EC"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>請假</a>
+<a class="big" href="#" style="background: #FCEDEA"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg>異常回報</a>
+<a class="big" href="#" style="background: #E6F4F6"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E7490" stroke-width="2" aria-hidden="true"><path d="M14 6l4 4-9 9H5v-4z"/></svg>設備報修</a>
+<a class="big" href="#" style="background: #EEF2FF"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>薪資單</a>
+</div>
+
+<section style="background: #fff; border: 1px solid #E3E6EB; border-radius: 14px; padding: 14px" aria-labelledby="fo-news">
+<div style="display: flex; justify-content: space-between; align-items: center"><h2 id="fo-news" style="margin: 0; font-size: 16px">廠區公告</h2><button aria-label="朗讀公告" style="font: inherit; font-size: 14px; background: #F0F2F5; border: 0; border-radius: 999px; height: 44px; padding: 0 16px; display: flex; align-items: center; gap: 6px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg>朗讀</button></div>
+<div style="font-size: 15px; line-height: 1.6; margin-top: 8px">12/21（六）B 線停線保養，當天改到 C 線報到。</div>
+<button style="font: inherit; font-size: 15px; font-weight: 600; margin-top: 10px; width: 100%; height: 48px; border: 0; border-radius: 10px; background: #2A4FD7; color: #fff">我知道了</button>
+</section>
+</main>
+
+<nav aria-label="主選單" style="display: flex; background: #fff; border-top: 1px solid #E3E6EB; height: 72px; margin-top: 14px">
+<a class="tab" href="#" aria-current="page" style="color: #2A4FD7"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>首頁</a>
+<a class="tab" href="#"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
+<a class="tab" href="#"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>班組群</a>
+<a class="tab" href="#"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>我的</a>
+</nav>
+</div>
+</div></div></section>
+<section class="screen" id="s-rd" aria-label="RD 首頁">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
+<a class="nav" href="#" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>開發</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px">
+<div><h1 style="margin: 0; font-size: 26px">早安，柏翰</h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px">研發一處 · 韌體平台組 · 本週值班到 12/21</p></div>
+<span style="font-size: 13px; background: #FEF3E2; color: #B45309; border-radius: 999px; padding: 6px 12px">值班中 · 目前無告警</span>
+</div>
+
+<div style="margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 20px; align-items: start">
+<section class="card" aria-labelledby="rd-todo">
+<h2 id="rd-todo" style="margin: 0 0 4px; font-size: 17px">待辦</h2>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">程式碼審查 · Git 服務</div><div style="font-weight: 600; margin-top: 4px">fw-core #2291 開機流程重構，等你審</div></div><a href="#" style="font-size: 13px">開啟</a></div>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">開源授權審查 · 法務處</div><div style="font-weight: 600; margin-top: 4px">新增套件 <span class="mono">lz4 1.10</span> 需要你補用途說明</div></div><a href="#" style="font-size: 13px">補件</a></div>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">實驗室資源 · 測試機台預約</div><div style="font-weight: 600; margin-top: 4px">環境測試箱 EC-07 明天 13:00 輪到你</div></div><a href="#" style="font-size: 13px">確認</a></div>
+</section>
+
+<section class="card" aria-labelledby="rd-own">
+<h2 id="rd-own" style="margin: 0 0 4px; font-size: 17px">我負責的服務</h2>
+<div class="li"><div><div style="font-weight: 600">韌體建置服務</div><div style="font-size: 13px; color: #5B6270">L3 · 被 14 個服務依賴</div></div><span style="font-size: 13px; color: #15803D">● 正常 · 99.97%</span></div>
+<div class="li"><div><div style="font-weight: 600">韌體版本查詢 MCP 工具</div><div style="font-size: 13px; color: #5B6270">L2 · 本週被 AI agent 呼叫 3,120 次</div></div><span style="font-size: 13px; color: #15803D">● 正常</span></div>
+<div class="li"><div><div style="font-weight: 600">舊版燒錄工具</div><div style="font-size: 13px; color: #5B6270">L1 · 預定 2027/03 下架</div></div><a href="#" style="font-size: 13px">下架計畫</a></div>
+</section>
+
+<section class="card" aria-labelledby="rd-tools">
+<h2 id="rd-tools" style="margin: 0; font-size: 17px">開發者常用</h2>
+<div style="margin-top: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; font-size: 14px">
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>API 目錄</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">所有 L2 以上服務的介面文件</div></a>
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>MCP 工具目錄</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">讓你的 agent 呼叫公司服務</div></a>
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>開發環境申請</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">VM、GPU、測試帳號</div></a>
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>服務範本</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">已接好登入、稽核、通知</div></a>
+</div>
+</section>
+
+<section class="card" aria-labelledby="rd-cli" style="background: #14171C; border-color: #14171C; color: #E6E8EC">
+<h2 id="rd-cli" style="margin: 0; font-size: 17px; color: #fff">從命令列也能用</h2>
+<p style="margin: 6px 0 12px; font-size: 13px; color: #B7BDC8">同一套身分與權限，網頁做得到的事 CLI 都做得到。</p>
+<div class="mono" style="line-height: 1.9; color: #E6E8EC">$ rqo login<br>$ rqo todo list --mine<br>$ rqo service new --template node-api<br>$ rqo service check  <span style="color: #86EFAC"># 檢查是否符合 L2</span></div>
+</section>
+</div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-hr" aria-label="人事異動">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
+<a class="nav" href="#" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.6c2 .7 3.4 2.6 4 5.4"/></svg>人事</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
+<div style="font-size: 13px; color: #5B6270">人事 › 異動預覽</div>
+<h1 style="margin: 6px 0 0; font-size: 26px">吳俊傑 調任 新竹三廠 生管處長</h1>
+<p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; line-height: 1.6">來源：人事系統 異動單 HR-2026-0931 · 生效日 2027/01/01。生效前不改任何權限；生效當天 00:00 由平台一次套用到所有服務。</p>
+
+<div style="margin-top: 20px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<div class="card" style="padding: 16px"><div style="font-size: 13px; color: #5B6270">簽核改派</div><div style="font-size: 26px; font-weight: 700; margin-top: 4px">6</div><div style="font-size: 13px; color: #5B6270">件進行中的單</div></div>
+<div class="card" style="padding: 16px"><div style="font-size: 13px; color: #5B6270">待辦移交</div><div style="font-size: 26px; font-weight: 700; margin-top: 4px">11</div><div style="font-size: 13px; color: #5B6270">件，交給繼任者</div></div>
+<div class="card" style="padding: 16px"><div style="font-size: 13px; color: #5B6270">權限收回</div><div style="font-size: 26px; font-weight: 700; margin-top: 4px">4</div><div style="font-size: 13px; color: #5B6270">個服務</div></div>
+<div class="card" style="padding: 16px"><div style="font-size: 13px; color: #5B6270">文件擁有權</div><div style="font-size: 26px; font-weight: 700; margin-top: 4px">23</div><div style="font-size: 13px; color: #5B6270">份，轉給部門</div></div>
+</div>
+
+<section class="card" style="margin-top: 20px" aria-labelledby="hr-impact">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><h2 id="hr-impact" style="margin: 0; font-size: 17px">各服務會發生什麼事</h2><span style="font-size: 13px; color: #5B6270">由各服務依異動事件自行回報</span></div>
+<div style="margin-top: 14px; overflow-x: auto">
+<table class="t">
+<thead><tr><th scope="col" style="width: 20%">服務</th><th scope="col" style="width: 44%">生效當天的動作</th><th scope="col" style="width: 20%">交給</th><th scope="col" style="width: 16%">狀態</th></tr></thead>
+<tbody>
+<tr><th scope="row">採購申請</th><td>6 件待他簽核的單，改由新主管簽</td><td>林雅琪（代理處長）</td><td><span style="font-size: 12px; background: #E8F5EC; color: #15803D; border-radius: 6px; padding: 2px 8px">已確認</span></td></tr>
+<tr><th scope="row">假勤系統</th><td>資訊處 18 人的直屬主管改為林雅琪</td><td>林雅琪</td><td><span style="font-size: 12px; background: #E8F5EC; color: #15803D; border-radius: 6px; padding: 2px 8px">已確認</span></td></tr>
+<tr><th scope="row">文件與知識庫</th><td>他建立的 23 份部門文件，擁有者改為「資訊處」</td><td>資訊處</td><td><span style="font-size: 12px; background: #E8F5EC; color: #15803D; border-radius: 6px; padding: 2px 8px">已確認</span></td></tr>
+<tr><th scope="row">機房門禁</th><td>收回機房 B1 門禁</td><td>—</td><td><span style="font-size: 12px; background: #FEF3E2; color: #B45309; border-radius: 6px; padding: 2px 8px">等服務回報</span></td></tr>
+<tr><th scope="row">舊版庫存查詢</th><td>L1 服務，沒有接異動事件，需人工處理</td><td>物流處 窗口</td><td><span style="font-size: 12px; background: #FCEDEA; color: #C2410C; border-radius: 6px; padding: 2px 8px">需人工</span></td></tr>
+</tbody>
+</table>
+</div>
+<div style="margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap"><button style="font: inherit; font-size: 14px; height: 44px; padding: 0 18px; border-radius: 8px; border: 0; background: #2A4FD7; color: #fff">確認並排定生效</button><button style="font: inherit; font-size: 14px; height: 44px; padding: 0 18px; border-radius: 8px; border: 1px solid #D5D9E0; background: #fff">通知需人工處理的窗口</button></div>
+</section>
+</main>
+</div>
+</section>
+<section class="screen" id="s-itconsole" aria-label="服務上架主控台">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px)">
+<header style="background: #fff; border-bottom: 1px solid #E3E6EB; padding: 14px 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px">
+<div style="display: flex; gap: 12px; align-items: center"><div style="width: 36px; height: 36px; border-radius: 9px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center">RQO</div><div style="font-weight: 600">開發者主控台</div><span style="font-size: 13px; color: #5B6270">供應鏈系統組</span></div>
+<nav aria-label="主控台選單" style="display: flex; gap: 20px; font-size: 14px"><a href="#" style="color: #14171C; font-weight: 600">我的服務</a><a href="#" style="color: #5B6270">共用能力</a><a href="#" style="color: #5B6270">文件</a><a href="#" style="color: #5B6270">審查佇列</a></nav>
+</header>
+<main style="padding: 24px 32px 48px; max-width: 1360px; box-sizing: border-box">
+<div style="font-size: 13px; color: #5B6270">我的服務 › 供應商評鑑</div>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-top: 6px">
+<div><h1 style="margin: 0; font-size: 26px">供應商評鑑</h1><p style="margin: 6px 0 0; font-size: 14px; color: #5B6270">目前 L1 已登錄 · 申請升級到 L2 已整合，之後才能正式開放給全公司</p></div>
+<button style="font: inherit; font-size: 14px; height: 44px; padding: 0 18px; border-radius: 8px; border: 0; background: #2A4FD7; color: #fff">送出資安審查</button>
+</div>
+
+<div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<nav aria-label="上架步驟" style="flex: 1 1 220px; max-width: 240px; display: flex; flex-direction: column; gap: 4px">
+<a class="step" href="#"><span style="color: #15803D">✓</span>基本資料與負責人</a>
+<a class="step" href="#"><span style="color: #15803D">✓</span>主要客群與資料分級</a>
+<a class="step" href="#" aria-current="step" style="background: #EEF2FF; color: #14171C; font-weight: 600"><span style="color: #2A4FD7">●</span>權限與資料範圍</a>
+<a class="step" href="#"><span style="color: #5B6270">○</span>介面文件與事件</a>
+<a class="step" href="#"><span style="color: #5B6270">○</span>自動檢查</a>
+<a class="step" href="#"><span style="color: #5B6270">○</span>資安審查</a>
+</nav>
+
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section class="card" aria-labelledby="it-scope">
+<h2 id="it-scope" style="margin: 0; font-size: 17px">權限與資料範圍</h2>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">每一項都要寫用途。使用者在同意畫面上看到的，就是你在這裡寫的用途。</p>
+<div style="margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<label style="font-size: 13px; color: #5B6270">可用範圍（誰看得到這個服務）<select style="display: block; width: 100%; margin-top: 6px; height: 44px; font: inherit; font-size: 14px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 0 10px; background: #fff; color: #14171C"><option>採購處、各廠採購課</option></select></label>
+<label style="font-size: 13px; color: #5B6270">資料範圍（能讀取哪些人的資料）<select style="display: block; width: 100%; margin-top: 6px; height: 44px; font: inherit; font-size: 14px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 0 10px; background: #fff; color: #14171C"><option>只有可用範圍內的人</option></select></label>
+</div>
+<div style="margin-top: 18px; font-size: 13px; font-weight: 600; color: #3F4654">申請的權限</div>
+<div class="ck"><span class="mono" style="flex: 0 0 200px; color: #2A4FD7">user.profile:read</span><div style="flex: 1; min-width: 0">代表使用者 · 讀取評鑑人的姓名與部門 <span style="color: #5B6270">· 使用者同意即可</span></div></div>
+<div class="ck"><span class="mono" style="flex: 0 0 200px; color: #2A4FD7">todo:write</span><div style="flex: 1; min-width: 0">代表使用者 · 把評鑑任務放進統一待辦 <span style="color: #5B6270">· 使用者同意即可</span></div></div>
+<div class="ck"><span class="mono" style="flex: 0 0 200px; color: #2A4FD7">erp.vendor:read</span><div style="flex: 1; min-width: 0">服務自己的身分 · 每晚同步供應商主檔 <span style="color: #B45309">· 需要資安處核准</span></div></div>
+<button style="margin-top: 8px; font: inherit; font-size: 14px; height: 40px; padding: 0 14px; border-radius: 8px; border: 1px dashed #C4C9D2; background: #fff; color: #3F4654">＋ 新增權限</button>
+</section>
+
+<section class="card" aria-labelledby="it-check">
+<h2 id="it-check" style="margin: 0; font-size: 17px">L2 自動檢查</h2>
+<div class="ck"><span style="color: #15803D; flex: 0 0 18px">✓</span><div>登入走公司單一登入，沒有自建帳號密碼</div></div>
+<div class="ck"><span style="color: #15803D; flex: 0 0 18px">✓</span><div>所有寫入動作都送到稽核紀錄</div></div>
+<div class="ck"><span style="color: #15803D; flex: 0 0 18px">✓</span><div>通知走平台通知中心，沒有直接寄信</div></div>
+<div class="ck"><span style="color: #C2410C; flex: 0 0 18px">✕</span><div><b>沒有訂閱人員異動事件。</b>評鑑人離職或調職時，待辦不會自動移交。<a href="#" style="margin-left: 6px">看範例程式</a></div></div>
+<div class="ck"><span style="color: #5B6270; flex: 0 0 18px">○</span><div>介面文件尚未上傳（OpenAPI 或 MCP 工具定義）</div></div>
+</section>
+</div>
+
+<aside class="card" style="flex: 1 1 260px; min-width: 0" aria-labelledby="it-level">
+<h2 id="it-level" style="margin: 0; font-size: 16px">上架等級</h2>
+<div style="margin-top: 14px; display: flex; flex-direction: column; gap: 12px; font-size: 14px">
+<div style="display: flex; justify-content: space-between"><span>L1 已登錄</span><span style="color: #15803D">完成</span></div>
+<div><div style="display: flex; justify-content: space-between"><span style="font-weight: 600">L2 已整合</span><span>3 / 6</span></div><div style="height: 8px; border-radius: 4px; background: #EEF0F3; margin-top: 8px"><div style="width: 50%; height: 8px; border-radius: 4px; background: #2A4FD7"></div></div></div>
+<div style="display: flex; justify-content: space-between; color: #5B6270"><span>L3 已認證</span><span>未開始</span></div>
+</div>
+<div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid #EEF0F3; font-size: 13px; color: #3F4654; line-height: 1.65">用平台範本建立的服務，登入、稽核、通知與異動事件都已接好，通常只剩介面文件要補。</div>
+</aside>
+</div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-reference" aria-label="參考對照">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1280px; margin: 0 auto; padding: 48px 32px 56px; box-sizing: border-box">
+<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計參考</div>
+<h1 style="margin: 8px 0 0; font-size: 32px">每個畫面借了誰的做法，又改了什麼</h1>
+<p style="margin: 10px 0 0; font-size: 15px; color: #3F4654; max-width: 860px; line-height: 1.7">RQO 是獨立網頁工作台，不是聊天軟體。所以從四家借的多半是「工作台、待辦、目錄、授權」這幾層，聊天與頻道的結構留給公司 IM。畫面上的公司、人名與數字都是示意。</p>
+
+<div style="margin-top: 28px; overflow-x: auto">
+<table class="t">
+<thead><tr><th scope="col" style="width: 18%">RQO 的設計</th><th scope="col" style="width: 30%">參考來源</th><th scope="col" style="width: 52%">RQO 的調整</th></tr></thead>
+<tbody>
+<tr><th scope="row">左側主選單</th><td>Teams 左側 app 列；飛書側欄</td><td>只放首頁、待辦、服務、訊息、文件五項。服務再多也不佔主選單，避免 186 個服務擠進側欄。</td></tr>
+<tr><th scope="row">首頁與常用服務格</th><td>釘釘工作台；飛書工作台</td><td>格子依部門與角色推薦，而且只出現使用者本來就有權用的服務。</td></tr>
+<tr><th scope="row">統一待辦，卡片上直接處理</th><td>Teams Adaptive Cards；Slack Block Kit；釘釘待辦</td><td>每筆都標明「來自哪個服務」，同意與退回可以在首頁完成，細節再點進去看。</td></tr>
+<tr><th scope="row">動態</th><td>Teams 活動摘要</td><td>只收服務事件（結案、被提及、預約成功），不收聊天訊息。</td></tr>
+<tr><th scope="row">RQO 助理</th><td>Copilot in Teams；Slack AI；飛書智能夥伴</td><td>畫面上直接寫出邊界：只看得到你本來看得到的資料，做的事都進稽核紀錄。</td></tr>
+<tr><th scope="row">服務目錄</th><td>Teams 應用商店；Slack Marketplace；飛書應用目錄</td><td>用 L1–L3 整合等級與資料分級取代評分與下載數；L1 服務會明講「需另外登入、不進統一待辦」。</td></tr>
+<tr><th scope="row">授權同意分三層</th><td>Entra ID 的委派與應用程式權限；Teams 的 RSC；釘釘與飛書的「可用範圍／資料範圍」</td><td>把三層權限和兩種範圍放在同一頁：使用者只同意第一層，另外兩層顯示誰核准、何時核准。</td></tr>
+<tr><th scope="row">簽核詳情</th><td>釘釘 OA 審批；飛書審批</td><td>加上 AI 摘要與核決權限提示；關卡由組織主資料自動算出，主管異動時自動改派。</td></tr>
+<tr><th scope="row">FO 手機版</th><td>釘釘與飛書的行動版工作台</td><td>四個大按鈕、公告朗讀、多語切換、一鍵確認已讀；不放搜尋與服務目錄。</td></tr>
+<tr><th scope="row">人事異動預覽</th><td>Entra ID 帳號生命週期；釘釘與飛書的通訊錄變更事件</td><td>以生效日為準，生效前先預覽各服務會做什麼；沒接異動事件的 L1 服務標成「需人工」。</td></tr>
+<tr><th scope="row">開發者主控台</th><td>Teams Developer Portal；Slack 應用設定頁；飛書開發者後台</td><td>上架步驟直接對應 L2 檢查項目，自動檢查沒過的地方附範例程式。</td></tr>
+<tr><th scope="row">命令列工具</th><td>Teams developer CLI；Slack CLI</td><td>與網頁同一套身分與權限，可以檢查服務是否符合 L2。</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 style="margin: 36px 0 0; font-size: 20px">刻意沒有採用的</h2>
+<div style="margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; font-size: 14px; line-height: 1.65">
+<div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px"><div style="font-weight: 600">Slack 的多工作區切換</div><div style="color: #3F4654; margin-top: 6px">10 萬人是同一個組織，用客群與部門分眾就夠了，不再切成多個空間。</div></div>
+<div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px"><div style="font-weight: 600">釘釘 DING 式強提醒</div><div style="color: #3F4654; margin-top: 6px">只保留給「須確認已讀」的公告，其他通知一律走統一待辦，避免人人都被打斷。</div></div>
+<div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px"><div style="font-weight: 600">Teams 的團隊與頻道結構</div><div style="color: #3F4654; margin-top: 6px">協作對話留在公司 IM。RQO 把待辦與通知推到 IM，但不在工作台裡重做一套聊天。</div></div>
+</div>
+</div>
+</section>
+<script>
+function show(){var id=(location.hash||'#s-main').slice(1);if(!document.getElementById(id)||!/^s-/.test(id))id='s-main';
+document.querySelectorAll('.screen').forEach(function(e){e.classList.toggle('on',e.id===id)});
+document.querySelectorAll('.top nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+id)});setTimeout(function(){window.scrollTo(0,0)},0);}
+window.addEventListener('hashchange',show);show();
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="#"]');if(a)e.preventDefault();});
+</script>
+</body>
+</html>
