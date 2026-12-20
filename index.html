@@ -16,36 +16,29 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 .top nav a span{font-size:10.5px;color:#9AA1AD}
 .top nav a:hover,.top nav a.on{background:#2B303A;color:#fff}
 .screen{display:none}.screen.on{display:block}
-@media (max-width:720px){.screen nav[aria-label="主選單"]{max-width:none!important;flex:1 1 100%!important;flex-direction:row!important;justify-content:space-around;padding:6px 0!important;border-right:0!important;border-bottom:1px solid #E3E6EB}.screen nav[aria-label="主選單"]>div:first-child{display:none!important}.screen main{padding:20px 16px 40px!important}.note{display:none}}
 .note{font-size:12px;color:#9AA1AD;white-space:nowrap;margin-left:auto}
+@media (max-width:720px){.screen nav[aria-label="主選單"]{max-width:none!important;flex:1 1 100%!important;flex-direction:row!important;justify-content:flex-start;overflow-x:auto;gap:2px!important;padding:6px 8px!important;border-right:0!important;border-bottom:1px solid #E3E6EB}.screen nav[aria-label="主選單"]>a:first-child{margin:0 6px 0 0!important;flex:0 0 40px}.screen nav[aria-label="主選單"] [role=separator]{width:1px!important;height:40px!important;margin:0 4px!important;flex:0 0 1px}.screen nav[aria-label="主選單"] .nav{flex:0 0 64px}.screen [style*="grid-column: span 2"]{grid-column:auto!important}#s-drive .t{min-width:680px}.screen main{padding:20px 16px 40px!important}.note{display:none}}
 #s-main{margin:0;background:#F5F6F8}
 #s-main a{color:#2A4FD7;text-decoration:none}
 #s-main a:hover{color:#1D3BA8}
-#s-main .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-main .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
 #s-main .nav:hover{background:#ECEEF2;color:#14171C}
 #s-main .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
 #s-main .btn{font:inherit;font-size:13px;border-radius:8px;padding:0 14px;height:36px;cursor:pointer}
-#s-catalog{margin:0;background:#F5F6F8}
-#s-catalog a{color:#2A4FD7;text-decoration:none}
-#s-catalog a:hover{color:#1D3BA8}
-#s-catalog .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
-#s-catalog .nav:hover{background:#ECEEF2;color:#14171C}
-#s-catalog .svc{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:18px;color:#14171C}
-#s-catalog .svc:hover{border-color:#2A4FD7;color:#14171C}
-#s-catalog .chip{font-size:12px;border-radius:6px;padding:2px 8px;white-space:nowrap}
-#s-catalog .f{display:flex;align-items:center;gap:8px;font-size:14px;padding:6px 0}
-#s-servicedetail{margin:0;background:#F5F6F8}
-#s-servicedetail a{color:#2A4FD7;text-decoration:none}
-#s-servicedetail a:hover{color:#1D3BA8}
-#s-servicedetail .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
-#s-servicedetail .nav:hover{background:#ECEEF2;color:#14171C}
-#s-servicedetail .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
-#s-servicedetail .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
-#s-servicedetail .row{display:flex;gap:12px;padding:12px 0;border-top:1px solid #EEF0F3;font-size:14px;line-height:1.55}
+#s-agent{margin:0;background:#F5F6F8}
+#s-agent a{color:#2A4FD7;text-decoration:none}
+#s-agent a:hover{color:#1D3BA8}
+#s-agent .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
+#s-agent .nav:hover{background:#ECEEF2;color:#14171C}
+#s-agent .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-agent .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-agent .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-agent .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-agent .meta{font-size:13px;color:#5B6270}
 #s-approval{margin:0;background:#F5F6F8}
 #s-approval a{color:#2A4FD7;text-decoration:none}
 #s-approval a:hover{color:#1D3BA8}
-#s-approval .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-approval .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
 #s-approval .nav:hover{background:#ECEEF2;color:#14171C}
 #s-approval .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
 #s-approval .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
@@ -54,6 +47,77 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-approval .t tbody tr:last-child td,#s-approval .t tbody tr:last-child th{border-bottom:0}
 #s-approval .t thead th{background:#F7F8FA;font-weight:600;font-size:13px;color:#3F4654}
 #s-approval .t tfoot td{border-top:1px solid #E3E6EB;border-bottom:0;font-weight:600}
+#s-chat{margin:0;background:#F5F6F8}
+#s-chat a{color:#2A4FD7;text-decoration:none}
+#s-chat a:hover{color:#1D3BA8}
+#s-chat .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
+#s-chat .nav:hover{background:#ECEEF2;color:#14171C}
+#s-chat .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-chat .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-chat .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-chat .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-chat .meta{font-size:13px;color:#5B6270}
+#s-km{margin:0;background:#F5F6F8}
+#s-km a{color:#2A4FD7;text-decoration:none}
+#s-km a:hover{color:#1D3BA8}
+#s-km .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
+#s-km .nav:hover{background:#ECEEF2;color:#14171C}
+#s-km .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-km .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-km .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-km .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-km .meta{font-size:13px;color:#5B6270}
+#s-drive{margin:0;background:#F5F6F8}
+#s-drive a{color:#2A4FD7;text-decoration:none}
+#s-drive a:hover{color:#1D3BA8}
+#s-drive .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
+#s-drive .nav:hover{background:#ECEEF2;color:#14171C}
+#s-drive .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-drive .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-drive .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-drive .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-drive .meta{font-size:13px;color:#5B6270}
+#s-drive .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-drive .t th,#s-drive .t td{padding:12px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:middle}
+#s-drive .t thead th{background:#F7F8FA;font-size:13px;color:#3F4654;font-weight:600}
+#s-drive .t tbody tr:last-child>*{border-bottom:0}
+#s-announce{margin:0;background:#F5F6F8}
+#s-announce a{color:#2A4FD7;text-decoration:none}
+#s-announce a:hover{color:#1D3BA8}
+#s-announce .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
+#s-announce .nav:hover{background:#ECEEF2;color:#14171C}
+#s-announce .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-announce .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-announce .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-announce .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-announce .meta{font-size:13px;color:#5B6270}
+#s-calendar{margin:0;background:#F5F6F8}
+#s-calendar a{color:#2A4FD7;text-decoration:none}
+#s-calendar a:hover{color:#1D3BA8}
+#s-calendar .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
+#s-calendar .nav:hover{background:#ECEEF2;color:#14171C}
+#s-calendar .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-calendar .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-calendar .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-calendar .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-calendar .meta{font-size:13px;color:#5B6270}
+#s-catalog{margin:0;background:#F5F6F8}
+#s-catalog a{color:#2A4FD7;text-decoration:none}
+#s-catalog a:hover{color:#1D3BA8}
+#s-catalog .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
+#s-catalog .nav:hover{background:#ECEEF2;color:#14171C}
+#s-catalog .svc{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:18px;color:#14171C}
+#s-catalog .svc:hover{border-color:#2A4FD7;color:#14171C}
+#s-catalog .chip{font-size:12px;border-radius:6px;padding:2px 8px;white-space:nowrap}
+#s-catalog .f{display:flex;align-items:center;gap:8px;font-size:14px;padding:6px 0}
+#s-servicedetail{margin:0;background:#F5F6F8}
+#s-servicedetail a{color:#2A4FD7;text-decoration:none}
+#s-servicedetail a:hover{color:#1D3BA8}
+#s-servicedetail .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
+#s-servicedetail .nav:hover{background:#ECEEF2;color:#14171C}
+#s-servicedetail .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-servicedetail .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
+#s-servicedetail .row{display:flex;gap:12px;padding:12px 0;border-top:1px solid #EEF0F3;font-size:14px;line-height:1.55}
 #s-fo{margin:0}
 #s-fo a{color:#2A4FD7;text-decoration:none}
 #s-fo .big{display:flex;flex-direction:column;justify-content:space-between;height:104px;border-radius:16px;padding:14px;box-sizing:border-box;font-size:18px;font-weight:700;color:#14171C}
@@ -61,14 +125,14 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-rd{margin:0;background:#F5F6F8}
 #s-rd a{color:#2A4FD7;text-decoration:none}
 #s-rd a:hover{color:#1D3BA8}
-#s-rd .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-rd .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
 #s-rd .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:20px}
 #s-rd .li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid #EEF0F3;font-size:14px;flex-wrap:wrap}
 #s-rd .mono{font-family:'JetBrains Mono',monospace;font-size:13px}
 #s-hr{margin:0;background:#F5F6F8}
 #s-hr a{color:#2A4FD7;text-decoration:none}
 #s-hr a:hover{color:#1D3BA8}
-#s-hr .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-hr .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
 #s-hr .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:20px}
 #s-hr .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px}
 #s-hr .t th,#s-hr .t td{padding:12px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:top}
@@ -81,15 +145,10 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-itconsole .step{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:8px;font-size:14px;color:#3F4654}
 #s-itconsole .ck{display:flex;gap:12px;padding:12px 0;border-top:1px solid #EEF0F3;font-size:14px;line-height:1.55}
 #s-itconsole .mono{font-family:'JetBrains Mono',monospace;font-size:13px}
-#s-reference{margin:0;background:#fff}
-#s-reference .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;line-height:1.55;border:1px solid #E3E6EB;border-radius:12px}
-#s-reference .t th,#s-reference .t td{padding:12px 14px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:top}
-#s-reference .t thead th{background:#F7F8FA;font-size:13px;color:#3F4654;font-weight:600}
-#s-reference .t tbody tr:last-child td,#s-reference .t tbody tr:last-child th{border-bottom:0}
 #s-channel{margin:0;background:#F5F6F8}
 #s-channel a{color:#2A4FD7;text-decoration:none}
 #s-channel a:hover{color:#1D3BA8}
-#s-channel .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-channel .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
 #s-channel .nav:hover{background:#ECEEF2;color:#14171C}
 #s-channel .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
 #s-channel .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
@@ -111,7 +170,7 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-orgchannel{margin:0;background:#F5F6F8}
 #s-orgchannel a{color:#2A4FD7;text-decoration:none}
 #s-orgchannel a:hover{color:#1D3BA8}
-#s-orgchannel .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-orgchannel .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:68px;padding:8px 0;border-radius:10px;color:#5B6270;font-size:12px;line-height:1.3;text-align:center}
 #s-orgchannel .nav:hover{background:#ECEEF2;color:#14171C}
 #s-orgchannel .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
 #s-orgchannel .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
@@ -134,19 +193,33 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-orgchannel .cmp th,#s-orgchannel .cmp td{text-align:left;padding:10px 12px;border-bottom:1px solid #EEF0F3;vertical-align:top}
 #s-orgchannel .cmp thead th{background:#F7F8FA;color:#3F4654;font-weight:600;border-bottom:1px solid #E3E6EB}
 #s-orgchannel .cmp tbody th{font-weight:600;color:#14171C;width:120px}
+#s-reference{margin:0;background:#F5F6F8}
+#s-reference a{color:#2A4FD7;text-decoration:none}
+#s-reference a:hover{color:#1D3BA8}
+#s-reference .pill{font:inherit;font-size:13px;height:36px;padding:0 14px;border-radius:999px;border:1px solid #D5D9E0;cursor:pointer}
+#s-reference .ci{display:block;width:100%;text-align:left;font:inherit;border:1px solid #E3E6EB;border-radius:12px;padding:12px 14px;cursor:pointer;color:#14171C}
+#s-reference .mt{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-reference .mt th,#s-reference .mt td{padding:11px 12px;border-bottom:1px solid #EEF0F3;text-align:left}
+#s-reference .mt thead th{background:#F7F8FA;font-size:13px;color:#3F4654}
+#s-reference .mt tbody tr:last-child>*{border-bottom:0}
+#s-reference .mt button{font:inherit;background:none;border:0;padding:0;color:#2A4FD7;cursor:pointer;text-align:left}
 </style>
 </head>
 <body>
-<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-main"><span>辦公室同仁</span>首頁工作台</a><a href="#s-catalog"><span>辦公室同仁</span>服務目錄</a><a href="#s-servicedetail"><span>辦公室同仁</span>服務詳情與授權</a><a href="#s-approval"><span>辦公室同仁</span>簽核詳情</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-reference"><span>設計說明</span>參考對照</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-main"><span>辦公室同仁</span>首頁工作台</a><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-approval"><span>核心服務</span>待辦：簽核詳情</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-reference"><span>設計說明</span>參考對照</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
 <section class="screen" id="s-main" aria-label="首頁工作台">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
-<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
-<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
-<a class="nav" href="#s-main" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
-<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
-<a class="nav" href="#s-catalog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>訊息</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" aria-current="page" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; box-shadow: 0 0 0 3px #DCE3FB; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
 </nav>
 <main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
 <header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
@@ -167,11 +240,11 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 <p style="margin: 6px 0 0; color: #5B6270; font-size: 14px">今天有 4 件待辦，其中 1 件今天到期。所有服務的待辦與通知都集中在這裡，不必再一個一個系統登入。</p>
 </section>
 
-<div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 20px; align-items: start">
+<div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 20px; align-items: start">
 
-<section class="card" style="padding: 20px; grid-column: span 2" aria-labelledby="todo-h">
+<section class="card" style="padding: 20px; grid-column: span 2" aria-labelledby="main-todo-h">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
-<h2 id="todo-h" style="margin: 0; font-size: 17px">統一待辦</h2>
+<h2 id="main-todo-h" style="margin: 0; font-size: 17px">統一待辦</h2>
 <div style="display: flex; gap: 6px; font-size: 13px"><span style="background: #14171C; color: #fff; border-radius: 999px; padding: 5px 12px">全部 4</span><span style="background: #F0F2F5; border-radius: 999px; padding: 5px 12px">待我簽核 2</span><span style="background: #F0F2F5; border-radius: 999px; padding: 5px 12px">我發起的 3</span></div>
 </div>
 <div style="margin-top: 14px; display: flex; flex-direction: column">
@@ -194,8 +267,8 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </div>
 </section>
 
-<section class="card" style="padding: 20px" aria-labelledby="ai-h">
-<h2 id="ai-h" style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>RQO 助理</h2>
+<section class="card" style="padding: 20px" aria-labelledby="main-ai-h">
+<h2 id="main-ai-h" style="margin: 0; font-size: 17px; display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>RQO 助理</h2>
 <p style="margin: 8px 0 14px; font-size: 13px; color: #5B6270; line-height: 1.6">助理只能看到你本來就看得到的資料，做的每件事都會留下紀錄。</p>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <button class="btn" style="text-align: left; height: auto; padding: 10px 12px; background: #F5F7FF; border: 1px solid #DCE3FB; line-height: 1.5">幫我整理今天要簽的單，哪些金額超過我的權限？</button>
@@ -204,8 +277,8 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </div>
 </section>
 
-<section class="card" style="padding: 20px" aria-labelledby="fav-h">
-<div style="display: flex; justify-content: space-between; align-items: center"><h2 id="fav-h" style="margin: 0; font-size: 17px">常用服務</h2><a href="#s-catalog" style="font-size: 13px">全部服務</a></div>
+<section class="card" style="padding: 20px" aria-labelledby="main-fav-h">
+<div style="display: flex; justify-content: space-between; align-items: center"><h2 id="main-fav-h" style="margin: 0; font-size: 17px">常用服務</h2><a href="#s-catalog" style="font-size: 13px">全部服務</a></div>
 <div style="margin-top: 14px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
 <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #E8F5EC; color: #15803D; display: flex; align-items: center; justify-content: center; font-weight: 700">假</span>請假</a>
 <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 10px; color: #14171C; font-size: 13px"><span style="width: 40px; height: 40px; border-radius: 10px; background: #FEF3E2; color: #B45309; display: flex; align-items: center; justify-content: center; font-weight: 700">帳</span>報帳</a>
@@ -218,8 +291,8 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </div>
 </section>
 
-<section class="card" style="padding: 20px" aria-labelledby="news-h">
-<h2 id="news-h" style="margin: 0; font-size: 17px">公告</h2>
+<section class="card" style="padding: 20px" aria-labelledby="main-news-h">
+<h2 id="main-news-h" style="margin: 0; font-size: 17px">公告</h2>
 <div style="margin-top: 10px">
 <a href="#" style="display: block; padding: 12px 0; border-bottom: 1px solid #EEF0F3; color: #14171C"><div style="display: flex; gap: 8px; align-items: center"><span style="font-size: 12px; color: #fff; background: #C2410C; border-radius: 6px; padding: 2px 8px">須確認已讀</span><span style="font-size: 12px; color: #5B6270">資安處 · 12/18</span></div><div style="font-weight: 600; font-size: 14px; margin-top: 6px">1/1 起所有服務改用公司帳號單一登入</div></a>
 <a href="#" style="display: block; padding: 12px 0; border-bottom: 1px solid #EEF0F3; color: #14171C"><div style="font-size: 12px; color: #5B6270">人資處 · 12/16</div><div style="font-weight: 600; font-size: 14px; margin-top: 6px">2027 年度行事曆與補班日</div></a>
@@ -227,8 +300,8 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </div>
 </section>
 
-<section class="card" style="padding: 20px" aria-labelledby="act-h">
-<h2 id="act-h" style="margin: 0; font-size: 17px">動態</h2>
+<section class="card" style="padding: 20px" aria-labelledby="main-act-h">
+<h2 id="main-act-h" style="margin: 0; font-size: 17px">動態</h2>
 <div style="margin-top: 10px; font-size: 13px; line-height: 1.55">
 <div style="padding: 10px 0; border-bottom: 1px solid #EEF0F3"><b>IT 報修</b> 你的工單 #55102 已結案 <span style="color: #5B6270">· 10 分鐘前</span></div>
 <div style="padding: 10px 0; border-bottom: 1px solid #EEF0F3"><b>文件</b> 李佩珊 在「Q4 預算」提到你 <span style="color: #5B6270">· 1 小時前</span></div>
@@ -240,19 +313,334 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </main>
 </div>
 </section>
+<section class="screen" id="s-agent" aria-label="AI Agent">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">AI Agent <span style="font-size: 18px; color: #5B6270; font-weight: 500">Agent</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">和 RQO 助理或各服務的 agent 對話。agent 只能用你本來就有的權限，要改動資料前一定先讓你確認。</p></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><a class="btn" href="#s-catalog" style="display: inline-flex; align-items: center">瀏覽 Agent 目錄</a></div>
+</header>
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<aside class="card" aria-label="我的 Agent" style="flex: 1 1 260px; max-width: 300px; padding: 14px">
+<div style="font-size: 13px; font-weight: 600; color: #3F4654; padding: 4px 6px 8px">我的 Agent</div>
+<a href="#" style="display: flex; gap: 10px; align-items: center; padding: 10px; border-radius: 10px; background: #EEF2FF; color: #14171C"><span style="width: 36px; height: 36px; border-radius: 10px; background: #2A4FD7; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px">RQO</span><span style="min-width: 0"><b style="font-size: 14px">RQO 助理</b><span class="meta" style="display: block; font-size: 12px">平台 · 以你的身分執行</span></span></a>
+<a href="#" style="display: flex; gap: 10px; align-items: center; padding: 10px; border-radius: 10px; color: #14171C"><span style="width: 36px; height: 36px; border-radius: 10px; background: #F3EEFE; color: #6D3FD4; display: flex; align-items: center; justify-content: center; font-weight: 700">合</span><span style="min-width: 0"><b style="font-size: 14px">合約審閱助理</b><span class="meta" style="display: block; font-size: 12px">法務處 · 以你的身分執行</span></span></a>
+<a href="#" style="display: flex; gap: 10px; align-items: center; padding: 10px; border-radius: 10px; color: #14171C"><span style="width: 36px; height: 36px; border-radius: 10px; background: #F3EEFE; color: #6D3FD4; display: flex; align-items: center; justify-content: center; font-weight: 700">帳</span><span style="min-width: 0"><b style="font-size: 14px">報帳小幫手</b><span class="meta" style="display: block; font-size: 12px">財務部 · 以你的身分執行</span></span></a>
+<a href="#" style="display: flex; gap: 10px; align-items: center; padding: 10px; border-radius: 10px; color: #14171C"><span style="width: 36px; height: 36px; border-radius: 10px; background: #F3EEFE; color: #6D3FD4; display: flex; align-items: center; justify-content: center; font-weight: 700">庫</span><span style="min-width: 0"><b style="font-size: 14px">庫存查詢</b><span class="meta" style="display: block; font-size: 12px">物流處 · 服務自己的身分</span></span></a>
+<div style="margin-top: 10px; padding: 10px; background: #F7F8FA; border-radius: 10px; font-size: 12px; color: #3F4654; line-height: 1.6">紫色代表 agent。每個 agent 都寫明以誰的身分執行；以服務身分執行的，只能用管理員核准的範圍。</div>
+</aside>
+<section class="card" aria-label="與 RQO 助理的對話" style="flex: 999 1 520px; min-width: 0; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+<div style="align-self: flex-end; max-width: 520px; background: #F0F2F5; border-radius: 12px 12px 4px 12px; padding: 12px 14px; font-size: 14px; line-height: 1.6">下週二下午幫我訂一間 6 人會議室，開 Q4 預算檢討，邀請會計課全員。</div>
+<div style="max-width: 640px; background: #F5F7FF; border: 1px solid #DCE3FB; border-radius: 12px; padding: 16px">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 13px; font-weight: 600; color: #2A4FD7"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>RQO 助理 · 準備執行以下動作</div>
+<div style="margin-top: 12px; background: #fff; border: 1px solid #E3E6EB; border-radius: 10px">
+<div style="display: flex; gap: 12px; padding: 12px 14px; border-bottom: 1px solid #EEF0F3; font-size: 14px"><span class="chip">行事曆</span><div>建立會議「Q4 預算檢討」<div class="meta">12/29（二）14:00–15:00 · 邀請 財務部 會計課 8 人</div></div></div>
+<div style="display: flex; gap: 12px; padding: 12px 14px; font-size: 14px"><span class="chip">會議室與座位</span><div>預約 新竹 A3-12（6 人，有視訊設備）<div class="meta">另有 A3-08 可選，距離較遠</div></div></div>
+</div>
+<div style="margin-top: 12px; display: flex; gap: 8px"><button class="btn p">確認執行</button><button class="btn">修改</button></div>
+<div style="margin-top: 10px; font-size: 12px; color: #5B6270; line-height: 1.6">按下確認前不會建立任何東西。這兩個動作都以你的身分執行，並記錄在稽核紀錄。</div>
+</div>
+<label style="margin-top: auto; display: flex; gap: 10px; align-items: center; border: 1px solid #D5D9E0; border-radius: 10px; padding: 0 12px; height: 48px"><span style="position: absolute; left: -9999px">輸入訊息</span><input type="text" placeholder="問 RQO 助理，或用 @ 指定 agent" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent"><button class="btn p" style="height: 34px">送出</button></label>
+</section>
+</div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-approval" aria-label="待辦：簽核詳情">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
+</nav>
+
+<aside aria-label="待辦清單" style="flex: 1 1 300px; max-width: 320px; background: #fff; border-right: 1px solid #E3E6EB; padding: 20px 0">
+<div style="padding: 0 20px; font-size: 18px; font-weight: 700">待我簽核</div>
+<div style="padding: 0 20px; font-size: 13px; color: #5B6270; margin-top: 4px">2 件 · 來自 2 個服務</div>
+<div style="margin-top: 14px">
+<a href="#s-approval" style="display: block; padding: 14px 20px; background: #EEF2FF; border-left: 3px solid #2A4FD7; color: #14171C"><div style="font-size: 12px; color: #B45309">今天到期 · 採購系統</div><div style="font-weight: 600; font-size: 14px; margin-top: 4px">PO-2026-1184 筆電 12 台</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">陳怡君 · NT$ 486,000</div></a>
+<a href="#" style="display: block; padding: 14px 20px; color: #14171C; border-bottom: 1px solid #EEF0F3"><div style="font-size: 12px; color: #5B6270">假勤系統</div><div style="font-weight: 600; font-size: 14px; margin-top: 4px">林志豪 特休 2 天</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">12/23–12/24</div></a>
+</div>
+<div style="padding: 18px 20px 0; font-size: 13px; color: #5B6270">已處理 · 本週 7 件</div>
+</aside>
+
+<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
+<div style="font-size: 13px; color: #5B6270">採購系統 · 由 採購申請 服務提供</div>
+<h1 style="margin: 6px 0 0; font-size: 24px">採購單 PO-2026-1184：筆電 12 台</h1>
+<div style="margin-top: 8px; font-size: 14px; color: #5B6270">申請人 陳怡君（資訊處）· 送出 12/17 09:12 · 今天 18:00 前未處理會通知你的代理人</div>
+
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+
+<section class="card" style="padding: 18px 20px; background: #F5F7FF; border-color: #DCE3FB" aria-labelledby="approval-sum-h">
+<h2 id="approval-sum-h" style="margin: 0; font-size: 15px; display: flex; gap: 8px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>RQO 助理摘要</h2>
+<ul style="margin: 10px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.7; color: #2B303A">
+<li>新人到職用筆電，與 11 月人資核定的 12 個名額一致。</li>
+<li>單價與 2026 年度合約價相同，未超出資訊處預算餘額。</li>
+<li>金額在你的核決權限內（經理 NT$ 500,000 以下），下一關是財務長。</li>
+</ul>
+<div style="margin-top: 8px; font-size: 12px; color: #5B6270">摘要僅供參考，依據是你有權看到的資料；決定仍由你做。</div>
+</section>
+
+<section class="card" style="padding: 20px" aria-labelledby="approval-items-h">
+<h2 id="approval-items-h" style="margin: 0 0 12px; font-size: 16px">品項</h2>
+<table class="t">
+<thead><tr><th scope="col" style="width: 46%">品項</th><th scope="col" style="width: 14%; text-align: right">數量</th><th scope="col" style="width: 20%; text-align: right">單價</th><th scope="col" style="width: 20%; text-align: right">小計</th></tr></thead>
+<tbody>
+<tr><td>14 吋商用筆電（合約品項 IT-NB-14）</td><td style="text-align: right">12</td><td style="text-align: right">38,500</td><td style="text-align: right">462,000</td></tr>
+<tr><td>USB-C 擴充座</td><td style="text-align: right">12</td><td style="text-align: right">2,000</td><td style="text-align: right">24,000</td></tr>
+</tbody>
+<tfoot><tr><td>合計（未稅）</td><td><br></td><td><br></td><td style="text-align: right">NT$ 486,000</td></tr></tfoot>
+</table>
+<div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px"><a href="#" style="border: 1px solid #E3E6EB; border-radius: 8px; padding: 8px 12px">報價單.pdf</a><a href="#" style="border: 1px solid #E3E6EB; border-radius: 8px; padding: 8px 12px">到職名單（僅簽核人可見）</a></div>
+</section>
+
+<section class="card" style="padding: 20px" aria-labelledby="approval-act-h">
+<h2 id="approval-act-h" style="margin: 0; font-size: 16px">你的決定</h2>
+<label style="display: block; margin-top: 12px; font-size: 13px; color: #5B6270">意見（退回時必填）<textarea rows="3" style="display: block; width: 100%; box-sizing: border-box; margin-top: 6px; font: inherit; font-size: 14px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 10px"></textarea></label>
+<div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap"><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">同意</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">退回</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">加簽</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">轉交</button></div>
+</section>
+</div>
+
+<section class="card" style="flex: 1 1 280px; min-width: 0; padding: 20px" aria-labelledby="approval-flow-h">
+<h2 id="approval-flow-h" style="margin: 0; font-size: 16px">簽核流程</h2>
+<ol style="list-style: none; margin: 14px 0 0; padding: 0; font-size: 14px">
+<li style="display: flex; gap: 12px; padding-bottom: 18px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; background: #15803D; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center">✓</span><div><div style="font-weight: 600">申請</div><div style="color: #5B6270; font-size: 13px">陳怡君 · 12/17 09:12</div></div></li>
+<li style="display: flex; gap: 12px; padding-bottom: 18px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; background: #15803D; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center">✓</span><div><div style="font-weight: 600">部門主管</div><div style="color: #5B6270; font-size: 13px">吳俊傑 同意 · 12/17 14:40</div><div style="font-size: 13px; margin-top: 4px; background: #F7F8FA; border-radius: 8px; padding: 8px 10px">名額已與人資確認。</div></div></li>
+<li style="display: flex; gap: 12px; padding-bottom: 18px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; background: #2A4FD7; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center">3</span><div><div style="font-weight: 600">財務部經理（你）</div><div style="color: #B45309; font-size: 13px">等待中 · 今天到期</div></div></li>
+<li style="display: flex; gap: 12px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; border: 1px solid #C4C9D2; color: #5B6270; font-size: 13px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">4</span><div><div style="font-weight: 600">財務長</div><div style="color: #5B6270; font-size: 13px">金額超過 NT$ 300,000 才需要</div></div></li>
+</ol>
+<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #EEF0F3; font-size: 13px; color: #5B6270; line-height: 1.6">關卡依「組織主資料」裡的主管關係與核決權限自動算出。主管異動時，進行中的單會自動改派。</div>
+</section>
+</div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-chat" aria-label="訊息">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
+</nav>
+<aside aria-label="頻道與私訊" style="flex: 1 1 260px; max-width: 280px; background: #fff; border-right: 1px solid #E3E6EB; padding: 20px 12px; box-sizing: border-box">
+<div style="padding: 0 8px; font-size: 18px; font-weight: 700">訊息 <span style="font-size: 14px; color: #5B6270; font-weight: 500">Chat</span></div>
+<div style="padding: 14px 8px 6px; font-size: 12px; font-weight: 600; color: #5B6270">頻道</div>
+<a href="#s-chat" aria-current="page" style="display: flex; justify-content: space-between; align-items: center; padding: 9px 10px; border-radius: 8px; background: #EEF2FF; color: #14171C; font-size: 14px"><span><b># 財務部 會計課</b><span class="meta" style="display: block; font-size: 12px">組織頻道</span></span><span class="chip" style="background: #C2410C; color: #fff">3</span></a>
+<a href="#" style="display: block; padding: 9px 10px; border-radius: 8px; color: #14171C; font-size: 14px"># 新竹三廠 2027 歲修<span class="meta" style="display: block; font-size: 12px">專案頻道 · 含外部協力</span></a>
+<a href="#" style="display: block; padding: 9px 10px; border-radius: 8px; color: #14171C; font-size: 14px"># 全公司公告<span class="meta" style="display: block; font-size: 12px">唯讀</span></a>
+<div style="padding: 14px 8px 6px; font-size: 12px; font-weight: 600; color: #5B6270">私訊</div>
+<a href="#" style="display: block; padding: 9px 10px; border-radius: 8px; color: #14171C; font-size: 14px">陳怡君</a>
+<a href="#" style="display: block; padding: 9px 10px; border-radius: 8px; color: #14171C; font-size: 14px">吳俊傑</a>
+<div style="margin: 16px 8px 0; padding: 10px; background: #F7F8FA; border-radius: 10px; font-size: 12px; color: #3F4654; line-height: 1.6">訊息由公司 IM 提供。RQO 負責頻道成員、角色與各服務權限的同步。</div>
+</aside>
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; box-sizing: border-box">
+<header style="background: #fff; border-bottom: 1px solid #E3E6EB; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
+<div><div style="font-weight: 700; font-size: 17px"># 財務部 會計課</div><div class="meta">12 位成員 · 擁有者 王小明（課長）</div></div>
+<a class="btn" href="#s-orgchannel" style="display: inline-flex; align-items: center">頻道設定與成員</a>
+</header>
+<nav aria-label="頻道綁定的服務" style="background: #fff; border-bottom: 1px solid #E3E6EB; padding: 0 24px; display: flex; gap: 22px; font-size: 14px">
+<a href="#s-chat" aria-current="page" style="padding: 10px 0; border-bottom: 2px solid #2A4FD7; color: #14171C; font-weight: 600">訊息</a><a href="#s-announce" style="padding: 10px 0; color: #5B6270">公告</a><a href="#s-calendar" style="padding: 10px 0; color: #5B6270">行事曆</a><a href="#s-km" style="padding: 10px 0; color: #5B6270">文件</a><a href="#s-drive" style="padding: 10px 0; color: #5B6270">檔案</a><a href="#s-approval" style="padding: 10px 0; color: #5B6270">待辦</a>
+</nav>
+<div style="flex: 1; padding: 20px 24px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; gap: 12px"><span style="width: 36px; height: 36px; border-radius: 18px; background: #E8F5EC; color: #15803D; display: flex; align-items: center; justify-content: center; font-weight: 600; flex: none">雅</span><div><div style="font-size: 13px"><b>張雅婷</b> <span class="meta">09:42</span></div><div style="font-size: 14px; line-height: 1.6; margin-top: 2px">年底關帳的報帳截止是 12/27，大家手上的單據記得這週送。</div></div></div>
+<div style="display: flex; gap: 12px"><span style="width: 36px; height: 36px; border-radius: 10px; background: #EEF2FF; color: #2A4FD7; display: flex; align-items: center; justify-content: center; font-weight: 700; flex: none">購</span><div style="min-width: 0; flex: 1; max-width: 620px"><div style="font-size: 13px"><b>採購申請</b> <span class="chip">服務通知</span> <span class="meta">10:05</span></div>
+<div class="card" style="margin-top: 6px; padding: 14px"><div class="meta" style="font-size: 12px"><span class="chip" style="background: #FEF3E2; color: #B45309">今天到期</span> 待你簽核</div><div style="font-weight: 600; font-size: 15px; margin-top: 6px">採購單 PO-2026-1184：筆電 12 台，NT$ 486,000</div><div style="margin-top: 10px; display: flex; gap: 8px"><a class="btn" href="#s-approval" style="display: inline-flex; align-items: center; height: 36px">查看</a><button class="btn p" style="height: 36px">同意</button></div></div></div></div>
+<div style="display: flex; gap: 12px"><span style="width: 36px; height: 36px; border-radius: 18px; background: #FEF3E2; color: #B45309; display: flex; align-items: center; justify-content: center; font-weight: 600; flex: none">志</span><div><div style="font-size: 13px"><b>林志豪</b> <span class="meta">10:12</span></div><div style="font-size: 14px; line-height: 1.6; margin-top: 2px">我 12/23–24 請特休，代理人是美玲，有事找她。</div></div></div>
+</div>
+<label style="margin: 0 24px 24px; display: flex; gap: 10px; align-items: center; background: #fff; border: 1px solid #D5D9E0; border-radius: 10px; padding: 0 12px; height: 48px"><span style="position: absolute; left: -9999px">輸入訊息</span><input type="text" placeholder="傳訊息到 # 財務部 會計課" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent"></label>
+</main>
+</div>
+</section>
+<section class="screen" id="s-km" aria-label="文件">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
+</nav>
+<aside aria-label="文件空間" style="flex: 1 1 250px; max-width: 270px; background: #fff; border-right: 1px solid #E3E6EB; padding: 20px 12px; box-sizing: border-box; font-size: 14px">
+<div style="padding: 0 8px; font-size: 18px; font-weight: 700">文件 <span style="font-size: 14px; color: #5B6270; font-weight: 500">KM</span></div>
+<label style="display: block; margin: 14px 8px 8px"><span style="position: absolute; left: -9999px">搜尋文件</span><input type="text" placeholder="搜尋文件" style="width: 100%; box-sizing: border-box; height: 40px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 0 10px; font: inherit; font-size: 14px"></label>
+<div style="padding: 10px 8px 4px; font-size: 12px; font-weight: 600; color: #5B6270">空間</div>
+<div style="padding: 7px 10px; font-weight: 600">財務部 會計課</div>
+<a href="#" style="display: block; padding: 7px 10px 7px 24px; color: #14171C">作業規範</a>
+<a href="#s-km" aria-current="page" style="display: block; padding: 7px 10px 7px 36px; border-radius: 8px; background: #EEF2FF; color: #14171C; font-weight: 600">差旅報帳作業規範</a>
+<a href="#" style="display: block; padding: 7px 10px 7px 36px; color: #14171C">年底關帳 checklist</a>
+<a href="#" style="display: block; padding: 7px 10px 7px 24px; color: #14171C">會議紀錄</a>
+<div style="padding: 7px 10px; font-weight: 600; margin-top: 6px">新竹三廠 2027 歲修</div>
+<div style="padding: 7px 10px; font-weight: 600">全公司制度</div>
+</aside>
+<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<article style="flex: 999 1 520px; min-width: 0">
+<div class="meta">財務部 會計課 › 作業規範</div>
+<h1 style="margin: 6px 0 0; font-size: 26px">差旅報帳作業規範 v3</h1>
+<div style="margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center"><span class="chip">內部</span><span class="meta">張雅婷 編輯於 12/16 · 被 2 個服務引用</span></div>
+<div class="card" style="margin-top: 16px; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.6"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true" style="flex: none; margin-top: 2px"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><div>權限沿用「財務部 會計課」頻道：課員可編輯，其他部門可檢視。<b>附件「單據範例」另有限制</b>，只有會計課看得到。</div></div>
+<h2 style="font-size: 18px; margin: 24px 0 8px">一、適用範圍</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #2B303A">國內與國外出差的交通、住宿、膳雜費，於返回後 15 日內在「費用報帳」服務送出。</p>
+<h2 style="font-size: 18px; margin: 24px 0 8px">二、應附單據</h2>
+<ul style="margin: 0; padding-left: 22px; font-size: 15px; line-height: 1.9; color: #2B303A"><li>交通：票根或電子票證</li><li>住宿：發票，抬頭為公司全名</li><li>國外：匯率以出差首日台灣銀行牌告為準</li></ul>
+</article>
+<aside style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<section class="card" style="padding: 16px" aria-label="引用此文件的服務"><div style="font-weight: 600; font-size: 14px">引用此文件的服務</div><div style="margin-top: 10px; font-size: 13px; line-height: 1.9"><a href="#">費用報帳</a> · 送出前提示<br><a href="#s-agent">報帳小幫手</a> · 回答問題時引用</div></section>
+<section class="card" style="padding: 16px" aria-label="版本"><div style="font-weight: 600; font-size: 14px">版本</div><div class="meta" style="margin-top: 10px; line-height: 1.9">v3 · 12/16 張雅婷<br>v2 · 2026/06/02 張雅婷<br>v1 · 2025/11/20 林志豪</div></section>
+</aside>
+</main>
+</div>
+</section>
+<section class="screen" id="s-drive" aria-label="檔案">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">檔案 <span style="font-size: 18px; color: #5B6270; font-weight: 500">Drive</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">個人與頻道的雲端檔案集中在這裡。檔案跟著頻道的權限走，分享到頻道外會留下紀錄並提醒擁有者。</p></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">新增資料夾</button><button class="btn p">上傳</button></div>
+</header>
+<div style="margin-top: 18px; display: flex; gap: 6px; flex-wrap: wrap; font-size: 13px"><span style="background: #14171C; color: #fff; border-radius: 999px; padding: 7px 14px">全部</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">我的檔案</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">頻道檔案</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">與我共用</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">最近</span></div>
+<div style="margin-top: 16px; overflow-x: auto">
+<table class="t">
+<thead><tr><th scope="col" style="width: 24%">名稱</th><th scope="col" style="width: 18%">位置</th><th scope="col" style="width: 10%">擁有者</th><th scope="col" style="width: 9%">分級</th><th scope="col" style="width: 29%">誰看得到</th><th scope="col" style="width: 10%">更新</th></tr></thead>
+<tbody><tr><th scope="row" style="font-weight: 600">Q4 預算檢討.xlsx</th><td>財務部 會計課</td><td>王小明</td><td><span class="chip">機密</span></td><td>會計課</td><td>12/18</td></tr><tr><th scope="row" style="font-weight: 600">11 月差旅單據.pdf</th><td>我的檔案</td><td>王小明</td><td><span class="chip">內部</span></td><td>只有我</td><td>12/17</td></tr><tr><th scope="row" style="font-weight: 600">歲修排程 v5.pptx</th><td>新竹三廠 2027 歲修</td><td>陳怡君</td><td><span class="chip">內部</span></td><td>專案成員 · 含 2 位外部協力</td><td>12/16</td></tr><tr><th scope="row" style="font-weight: 600">供應商報價比較.xlsx</th><td>財務部 會計課</td><td>張雅婷</td><td><span class="chip">機密</span></td><td><span class="chip" style="background: #FEF3E2; color: #B45309">會計課 · 另分享給 1 位課外人員</span></td><td>12/15</td></tr></tbody>
+</table>
+</div>
+<div class="card" style="margin-top: 16px; padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; background: #FFFBF5; border-color: #F6D9AE"><div style="font-size: 14px; line-height: 1.6; min-width: 0; flex: 1 1 420px">「供應商報價比較.xlsx」是機密檔案，目前分享給課外人員。頻道規則要求課長每季確認一次。</div><div style="display: flex; gap: 8px"><button class="btn">保留分享</button><button class="btn p">收回分享</button></div></div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-announce" aria-label="公告">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">公告 <span style="font-size: 18px; color: #5B6270; font-weight: 500">Announce</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">公司、部門與頻道的公告。須確認已讀的公告會一直留在最上面，直到你按下「我知道了」。</p></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn p">發布公告</button></div>
+</header>
+<div style="margin-top: 18px; display: flex; gap: 6px; flex-wrap: wrap; font-size: 13px"><span style="background: #14171C; color: #fff; border-radius: 999px; padding: 7px 14px">全部</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">須確認 1</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">我的頻道</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">我發布的</span></div>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<article class="card" style="padding: 18px; border-color: #F0B9A6"><div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><span class="chip" style="background: #C2410C; color: #fff">須確認已讀</span><span class="meta">資安處 · 全公司 · 12/18</span></div><h2 style="margin: 8px 0 0; font-size: 17px">1/1 起所有服務改用公司帳號單一登入</h2><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.7; color: #2B303A">舊的個別帳號密碼將停用。請在 12/31 前用公司帳號登入一次各服務，確認資料已轉移。</p><div style="margin-top: 12px; display: flex; gap: 8px; align-items: center"><button class="btn p">我知道了</button><span class="meta">截止 12/31</span></div></article>
+<article class="card" style="padding: 18px"><div style="display: flex; gap: 8px; align-items: center"><span class="chip">財務部 會計課</span><span class="meta">王小明 · 12/12</span></div><h2 style="margin: 8px 0 0; font-size: 17px">年底關帳：報帳截止 12/27</h2><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.7; color: #2B303A">12/27 之後送出的報帳併入 2027 年 1 月處理。</p></article>
+<article class="card" style="padding: 18px"><div style="display: flex; gap: 8px; align-items: center"><span class="chip">人資處 · 全公司</span><span class="meta">12/16</span></div><h2 style="margin: 8px 0 0; font-size: 17px">2027 年度行事曆與補班日</h2></article>
+</div>
+<aside class="card" style="flex: 1 1 280px; min-width: 0; padding: 18px" aria-label="我發布的公告">
+<div style="font-weight: 600">我發布的：年底關帳</div><div class="meta" style="margin-top: 4px">發到 財務部 會計課 頻道</div>
+<div style="margin-top: 14px; display: flex; align-items: baseline; gap: 6px"><span style="font-size: 28px; font-weight: 700">10</span><span class="meta">/ 12 人已讀</span></div>
+<div style="height: 8px; border-radius: 4px; background: #EEF0F3; margin-top: 8px"><div style="width: 83%; height: 8px; border-radius: 4px; background: #2A4FD7"></div></div>
+<div class="meta" style="margin-top: 10px; line-height: 1.7">未讀：林志豪（休假中）、黃美玲</div>
+<button class="btn" style="margin-top: 12px; width: 100%">提醒未讀的人</button>
+<div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #EEF0F3; font-size: 12px; color: #3F4654; line-height: 1.6">誰能在哪個類別發布，由頻道角色決定：會計課的「編輯」以上才能發到這個頻道。</div>
+</aside>
+</div>
+</main>
+</div>
+</section>
+<section class="screen" id="s-calendar" aria-label="行事曆">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">行事曆 <span style="font-size: 18px; color: #5B6270; font-weight: 500">Calendar</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">個人、頻道與會議室的行事曆疊在一起看。別人的私人事件只顯示「忙碌」。</p></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">今天</button><button class="btn p">新增會議</button></div>
+</header>
+<div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<aside class="card" style="flex: 1 1 220px; max-width: 240px; padding: 16px; font-size: 14px" aria-label="行事曆清單">
+<div style="font-weight: 600; font-size: 13px; color: #3F4654">我的行事曆</div>
+<label style="display: flex; gap: 8px; align-items: center; padding: 6px 0"><input type="checkbox" checked> 王小明</label>
+<div style="font-weight: 600; font-size: 13px; color: #3F4654; margin-top: 10px">頻道行事曆</div>
+<label style="display: flex; gap: 8px; align-items: center; padding: 6px 0"><input type="checkbox" checked> 財務部 會計課</label>
+<label style="display: flex; gap: 8px; align-items: center; padding: 6px 0"><input type="checkbox"> 新竹三廠 2027 歲修</label>
+<div style="font-weight: 600; font-size: 13px; color: #3F4654; margin-top: 10px">會議室</div>
+<label style="display: flex; gap: 8px; align-items: center; padding: 6px 0"><input type="checkbox"> 新竹 A3 樓層</label>
+<a href="#s-agent" style="display: block; margin-top: 12px; font-size: 13px">請 RQO 助理找時間 →</a>
+</aside>
+<div class="card" style="flex: 999 1 560px; min-width: 0; overflow-x: auto">
+<div style="display: grid; grid-template-columns: 64px repeat(5, minmax(min(110px, 100%), 1fr)); grid-template-rows: 40px repeat(9, 56px); min-width: 620px"><div style="grid-column: 2; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週一 12/28</div><div style="grid-column: 3; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週二 12/29</div><div style="grid-column: 4; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週三 12/30</div><div style="grid-column: 5; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週四 12/31</div><div style="grid-column: 6; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週五 1/1 <span style="font-weight: 400; color: #5B6270">開國紀念日</span></div><div style="grid-column: 1; grid-row: 2; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">9:00</div><div style="grid-column: 2; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 3; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">10:00</div><div style="grid-column: 2; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 4; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">11:00</div><div style="grid-column: 2; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 5; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">12:00</div><div style="grid-column: 2; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 6; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">13:00</div><div style="grid-column: 2; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 7; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">14:00</div><div style="grid-column: 2; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 8; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">15:00</div><div style="grid-column: 2; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 9; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">16:00</div><div style="grid-column: 2; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 10; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">17:00</div><div style="grid-column: 2; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 2; grid-row: 2 / 4; margin: 3px 4px; background: #EEF2FF; border-left: 0; border-radius: 8px; padding: 8px; font-size: 13px; color: #14171C; z-index: 1"><b style="color: #2A4FD7">部門週會</b><div class="meta" style="font-size: 12px">會計課 行事曆</div></div><div style="grid-column: 3; grid-row: 7 / 8; margin: 3px 4px; background: #EEF2FF; border-left: 0; border-radius: 8px; padding: 8px; font-size: 13px; color: #14171C; z-index: 1"><b style="color: #2A4FD7">Q4 預算檢討</b><div class="meta" style="font-size: 12px">新竹 A3-12</div></div><div style="grid-column: 4; grid-row: 3 / 5; margin: 3px 4px; background: #F0F2F5; border-left: 0; border-radius: 8px; padding: 8px; font-size: 13px; color: #14171C; z-index: 1"><b style="color: #5B6270">忙碌</b><div class="meta" style="font-size: 12px">私人事件，只顯示忙碌</div></div><div style="grid-column: 5; grid-row: 7 / 8; margin: 3px 4px; background: #E8F5EC; border-left: 0; border-radius: 8px; padding: 8px; font-size: 13px; color: #14171C; z-index: 1"><b style="color: #15803D">供應商會議</b><div class="meta" style="font-size: 12px">視訊</div></div></div>
+</div>
+</div>
+</main>
+</div>
+</section>
 <section class="screen" id="s-catalog" aria-label="服務目錄">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
-<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
-<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
-<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
-<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
-<a class="nav" href="#s-catalog" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>訊息</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
 </nav>
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
 <h1 style="margin: 0; font-size: 26px">服務目錄</h1>
 <p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">公司所有內部服務都在這裡登錄。先找有沒有現成的，再決定要不要自己做。等級標示服務整合到什麼程度：L1 已登錄、L2 已整合、L3 已認證。</p>
+<p style="margin: 8px 0 0; color: #3F4654; font-size: 13px; max-width: 760px; line-height: 1.6">左側欄的 7 個核心服務由平台固定；其他服務可以在服務詳情頁按「釘選到側欄」，放到「更多服務」上方，最多 3 個。管理員也可以依客群預先釘選，例如 RD 的「開發」、HR 的「人事」。</p>
 
 <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
 <label style="flex: 1 1 360px; max-width: 560px; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #D5D9E0; border-radius: 10px; height: 44px; padding: 0 14px; box-sizing: border-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6270" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="text" aria-label="搜尋服務" placeholder="搜尋服務名稱、用途或負責團隊" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent"></label>
@@ -285,7 +673,7 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 <a href="#" style="font-size: 13px">管理推薦設定</a>
 </div>
 
-<div style="margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px">
+<div style="margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 14px">
 
 <a class="svc" href="#s-servicedetail">
 <div style="display: flex; gap: 12px; align-items: center"><span style="width: 44px; height: 44px; border-radius: 10px; background: #EEF2FF; color: #2A4FD7; display: flex; align-items: center; justify-content: center; font-weight: 700">購</span><div style="min-width: 0"><div style="font-weight: 600">採購申請</div><div style="font-size: 12px; color: #5B6270">採購處 · 供應鏈系統組</div></div></div>
@@ -331,13 +719,17 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </section>
 <section class="screen" id="s-servicedetail" aria-label="服務詳情與授權">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
-<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
-<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
-<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
-<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
-<a class="nav" href="#s-catalog" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>訊息</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
 </nav>
 <main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
 <a href="#s-catalog" style="font-size: 13px">← 服務目錄</a>
@@ -347,7 +739,7 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 <div style="min-width: 0"><h1 style="margin: 0; font-size: 26px">採購申請</h1><div style="font-size: 14px; color: #5B6270; margin-top: 4px">負責團隊 採購處 供應鏈系統組 · 維護者 周建宏</div>
 <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; font-size: 12px"><span style="background: #E8F5EC; color: #15803D; border-radius: 6px; padding: 2px 8px">L3 已認證</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">資料分級：機密</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">v4.2 · 12/02 更新</span></div></div>
 </div>
-<div style="display: flex; gap: 10px"><a class="btn" href="#" style="display: inline-flex; align-items: center; border: 1px solid #D5D9E0; color: #14171C; background: #fff">聯絡負責團隊</a><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">開始使用</button></div>
+<div style="display: flex; gap: 10px"><a class="btn" href="#" style="display: inline-flex; align-items: center; border: 1px solid #D5D9E0; color: #14171C; background: #fff">聯絡負責團隊</a><button class="btn" style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid #D5D9E0; color: #14171C; background: #fff"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 4h6l-1 6 3 3H7l3-3z"/><path d="M12 13v7"/></svg>釘選到側欄</button><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">開始使用</button></div>
 </header>
 
 <div role="tablist" aria-label="服務資訊" style="margin-top: 24px; display: flex; gap: 24px; border-bottom: 1px solid #E3E6EB; font-size: 14px">
@@ -358,8 +750,8 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </div>
 
 <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<section class="card" style="flex: 999 1 520px; min-width: 0; padding: 22px" aria-labelledby="perm-h">
-<h2 id="perm-h" style="margin: 0; font-size: 18px">這個服務會用到哪些權限</h2>
+<section class="card" style="flex: 999 1 520px; min-width: 0; padding: 22px" aria-labelledby="servicedetail-perm-h">
+<h2 id="servicedetail-perm-h" style="margin: 0; font-size: 18px">這個服務會用到哪些權限</h2>
 <p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">分成三種：代表你做事、以服務自己的身分做事、只限某一個範圍。你只需要同意第一種，另外兩種由管理員或範圍負責人核准。</p>
 
 <h3 style="margin: 22px 0 4px; font-size: 15px; display: flex; gap: 8px; align-items: center"><span style="width: 24px; height: 24px; border-radius: 12px; background: #EEF2FF; color: #2A4FD7; font-size: 13px; display: inline-flex; align-items: center; justify-content: center">1</span>代表你做事（需要你同意）</h3>
@@ -379,92 +771,19 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </section>
 
 <aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<section class="card" style="padding: 20px" aria-labelledby="scope-h">
-<h2 id="scope-h" style="margin: 0; font-size: 16px">誰能用、能看到誰</h2>
+<section class="card" style="padding: 20px" aria-labelledby="servicedetail-scope-h">
+<h2 id="servicedetail-scope-h" style="margin: 0; font-size: 16px">誰能用、能看到誰</h2>
 <div style="margin-top: 12px; font-size: 13px; color: #5B6270">可用範圍（誰看得到這個服務）</div>
 <div style="font-size: 14px; margin-top: 4px; line-height: 1.55">全公司正職員工，不含外包與訪客帳號</div>
 <div style="margin-top: 14px; font-size: 13px; color: #5B6270">資料範圍（服務能讀取哪些人的資料）</div>
 <div style="font-size: 14px; margin-top: 4px; line-height: 1.55">全公司部門樹；個人資料只讀到姓名、部門、主管，不含手機與住址</div>
 </section>
-<section class="card" style="padding: 20px" aria-labelledby="sla-h">
-<h2 id="sla-h" style="margin: 0; font-size: 16px">服務狀態</h2>
+<section class="card" style="padding: 20px" aria-labelledby="servicedetail-sla-h">
+<h2 id="servicedetail-sla-h" style="margin: 0; font-size: 16px">服務狀態</h2>
 <div style="display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 14px"><span style="width: 10px; height: 10px; border-radius: 5px; background: #15803D"></span>正常運作</div>
 <div style="font-size: 13px; color: #5B6270; margin-top: 8px; line-height: 1.6">服務水準目標 99.9% · 值班窗口 供應鏈系統組<br>每次存取都記錄在稽核紀錄</div>
 </section>
 </aside>
-</div>
-</main>
-</div>
-</section>
-<section class="screen" id="s-approval" aria-label="簽核詳情">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
-<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
-<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
-<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
-<a class="nav" href="#s-approval" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
-<a class="nav" href="#s-catalog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>訊息</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
-</nav>
-
-<aside aria-label="待辦清單" style="flex: 1 1 300px; max-width: 320px; background: #fff; border-right: 1px solid #E3E6EB; padding: 20px 0">
-<div style="padding: 0 20px; font-size: 18px; font-weight: 700">待我簽核</div>
-<div style="padding: 0 20px; font-size: 13px; color: #5B6270; margin-top: 4px">2 件 · 來自 2 個服務</div>
-<div style="margin-top: 14px">
-<a href="#s-approval" style="display: block; padding: 14px 20px; background: #EEF2FF; border-left: 3px solid #2A4FD7; color: #14171C"><div style="font-size: 12px; color: #B45309">今天到期 · 採購系統</div><div style="font-weight: 600; font-size: 14px; margin-top: 4px">PO-2026-1184 筆電 12 台</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">陳怡君 · NT$ 486,000</div></a>
-<a href="#" style="display: block; padding: 14px 20px; color: #14171C; border-bottom: 1px solid #EEF0F3"><div style="font-size: 12px; color: #5B6270">假勤系統</div><div style="font-weight: 600; font-size: 14px; margin-top: 4px">林志豪 特休 2 天</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">12/23–12/24</div></a>
-</div>
-<div style="padding: 18px 20px 0; font-size: 13px; color: #5B6270">已處理 · 本週 7 件</div>
-</aside>
-
-<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
-<div style="font-size: 13px; color: #5B6270">採購系統 · 由 採購申請 服務提供</div>
-<h1 style="margin: 6px 0 0; font-size: 24px">採購單 PO-2026-1184：筆電 12 台</h1>
-<div style="margin-top: 8px; font-size: 14px; color: #5B6270">申請人 陳怡君（資訊處）· 送出 12/17 09:12 · 今天 18:00 前未處理會通知你的代理人</div>
-
-<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-
-<section class="card" style="padding: 18px 20px; background: #F5F7FF; border-color: #DCE3FB" aria-labelledby="sum-h">
-<h2 id="sum-h" style="margin: 0; font-size: 15px; display: flex; gap: 8px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>RQO 助理摘要</h2>
-<ul style="margin: 10px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.7; color: #2B303A">
-<li>新人到職用筆電，與 11 月人資核定的 12 個名額一致。</li>
-<li>單價與 2026 年度合約價相同，未超出資訊處預算餘額。</li>
-<li>金額在你的核決權限內（經理 NT$ 500,000 以下），下一關是財務長。</li>
-</ul>
-<div style="margin-top: 8px; font-size: 12px; color: #5B6270">摘要僅供參考，依據是你有權看到的資料；決定仍由你做。</div>
-</section>
-
-<section class="card" style="padding: 20px" aria-labelledby="items-h">
-<h2 id="items-h" style="margin: 0 0 12px; font-size: 16px">品項</h2>
-<table class="t">
-<thead><tr><th scope="col" style="width: 46%">品項</th><th scope="col" style="width: 14%; text-align: right">數量</th><th scope="col" style="width: 20%; text-align: right">單價</th><th scope="col" style="width: 20%; text-align: right">小計</th></tr></thead>
-<tbody>
-<tr><td>14 吋商用筆電（合約品項 IT-NB-14）</td><td style="text-align: right">12</td><td style="text-align: right">38,500</td><td style="text-align: right">462,000</td></tr>
-<tr><td>USB-C 擴充座</td><td style="text-align: right">12</td><td style="text-align: right">2,000</td><td style="text-align: right">24,000</td></tr>
-</tbody>
-<tfoot><tr><td>合計（未稅）</td><td><br></td><td><br></td><td style="text-align: right">NT$ 486,000</td></tr></tfoot>
-</table>
-<div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px"><a href="#" style="border: 1px solid #E3E6EB; border-radius: 8px; padding: 8px 12px">報價單.pdf</a><a href="#" style="border: 1px solid #E3E6EB; border-radius: 8px; padding: 8px 12px">到職名單（僅簽核人可見）</a></div>
-</section>
-
-<section class="card" style="padding: 20px" aria-labelledby="fo-act-h">
-<h2 id="fo-act-h" style="margin: 0; font-size: 16px">你的決定</h2>
-<label style="display: block; margin-top: 12px; font-size: 13px; color: #5B6270">意見（退回時必填）<textarea rows="3" style="display: block; width: 100%; box-sizing: border-box; margin-top: 6px; font: inherit; font-size: 14px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 10px"></textarea></label>
-<div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap"><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">同意</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">退回</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">加簽</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">轉交</button></div>
-</section>
-</div>
-
-<section class="card" style="flex: 1 1 280px; min-width: 0; padding: 20px" aria-labelledby="flow-h">
-<h2 id="flow-h" style="margin: 0; font-size: 16px">簽核流程</h2>
-<ol style="list-style: none; margin: 14px 0 0; padding: 0; font-size: 14px">
-<li style="display: flex; gap: 12px; padding-bottom: 18px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; background: #15803D; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center">✓</span><div><div style="font-weight: 600">申請</div><div style="color: #5B6270; font-size: 13px">陳怡君 · 12/17 09:12</div></div></li>
-<li style="display: flex; gap: 12px; padding-bottom: 18px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; background: #15803D; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center">✓</span><div><div style="font-weight: 600">部門主管</div><div style="color: #5B6270; font-size: 13px">吳俊傑 同意 · 12/17 14:40</div><div style="font-size: 13px; margin-top: 4px; background: #F7F8FA; border-radius: 8px; padding: 8px 10px">名額已與人資確認。</div></div></li>
-<li style="display: flex; gap: 12px; padding-bottom: 18px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; background: #2A4FD7; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center">3</span><div><div style="font-weight: 600">財務部經理（你）</div><div style="color: #B45309; font-size: 13px">等待中 · 今天到期</div></div></li>
-<li style="display: flex; gap: 12px"><span style="flex: 0 0 24px; height: 24px; border-radius: 12px; border: 1px solid #C4C9D2; color: #5B6270; font-size: 13px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">4</span><div><div style="font-weight: 600">財務長</div><div style="color: #5B6270; font-size: 13px">金額超過 NT$ 300,000 才需要</div></div></li>
-</ol>
-<div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #EEF0F3; font-size: 13px; color: #5B6270; line-height: 1.6">關卡依「組織主資料」裡的主管關係與核決權限自動算出。主管異動時，進行中的單會自動改派。</div>
-</section>
 </div>
 </main>
 </div>
@@ -504,12 +823,18 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </div></div></section>
 <section class="screen" id="s-rd" aria-label="RD 首頁">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
-<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
-<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
-<a class="nav" href="#" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>開發</a>
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-rd" title="開發（Dev）" aria-label="開發（Dev）" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><span>開發</span></span></a>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
 </nav>
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
 <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px">
@@ -517,7 +842,7 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 <span style="font-size: 13px; background: #FEF3E2; color: #B45309; border-radius: 999px; padding: 6px 12px">值班中 · 目前無告警</span>
 </div>
 
-<div style="margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 20px; align-items: start">
+<div style="margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px; align-items: start">
 <section class="card" aria-labelledby="rd-todo">
 <h2 id="rd-todo" style="margin: 0 0 4px; font-size: 17px">待辦</h2>
 <div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">程式碼審查 · Git 服務</div><div style="font-weight: 600; margin-top: 4px">fw-core #2291 開機流程重構，等你審</div></div><a href="#" style="font-size: 13px">開啟</a></div>
@@ -553,11 +878,18 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </section>
 <section class="screen" id="s-hr" aria-label="人事異動">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
-<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
-<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
-<a class="nav" href="#" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.6c2 .7 3.4 2.6 4 5.4"/></svg>人事</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-hr" title="人事（HR）" aria-label="人事（HR）" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.6c2 .7 3.4 2.6 4 5.4"/></svg><span>人事</span></span></a>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
 </nav>
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
 <div style="font-size: 13px; color: #5B6270">人事 › 異動預覽</div>
@@ -651,49 +983,19 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </main>
 </div>
 </section>
-<section class="screen" id="s-reference" aria-label="參考對照">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1280px; margin: 0 auto; padding: 48px 32px 56px; box-sizing: border-box">
-<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計參考</div>
-<h1 style="margin: 8px 0 0; font-size: 32px">每個畫面借了誰的做法，又改了什麼</h1>
-<p style="margin: 10px 0 0; font-size: 15px; color: #3F4654; max-width: 860px; line-height: 1.7">RQO 是獨立網頁工作台，不是聊天軟體。所以從四家借的多半是「工作台、待辦、目錄、授權」這幾層，聊天與頻道的結構留給公司 IM。畫面上的公司、人名與數字都是示意。</p>
-
-<div style="margin-top: 28px; overflow-x: auto">
-<table class="t">
-<thead><tr><th scope="col" style="width: 18%">RQO 的設計</th><th scope="col" style="width: 30%">參考來源</th><th scope="col" style="width: 52%">RQO 的調整</th></tr></thead>
-<tbody>
-<tr><th scope="row">左側主選單</th><td>Teams 左側 app 列；飛書側欄</td><td>只放首頁、待辦、服務、訊息、文件五項。服務再多也不佔主選單，避免 186 個服務擠進側欄。</td></tr>
-<tr><th scope="row">首頁與常用服務格</th><td>釘釘工作台；飛書工作台</td><td>格子依部門與角色推薦，而且只出現使用者本來就有權用的服務。</td></tr>
-<tr><th scope="row">統一待辦，卡片上直接處理</th><td>Teams Adaptive Cards；Slack Block Kit；釘釘待辦</td><td>每筆都標明「來自哪個服務」，同意與退回可以在首頁完成，細節再點進去看。</td></tr>
-<tr><th scope="row">動態</th><td>Teams 活動摘要</td><td>只收服務事件（結案、被提及、預約成功），不收聊天訊息。</td></tr>
-<tr><th scope="row">RQO 助理</th><td>Copilot in Teams；Slack AI；飛書智能夥伴</td><td>畫面上直接寫出邊界：只看得到你本來看得到的資料，做的事都進稽核紀錄。</td></tr>
-<tr><th scope="row">服務目錄</th><td>Teams 應用商店；Slack Marketplace；飛書應用目錄</td><td>用 L1–L3 整合等級與資料分級取代評分與下載數；L1 服務會明講「需另外登入、不進統一待辦」。</td></tr>
-<tr><th scope="row">授權同意分三層</th><td>Entra ID 的委派與應用程式權限；Teams 的 RSC；釘釘與飛書的「可用範圍／資料範圍」</td><td>把三層權限和兩種範圍放在同一頁：使用者只同意第一層，另外兩層顯示誰核准、何時核准。</td></tr>
-<tr><th scope="row">簽核詳情</th><td>釘釘 OA 審批；飛書審批</td><td>加上 AI 摘要與核決權限提示；關卡由組織主資料自動算出，主管異動時自動改派。</td></tr>
-<tr><th scope="row">FO 手機版</th><td>釘釘與飛書的行動版工作台</td><td>四個大按鈕、公告朗讀、多語切換、一鍵確認已讀；不放搜尋與服務目錄。</td></tr>
-<tr><th scope="row">人事異動預覽</th><td>Entra ID 帳號生命週期；釘釘與飛書的通訊錄變更事件</td><td>以生效日為準，生效前先預覽各服務會做什麼；沒接異動事件的 L1 服務標成「需人工」。</td></tr>
-<tr><th scope="row">開發者主控台</th><td>Teams Developer Portal；Slack 應用設定頁；飛書開發者後台</td><td>上架步驟直接對應 L2 檢查項目，自動檢查沒過的地方附範例程式。</td></tr>
-<tr><th scope="row">命令列工具</th><td>Teams developer CLI；Slack CLI</td><td>與網頁同一套身分與權限，可以檢查服務是否符合 L2。</td></tr>
-</tbody>
-</table>
-</div>
-
-<h2 style="margin: 36px 0 0; font-size: 20px">刻意沒有採用的</h2>
-<div style="margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; font-size: 14px; line-height: 1.65">
-<div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px"><div style="font-weight: 600">Slack 的多工作區切換</div><div style="color: #3F4654; margin-top: 6px">10 萬人是同一個組織，用客群與部門分眾就夠了，不再切成多個空間。</div></div>
-<div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px"><div style="font-weight: 600">釘釘 DING 式強提醒</div><div style="color: #3F4654; margin-top: 6px">只保留給「須確認已讀」的公告，其他通知一律走統一待辦，避免人人都被打斷。</div></div>
-<div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px"><div style="font-weight: 600">Teams 的團隊與頻道結構</div><div style="color: #3F4654; margin-top: 6px">協作對話留在公司 IM。RQO 把待辦與通知推到 IM，但不在工作台裡重做一套聊天。</div></div>
-</div>
-</div>
-</section>
 <section class="screen" id="s-channel" aria-label="專案頻道">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
-<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
-<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
-<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
-<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
-<a class="nav" href="#s-catalog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
-<a class="nav" href="#s-channel" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><circle cx="17" cy="10" r="2.4"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M15 15.2c2.6-.4 4.6.9 5.2 3.8"/></svg>頻道</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
 </nav>
 <main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
 <a href="#" style="font-size: 13px">← 我的頻道</a>
@@ -793,13 +1095,17 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </section>
 <section class="screen" id="s-orgchannel" aria-label="組織頻道">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
-<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
-<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
-<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
-<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
-<a class="nav" href="#s-catalog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
-<a class="nav" href="#s-orgchannel" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><circle cx="17" cy="10" r="2.4"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M15 15.2c2.6-.4 4.6.9 5.2 3.8"/></svg>頻道</a>
-<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
+<a href="#s-main" aria-label="RQO 首頁" title="RQO 首頁" style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px">RQO</a>
+<a class="nav" href="#s-agent" title="AI Agent" aria-label="AI Agent"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg><span>AI Agent</span></span></a>
+<a class="nav" href="#s-approval" title="待辦（Task）" aria-label="待辦（Task），4 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">4</span><span>待辦</span></span></a>
+<a class="nav" href="#s-chat" title="訊息（Chat）" aria-label="訊息（Chat），有新訊息" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span aria-hidden="true" style="position: absolute; top: 6px; right: 14px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span><span>訊息</span></span></a>
+<a class="nav" href="#s-km" title="文件（KM）" aria-label="文件（KM）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>文件</span></span></a>
+<a class="nav" href="#s-drive" title="檔案（Drive）" aria-label="檔案（Drive）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>檔案</span></span></a>
+<a class="nav" href="#s-announce" title="公告（Announce）" aria-label="公告（Announce），1 則未處理"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9.5a3.5 3.5 0 0 1 0 5"/></svg><span aria-hidden="true" style="position: absolute; top: 3px; right: 9px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 5px; border-radius: 9px; background: #C2410C; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center">1</span><span>公告</span></span></a>
+<a class="nav" href="#s-calendar" title="行事曆（Calendar）" aria-label="行事曆（Calendar）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>行事曆</span></span></a>
+<div role="separator" style="width: 40px; height: 1px; background: #E3E6EB; margin: 6px 0"></div>
+<a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
 </nav>
 <main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
 <a href="#" style="font-size: 13px">← 我的頻道</a>
@@ -904,12 +1210,73 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </main>
 </div>
 </section>
+<section class="screen" id="s-reference" aria-label="參考對照">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1280px; margin: 0 auto; padding: 44px 32px 56px; box-sizing: border-box">
+<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計參考</div>
+<h1 style="margin: 8px 0 0; font-size: 32px">RQO 的每個概念，參考了哪些服務</h1>
+<p style="margin: 10px 0 0; font-size: 15px; color: #3F4654; max-width: 880px; line-height: 1.7">選一個概念，看它借了誰的做法、RQO 改了什麼、為什麼這樣改。也可以用平台或主題篩選，或切到對照矩陣一次看全部。畫面中的人名與數字皆為示意。</p>
+
+<div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div role="group" aria-label="篩選平台" id="rf-plats" style="display: flex; gap: 6px; flex-wrap: wrap"></div>
+<div role="group" aria-label="切換檢視" style="display: flex; gap: 6px"><button class="pill" id="rf-list">概念清單</button><button class="pill" id="rf-matrix">對照矩陣</button></div>
+</div>
+<div role="group" aria-label="篩選主題" style="margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center"><span id="rf-cats" style="display: contents"></span><span id="rf-count" style="font-size: 13px; color: #5B6270; margin-left: 6px"></span></div>
+<div id="rf-view"></div>
+<h2 style="margin: 40px 0 0; font-size: 20px">刻意沒有採用的</h2>
+<div style="margin-top: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px; font-size: 14px; line-height: 1.65"><div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; background: #fff"><div style="font-weight: 600">Slack 的多工作區切換</div><div style="color: #3F4654; margin-top: 6px">10 萬人是同一個組織，用客群與部門分眾就夠了，不再切成多個空間。</div></div><div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; background: #fff"><div style="font-weight: 600">釘釘 DING 式強提醒</div><div style="color: #3F4654; margin-top: 6px">只保留給「須確認已讀」的公告，其他通知一律走統一待辦。</div></div><div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; background: #fff"><div style="font-weight: 600">Teams 的團隊與頻道結構</div><div style="color: #3F4654; margin-top: 6px">協作對話留在公司 IM；RQO 把待辦與通知推到 IM，但不重做聊天。</div></div></div>
+</div>
+</section>
+<script>
+(function(){var D={"P": [["t", "Teams"], ["s", "Slack"], ["d", "釘釘"], ["f", "飛書"], ["o", "其他平台"]], "C": [{"id": "rail", "cat": "ui", "name": "左側主選單：7 個核心服務＋更多服務", "screen": "Main", "p": "tsdf", "b": [["t", "Teams 左側 app 列：管理員用 app setup policy 為不同使用者釘選 app、決定順序，也能決定使用者可否自行釘選；同一組釘選在手機版顯示在底部"], ["s", "Slack 導覽列：首頁、私訊、動態等分頁；沒勾選的項目收進「更多」，使用者可自行調整順序"], ["d", "釘釘工作台：核心功能以外的應用集中在工作台，以圖示格瀏覽"], ["f", "飛書側欄：訊息、日曆、雲文檔等核心功能各占一格；飛書專案可把工作項「pin 到導航欄」"]], "adj": "側欄固定 7 個平台核心服務：AI Agent、待辦、訊息、文件、檔案、公告、行事曆。分隔線下放管理員依客群釘選、或使用者自己釘選的服務（最多 3 個），最後是「更多服務」，進入服務目錄。RQO 標誌就是首頁。每一格都能點進對應服務，未處理數量用紅色徽章標示。", "why": "核心服務由平台自己提供（1st party），每個人每天都會用，位置固定才記得住；各客群需要的服務用釘選補上，不必為每個客群各做一套選單。", "src": [["Microsoft Learn：Teams app setup policies", "https://learn.microsoft.com/microsoftteams/teams-app-setup-policies"], ["Slack：Adjust your sidebar preferences", "https://slack.com/help/articles/212596808"], ["飛書：飛書項目導航欄介紹", "https://www.feishu.cn/content/1zwvmup9"], ["飛書：飛書項目之任務配置（pin 到導航欄）", "https://www.feishu.cn/content/2cmczdvr"]]}, {"id": "home", "cat": "ui", "name": "首頁工作台與常用服務", "screen": "Main", "p": "df", "b": [["d", "釘釘工作台：服務以圖示格排列"], ["f", "飛書工作台：依角色推薦應用"]], "adj": "格子依部門與角色推薦，只出現使用者本來就有權使用的服務。", "why": "推薦也是一種存取：看不到沒權限的服務，就不會產生「點進去才被拒絕」的挫折，也不洩漏有哪些系統。", "src": [["飛書開放平台：應用可用範圍", "https://open.feishu.cn/llms.txt"]]}, {"id": "todo", "cat": "ui", "name": "統一待辦，卡片上直接處理", "screen": "Main", "p": "tsd", "b": [["t", "Teams Adaptive Cards：卡片上可直接按同意"], ["s", "Slack Block Kit：訊息內互動元件"], ["d", "釘釘待辦：各應用待辦匯聚到同一處"]], "adj": "每筆都寫明「來自哪個服務」；能在列上完成的動作就放在列上，細節再點進去看。", "why": "10 萬人不可能記得每張單在哪個系統；但只聚合不標來源，出問題時使用者不知道該找誰。", "src": [["Microsoft Learn：Teams platform", "https://learn.microsoft.com/microsoftteams/platform/"]]}, {"id": "activity", "cat": "ui", "name": "動態", "screen": "Main", "p": "t", "b": [["t", "Teams 活動摘要：被提及、回覆、應用通知集中一處"]], "adj": "只收服務事件（結案、被提及、預約成功），不收聊天訊息，聊天留在公司 IM。", "why": "RQO 不重做 IM；動態只回答「我的服務有什麼變化」。", "src": [["Microsoft Teams 產品頁", "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software"]]}, {"id": "ai", "cat": "ui", "name": "RQO 助理", "screen": "Agent", "p": "tsf", "b": [["t", "Copilot in Teams 與 Facilitator：會議與聊天摘要"], ["s", "Slack AI：頻道摘要；管理員可限制 AI 存取特定頻道"], ["f", "飛書智能夥伴：企業內的 AI 助理"]], "adj": "畫面直接寫出邊界：只看得到你本來看得到的資料、動作留紀錄、決定仍由人做；摘要寫依據。", "why": "Security first：AI 不能成為繞過權限的捷徑，使用者也要知道摘要從哪裡來。", "src": [["Slack 企業設定與權限", "https://slack.com/help/categories/200122103"]]}, {"id": "catalog", "cat": "ui", "name": "服務目錄與整合等級", "screen": "Catalog", "p": "tsf", "b": [["t", "Teams 應用商店：應用上架審查後供全組織安裝"], ["s", "Slack Marketplace：應用審核與管理員核准"], ["f", "飛書應用目錄：企業自建與商店應用並列"]], "adj": "用 L1–L3 整合等級與資料分級取代評分與下載數；L1 服務明講「需另外登入、不進統一待辦」。", "why": "內部服務沒有競爭市場，評分沒有意義；使用者真正需要知道的是「能不能放心用、資料多敏感」。", "src": [["Slack：應用管理與核准", "https://api.slack.com/resources/slack-for-admins/app-management"]]}, {"id": "consent", "cat": "iam", "name": "三層授權同意", "screen": "ServiceDetail", "p": "tsdf", "b": [["t", "Entra ID 委派與應用程式權限；Teams 的資源特定同意（RSC），只授權單一團隊或聊天"], ["s", "Slack 細分權限的 bot token 與 user token"], ["d", "釘釘權限點加「權限範圍」限定部門"], ["f", "飛書「可用範圍」與「通訊錄權限範圍」分開設定"]], "adj": "三層權限（代表你、服務自己、只限某範圍）和兩種範圍（誰能用、能讀誰）放在同一頁；顯示誰、何時核准。", "why": "使用者只需要同意與自己有關的那一層；另外兩層由管理員或範圍負責人負責，責任清楚。", "src": [["Microsoft Learn：Resource-specific consent", "https://learn.microsoft.com/en-us/microsoftteams/resource-specific-consent"], ["Slack：Token types", "https://docs.slack.dev/authentication/tokens"], ["飛書開放平台：access token", "https://open.feishu.cn/llms.txt"]]}, {"id": "approval", "cat": "ui", "name": "簽核詳情與流程", "screen": "Approval", "p": "df", "b": [["d", "釘釘 OA 審批：依部門主管自動決定審批人"], ["f", "飛書審批：原生與三方審批共用流程"]], "adj": "加上 AI 摘要與核決權限提示；關卡由組織主資料自動算出，主管異動時自動改派。", "why": "審批的難點不是畫面，是「誰該簽」；把它交給組織主資料，各服務就不必各自維護主管關係。", "src": [["SP 平台架構文件（專案內）", ""]]}, {"id": "fo", "cat": "ui", "name": "FO 手機版", "screen": "FO", "p": "df", "b": [["d", "釘釘行動版工作台"], ["f", "飛書行動版工作台"]], "adj": "四個大按鈕、公告朗讀、多語切換、一鍵確認已讀；不放搜尋與服務目錄。", "why": "現場人員時間短、多語、常戴手套；介面要能在幾秒內完成一件事。", "src": []}, {"id": "hr", "cat": "iam", "name": "人事異動預覽", "screen": "HR", "p": "odf", "b": [["o", "Microsoft Entra ID 帳號生命週期與存取覆核"], ["d", "釘釘通訊錄變更事件"], ["f", "飛書通訊錄事件（員工入職、離職、異動）"]], "adj": "以生效日為準，生效前先預覽各服務會做什麼；沒接異動事件的 L1 服務標成「需人工」。", "why": "離職與調職是最常見的權限破口；預覽讓 HR 在生效前就看到遺漏。", "src": [["Microsoft Learn：Entra access reviews", "https://learn.microsoft.com/en-us/entra/id-governance/deploy-access-reviews"]]}, {"id": "console", "cat": "dev", "name": "開發者主控台與上架等級", "screen": "ITConsole", "p": "tsf", "b": [["t", "Teams Developer Portal：manifest、bot 註冊、送審"], ["s", "Slack 應用設定頁：權限、事件、安裝"], ["f", "飛書開發者後台：權限申請與版本發布"]], "adj": "上架步驟直接對應 L2 檢查項目；自動檢查沒過的地方附範例程式。", "why": "好走的路就是標準的路：讓遵循標準比繞過標準更省事。", "src": [["Microsoft Learn：Teams platform", "https://learn.microsoft.com/microsoftteams/platform/"]]}, {"id": "cli", "cat": "dev", "name": "命令列工具", "screen": "RD", "p": "ts", "b": [["t", "Teams developer CLI"], ["s", "Slack CLI"]], "adj": "與網頁同一套身分與權限；可以直接檢查服務是否符合 L2。", "why": "RD 習慣在終端機工作；CLI 讓上架檢查能放進他們既有的流程。", "src": [["Slack：Token types（service token）", "https://docs.slack.dev/authentication/tokens"]]}, {"id": "mcp", "cat": "dev", "name": "一個後端，多個入口（MCP）", "screen": "RD", "p": "tsf", "b": [["t", "Teams agent 在同一程式同時提供 /api/messages 與 /mcp"], ["s", "Slack 提供 MCP server"], ["f", "飛書開放平台 MCP 工具"]], "adj": "服務的商業邏輯寫一次，透過 MCP 工具目錄讓任何 AI 客戶端使用，權限沿用同一套。", "why": "未來接 IM、Slack 或內部 AI 助理時，只需要換最外層的轉接器。", "src": [["飛書開放平台：MCP 進階設定", "https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/advanced-configuration.md"]]}, {"id": "guard", "cat": "iam", "name": "護欄層與資訊屏障", "screen": "", "p": "tso", "b": [["t", "Microsoft Purview 資訊屏障：阻止特定人員在 Teams 互相聊天、開會"], ["s", "Slack 組織層強制設定，工作區管理員不能覆蓋"], ["o", "Google Cloud 先評估 deny；AWS 以 SCP 設組織護欄"]], "adj": "在三層授權之前加一層不可覆蓋的規則：組織 Deny、人與人的資訊屏障、主體類型上限。", "why": "平台建在 IM 上，「誰能看見誰」是日常操作；這一層目前還在討論中，尚未畫成畫面。", "src": [["Microsoft Learn：Information barriers in Teams", "https://learn.microsoft.com/purview/information-barriers-teams"], ["Google Cloud：Deny policies", "https://cloud.google.com/iam/docs/deny-overview"]]}, {"id": "lifecycle", "cat": "iam", "name": "權限生命週期（JIT、覆核）", "screen": "", "p": "o", "b": [["o", "Microsoft Entra PIM：特權角色需要時才啟用；存取覆核定期檢查"]], "adj": "管理員類權限改為需要時申請、到期收回，並每季覆核。", "why": "常駐的管理員權限是最大的風險；尚未畫成畫面，列在權限模型的待決定事項。", "src": [["Microsoft Learn：Privileged Identity Management", "https://learn.microsoft.com/en-us/training/modules/examine-privileged-identity-management/2-explore-privileged-identity-management"]]}], "CAT": {"ui": "介面", "iam": "身分與權限", "dev": "開發者"}, "SCREEN": {"Main": "首頁工作台", "Catalog": "服務目錄", "ServiceDetail": "服務詳情與授權", "Approval": "簽核詳情", "FO": "FO 現場版", "HR": "人事異動", "ITConsole": "服務上架主控台", "RD": "RD 首頁", "Agent": "AI Agent", "Chat": "訊息", "KM": "文件", "Drive": "檔案", "Announce": "公告", "Calendar": "行事曆"}, "SCREEN_ID": {"Main": "#s-main", "Catalog": "#s-catalog", "ServiceDetail": "#s-servicedetail", "Approval": "#s-approval", "FO": "#s-fo", "HR": "#s-hr", "ITConsole": "#s-itconsole", "RD": "#s-rd", "Agent": "#s-agent", "Chat": "#s-chat", "KM": "#s-km", "Drive": "#s-drive", "Announce": "#s-announce", "Calendar": "#s-calendar"}};
+var st={sel:'consent',plat:'all',cat:'all',view:'list'};
+var PN={};D.P.forEach(function(p){PN[p[0]]=p[1]});
+var ON='background:#14171C;color:#fff;border-color:#14171C',OFF='background:#fff;color:#14171C;border-color:#D5D9E0';
+function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function $(id){return document.getElementById(id)}
+function set(k,v){st[k]=v;render()}
+function pills(el,list,key){el.innerHTML='';list.forEach(function(p){var b=document.createElement('button');b.className='pill';b.textContent=p[1];b.setAttribute('style',st[key]===p[0]?ON:OFF);b.setAttribute('aria-pressed',st[key]===p[0]);b.onclick=function(){set(key,p[0])};el.appendChild(b)})}
+function render(){
+ pills($('rf-plats'),[['all','全部平台']].concat(D.P),'plat');
+ pills($('rf-cats'),[['all','全部主題']].concat(Object.keys(D.CAT).map(function(k){return[k,D.CAT[k]]})),'cat');
+ $('rf-list').setAttribute('style',st.view==='list'?ON:OFF);$('rf-matrix').setAttribute('style',st.view==='matrix'?ON:OFF);
+ $('rf-list').setAttribute('aria-pressed',st.view==='list');$('rf-matrix').setAttribute('aria-pressed',st.view==='matrix');
+ var vis=D.C.filter(function(c){return(st.plat==='all'||c.p.indexOf(st.plat)>=0)&&(st.cat==='all'||c.cat===st.cat)});
+ $('rf-count').textContent='共 '+vis.length+' 個概念';
+ var v=$('rf-view'),h='';
+ if(st.view==='list'){
+  var c=D.C.filter(function(x){return x.id===st.sel})[0]||D.C[0];
+  h+='<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start"><div style="flex: 1 1 300px; max-width: 360px; display: flex; flex-direction: column; gap: 8px">';
+  vis.forEach(function(x){h+='<button class="ci" data-sel="'+x.id+'" style="'+(x.id===st.sel?'background:#EEF2FF;border-color:#2A4FD7':'background:#fff;border-color:#E3E6EB')+'"><div style="font-weight: 600; font-size: 15px">'+e(x.name)+'</div><div style="font-size: 12px; color: #5B6270; margin-top: 4px">'+e(D.CAT[x.cat])+' · '+x.p.split('').map(function(k){return PN[k]}).join('、')+'</div></button>'});
+  if(!vis.length)h+='<div style="font-size: 14px; color: #5B6270; padding: 12px 0">這個組合沒有概念，換個篩選試試。</div>';
+  h+='</div><section aria-live="polite" style="flex: 999 1 520px; min-width: 0; background: #fff; border: 1px solid #E3E6EB; border-radius: 12px; padding: 24px"><div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center"><span style="font-size: 12px; font-weight: 500; background: #F0F2F5; color: #3F4654; border-radius: 6px; padding: 2px 8px">'+e(D.CAT[c.cat])+'</span>';
+  if(c.screen&&D.SCREEN_ID[c.screen])h+='<a href="'+D.SCREEN_ID[c.screen]+'" style="font-size: 13px">看對應畫面：'+e(D.SCREEN[c.screen]||'')+' →</a>';
+  else h+='<span style="font-size: 12px; font-weight: 500; background: #FEF3E2; color: #B45309; border-radius: 6px; padding: 2px 8px">討論中，尚未畫成畫面</span>';
+  h+='</div><h2 style="margin: 12px 0 0; font-size: 24px">'+e(c.name)+'</h2><h3 style="margin: 22px 0 8px; font-size: 15px">借用的做法</h3>';
+  c.b.forEach(function(b){h+='<div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #EEF0F3; font-size: 14px; line-height: 1.6"><span style="flex: 0 0 84px; font-weight: 600">'+e(PN[b[0]])+'</span><span style="color: #3F4654">'+e(b[1])+'</span></div>'});
+  h+='<h3 style="margin: 22px 0 8px; font-size: 15px">RQO 的調整</h3><p style="margin: 0; font-size: 14px; line-height: 1.7; color: #3F4654">'+e(c.adj)+'</p>';
+  h+='<div style="margin-top: 18px; background: #F5F7FF; border: 1px solid #DCE3FB; border-radius: 12px; padding: 14px 16px"><div style="font-size: 13px; font-weight: 600; color: #2A4FD7">為什麼這樣改</div><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.7">'+e(c.why)+'</p></div>';
+  if(c.src.length){h+='<h3 style="margin: 22px 0 8px; font-size: 15px">出處</h3><ul style="margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.8">';c.src.forEach(function(s){h+='<li>'+(s[1]?'<a href="'+e(s[1])+'" target="_blank" rel="noopener">'+e(s[0])+'</a>':e(s[0]))+'</li>'});h+='</ul>'}
+  h+='</section></div>';
+ }else{
+  h+='<div style="margin-top: 20px; overflow-x: auto"><table class="mt"><thead><tr><th scope="col" style="width: 34%">RQO 概念</th><th scope="col" style="width: 16%">主題</th>';
+  D.P.forEach(function(p){h+='<th scope="col" style="width: 10%; text-align: center">'+e(p[1])+'</th>'});
+  h+='</tr></thead><tbody>';
+  vis.forEach(function(x){h+='<tr><th scope="row"><button data-sel="'+x.id+'" data-go="list">'+e(x.name)+'</button></th><td style="color: #5B6270">'+e(D.CAT[x.cat])+'</td>';D.P.forEach(function(p){h+='<td style="text-align: center; color: #2A4FD7">'+(x.p.indexOf(p[0])>=0?'●':'')+'</td>'});h+='</tr>'});
+  h+='</tbody></table></div>';
+ }
+ v.innerHTML=h;
+ v.querySelectorAll('[data-sel]').forEach(function(b){b.onclick=function(){st.sel=b.getAttribute('data-sel');if(b.getAttribute('data-go'))st.view='list';render()}});
+}
+$('rf-list').onclick=function(){set('view','list')};$('rf-matrix').onclick=function(){set('view','matrix')};
+render();})();
+</script>
 <script>
 function show(){var id=(location.hash||'#s-main').slice(1);if(!document.getElementById(id)||!/^s-/.test(id))id='s-main';
 document.querySelectorAll('.screen').forEach(function(e){e.classList.toggle('on',e.id===id)});
 document.querySelectorAll('.top nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+id)});setTimeout(function(){window.scrollTo(0,0)},0);}
 window.addEventListener('hashchange',show);show();
 document.addEventListener('click',function(e){var a=e.target.closest('a[href="#"]');if(a)e.preventDefault();});
+window.addEventListener('load',function(){setTimeout(function(){window.scrollTo(0,0)},0)});
 </script>
 </body>
 </html>
