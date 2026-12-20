@@ -86,10 +86,58 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-reference .t th,#s-reference .t td{padding:12px 14px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:top}
 #s-reference .t thead th{background:#F7F8FA;font-size:13px;color:#3F4654;font-weight:600}
 #s-reference .t tbody tr:last-child td,#s-reference .t tbody tr:last-child th{border-bottom:0}
+#s-channel{margin:0;background:#F5F6F8}
+#s-channel a{color:#2A4FD7;text-decoration:none}
+#s-channel a:hover{color:#1D3BA8}
+#s-channel .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-channel .nav:hover{background:#ECEEF2;color:#14171C}
+#s-channel .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-channel .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
+#s-channel .mx{width:100%;min-width:760px;border-collapse:collapse;font-size:13px}
+#s-channel .mx th{font-weight:600;text-align:center;color:#3F4654;padding:10px 4px;background:#F7F8FA;border-bottom:1px solid #E3E6EB}
+#s-channel .mx th.who{text-align:left;padding-left:12px}
+#s-channel .mx td{text-align:center;padding:10px 4px;border-bottom:1px solid #EEF0F3;vertical-align:middle}
+#s-channel .mx td.who{text-align:left;padding-left:12px}
+#s-channel .r{display:inline-block;min-width:44px;border-radius:6px;padding:3px 8px;font-size:12px;line-height:1.4}
+#s-channel .r-m{background:#EEF2FF;color:#2A4FD7;font-weight:600}
+#s-channel .r-e{background:#F0F2F5;color:#14171C}
+#s-channel .r-v{background:#F7F8FA;color:#5B6270;border:1px solid #E3E6EB}
+#s-channel .r-n{color:#5B6270}
+#s-channel .r-x{outline:1.5px dashed #2A4FD7;outline-offset:1px}
+#s-channel .svc{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #EEF0F3}
+#s-channel .tile{flex:0 0 36px;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+#s-channel .rule{display:flex;gap:10px;padding:9px 0;border-top:1px solid #EEF0F3;font-size:13px;line-height:1.55;color:#3F4654}
+#s-channel .split{flex:1 1 260px;min-width:0;border-radius:12px;padding:18px}
+#s-orgchannel{margin:0;background:#F5F6F8}
+#s-orgchannel a{color:#2A4FD7;text-decoration:none}
+#s-orgchannel a:hover{color:#1D3BA8}
+#s-orgchannel .nav{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;padding:10px 0;border-radius:10px;color:#5B6270;font-size:12px}
+#s-orgchannel .nav:hover{background:#ECEEF2;color:#14171C}
+#s-orgchannel .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-orgchannel .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
+#s-orgchannel .sbtn{font:inherit;font-size:13px;border-radius:8px;padding:0 14px;height:44px;cursor:pointer;background:#fff;border:1px solid #D5D9E0;color:#14171C;white-space:nowrap}
+#s-orgchannel .mx{width:100%;min-width:760px;border-collapse:collapse;font-size:13px}
+#s-orgchannel .mx th{font-weight:600;text-align:center;color:#3F4654;padding:10px 4px;background:#F7F8FA;border-bottom:1px solid #E3E6EB}
+#s-orgchannel .mx th.who{text-align:left;padding-left:12px}
+#s-orgchannel .mx td{text-align:center;padding:10px 4px;border-bottom:1px solid #EEF0F3;vertical-align:middle}
+#s-orgchannel .mx td.who{text-align:left;padding-left:12px}
+#s-orgchannel .r{display:inline-block;min-width:44px;border-radius:6px;padding:3px 8px;font-size:12px;line-height:1.4}
+#s-orgchannel .r-m{background:#EEF2FF;color:#2A4FD7;font-weight:600}
+#s-orgchannel .r-e{background:#F0F2F5;color:#14171C}
+#s-orgchannel .r-v{background:#F7F8FA;color:#5B6270;border:1px solid #E3E6EB}
+#s-orgchannel .r-n{color:#5B6270}
+#s-orgchannel .r-x{outline:1.5px dashed #2A4FD7;outline-offset:1px}
+#s-orgchannel .task{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #EEF0F3}
+#s-orgchannel .svc{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #EEF0F3}
+#s-orgchannel .tile{flex:0 0 36px;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+#s-orgchannel .cmp{width:100%;min-width:560px;border-collapse:collapse;font-size:13px;line-height:1.55}
+#s-orgchannel .cmp th,#s-orgchannel .cmp td{text-align:left;padding:10px 12px;border-bottom:1px solid #EEF0F3;vertical-align:top}
+#s-orgchannel .cmp thead th{background:#F7F8FA;color:#3F4654;font-weight:600;border-bottom:1px solid #E3E6EB}
+#s-orgchannel .cmp tbody th{font-weight:600;color:#14171C;width:120px}
 </style>
 </head>
 <body>
-<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-main"><span>辦公室同仁</span>首頁工作台</a><a href="#s-catalog"><span>辦公室同仁</span>服務目錄</a><a href="#s-servicedetail"><span>辦公室同仁</span>服務詳情與授權</a><a href="#s-approval"><span>辦公室同仁</span>簽核詳情</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-reference"><span>設計說明</span>參考對照</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-main"><span>辦公室同仁</span>首頁工作台</a><a href="#s-catalog"><span>辦公室同仁</span>服務目錄</a><a href="#s-servicedetail"><span>辦公室同仁</span>服務詳情與授權</a><a href="#s-approval"><span>辦公室同仁</span>簽核詳情</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-reference"><span>設計說明</span>參考對照</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
 <section class="screen" id="s-main" aria-label="首頁工作台">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
 <nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
@@ -400,8 +448,8 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px"><a href="#" style="border: 1px solid #E3E6EB; border-radius: 8px; padding: 8px 12px">報價單.pdf</a><a href="#" style="border: 1px solid #E3E6EB; border-radius: 8px; padding: 8px 12px">到職名單（僅簽核人可見）</a></div>
 </section>
 
-<section class="card" style="padding: 20px" aria-labelledby="act-h">
-<h2 id="act-h" style="margin: 0; font-size: 16px">你的決定</h2>
+<section class="card" style="padding: 20px" aria-labelledby="fo-act-h">
+<h2 id="fo-act-h" style="margin: 0; font-size: 16px">你的決定</h2>
 <label style="display: block; margin-top: 12px; font-size: 13px; color: #5B6270">意見（退回時必填）<textarea rows="3" style="display: block; width: 100%; box-sizing: border-box; margin-top: 6px; font: inherit; font-size: 14px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 10px"></textarea></label>
 <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap"><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">同意</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">退回</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">加簽</button><button class="btn" style="background: #fff; border: 1px solid #D5D9E0">轉交</button></div>
 </section>
@@ -635,6 +683,225 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 <div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px"><div style="font-weight: 600">釘釘 DING 式強提醒</div><div style="color: #3F4654; margin-top: 6px">只保留給「須確認已讀」的公告，其他通知一律走統一待辦，避免人人都被打斷。</div></div>
 <div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px"><div style="font-weight: 600">Teams 的團隊與頻道結構</div><div style="color: #3F4654; margin-top: 6px">協作對話留在公司 IM。RQO 把待辦與通知推到 IM，但不在工作台裡重做一套聊天。</div></div>
 </div>
+</div>
+</section>
+<section class="screen" id="s-channel" aria-label="專案頻道">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
+<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
+<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
+<a class="nav" href="#s-catalog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
+<a class="nav" href="#s-channel" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><circle cx="17" cy="10" r="2.4"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M15 15.2c2.6-.4 4.6.9 5.2 3.8"/></svg>頻道</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
+<a href="#" style="font-size: 13px">← 我的頻道</a>
+<header style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
+<div style="min-width: 0">
+<h1 style="margin: 0; font-size: 26px">新竹三廠 2027 歲修專案</h1>
+<div style="font-size: 14px; color: #5B6270; margin-top: 4px">專案頻道 · 擁有者 吳俊傑（建立者） · 6 位成員 · 綁定 6 個服務資源 · <a href="#s-orgchannel">看組織頻道的例子</a></div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; font-size: 12px"><span style="background: #EEF2FF; color: #2A4FD7; border-radius: 6px; padding: 2px 8px">專案型</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">資料分級：機密</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">含 1 位外部協力</span><span style="background: #FEF3E2; color: #B45309; border-radius: 6px; padding: 2px 8px">成員覆核 2027/03/31 到期</span></div>
+</div>
+<div style="display: flex; gap: 10px"><a class="btn" href="#" style="display: inline-flex; align-items: center; border: 1px solid #D5D9E0; color: #14171C; background: #fff">在 IM 開啟頻道</a><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">邀請成員</button></div>
+</header>
+
+<div role="tablist" aria-label="頻道設定" style="margin-top: 24px; display: flex; gap: 24px; border-bottom: 1px solid #E3E6EB; font-size: 14px">
+<button role="tab" aria-selected="false" style="font: inherit; background: none; border: 0; padding: 10px 0; color: #5B6270; cursor: pointer">概覽</button>
+<button role="tab" aria-selected="true" style="font: inherit; background: none; border: 0; border-bottom: 2px solid #2A4FD7; padding: 10px 0; color: #14171C; font-weight: 600; cursor: pointer">成員與服務存取</button>
+<button role="tab" aria-selected="false" style="font: inherit; background: none; border: 0; padding: 10px 0; color: #5B6270; cursor: pointer">綁定的服務</button>
+<button role="tab" aria-selected="false" style="font: inherit; background: none; border: 0; padding: 10px 0; color: #5B6270; cursor: pointer">稽核紀錄</button>
+</div>
+
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<section class="card" style="padding: 22px" aria-labelledby="channel-mx-h">
+<h2 id="channel-mx-h" style="margin: 0; font-size: 18px">誰能在哪個服務做什麼</h2>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">每位成員先有一個頻道角色，各服務預設沿用。擁有者可以逐服務調整，例如讓現場同仁只看到公告、待辦與聊天。</p>
+<div style="margin-top: 16px; overflow-x: auto">
+<table class="mx">
+<thead><tr>
+<th scope="col" class="who">成員</th>
+<th scope="col">頻道角色</th>
+<th scope="col">公告</th>
+<th scope="col">行事曆</th>
+<th scope="col">文件</th>
+<th scope="col">檔案</th>
+<th scope="col">待辦</th>
+<th scope="col">聊天</th>
+</tr></thead>
+<tbody>
+<tr><td class="who"><div style="font-weight: 600">吳俊傑</div><div style="font-size: 12px; color: #5B6270">部門主管 · 正職</div></td><td><span class="r r-m">擁有者</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">陳怡君</div><div style="font-size: 12px; color: #5B6270">資訊處 · 正職</div></td><td><span class="r r-e">編輯者</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">柏翰</div><div style="font-size: 12px; color: #5B6270">研發一處 · 正職</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">王小明</div><div style="font-size: 12px; color: #5B6270">財務部 · 正職</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">阮氏芳</div><div style="font-size: 12px; color: #5B6270">新竹三廠 B 線 · FO</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">協力廠商 A 窗口</div><div style="font-size: 12px; color: #5B6270">外部協力 · 2027/03/31 到期</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">唯讀</span></td></tr>
+</tbody>
+</table>
+</div>
+<div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: #5B6270"><span><span class="r r-e r-x" style="min-width: 0">＊</span> 與頻道角色的預設不同</span><span>— 看不到這個服務的頻道資源</span><span>外部協力的「檢視」不含機密等級的文件與檔案</span></div>
+</section>
+
+<section class="card" style="padding: 22px" aria-labelledby="channel-split-h">
+<h2 id="channel-split-h" style="margin: 0; font-size: 18px">平台管什麼、服務管什麼</h2>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">平台只告訴服務「這個人在這個頻道是什麼角色」；角色能做哪些動作、單一內容給誰看，由各服務決定。</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: stretch">
+<div class="split" style="background: #F5F7FF; border: 1px solid #DCE3FB">
+<div style="font-size: 12px; color: #2A4FD7; font-weight: 600">平台（RQO）</div>
+<div style="font-size: 15px; font-weight: 600; margin-top: 6px">頻道與成員</div>
+<ul style="margin: 8px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.7; color: #3F4654"><li>頻道、擁有者、成員名單</li><li>頻道角色與逐服務的角色</li><li>綁定哪個服務資源</li><li>平台規則、覆核、異動回收</li></ul>
+</div>
+<div class="split" style="background: #F7F8FA; border: 1px solid #E3E6EB">
+<div style="font-size: 12px; color: #5B6270; font-weight: 600">兩邊的約定</div>
+<div style="font-size: 15px; font-weight: 600; margin-top: 6px">三個通用角色</div>
+<ul style="margin: 8px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.7; color: #3F4654"><li><b>管理</b>：管成員與資源設定</li><li><b>編輯</b>：新增、修改內容</li><li><b>檢視</b>：只能看</li><li>聊天另有「發言／唯讀」</li></ul>
+</div>
+<div class="split" style="background: #fff; border: 1px solid #E3E6EB">
+<div style="font-size: 12px; color: #5B6270; font-weight: 600">各服務</div>
+<div style="font-size: 15px; font-weight: 600; margin-top: 6px">資源裡的細節</div>
+<ul style="margin: 8px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.7; color: #3F4654"><li>公告的「編輯」＝可在此類別發布</li><li>行事曆的「編輯」＝可建立事件</li><li>單則公告、私人事件給誰看</li><li>保密等級、轉傳與下載規則</li></ul>
+</div>
+</div>
+</section>
+</div>
+
+<aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section class="card" style="padding: 20px" aria-labelledby="channel-bind-h">
+<h2 id="channel-bind-h" style="margin: 0; font-size: 16px">綁定的服務資源</h2>
+<div style="font-size: 13px; color: #5B6270; margin: 6px 0 4px; line-height: 1.55">頻道只記錄綁了哪個資源；資源的細部設定在各服務裡。</div>
+<div class="svc"><span class="tile" style="background: #FEF3E2; color: #B45309">公</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">公告類別「歲修公告」</div><a href="#" style="font-size: 12px">到公告服務設定</a></div></div>
+<div class="svc"><span class="tile" style="background: #EEF2FF; color: #2A4FD7">曆</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">行事曆「歲修排程」</div><a href="#" style="font-size: 12px">到行事曆設定</a></div></div>
+<div class="svc"><span class="tile" style="background: #F0F2F5; color: #14171C">文</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">文件空間「歲修手冊」</div><a href="#" style="font-size: 12px">到文件設定</a></div></div>
+<div class="svc"><span class="tile" style="background: #E6F4F6; color: #0E7490">檔</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">雲端硬碟「歲修圖面」</div><a href="#" style="font-size: 12px">到檔案設定</a></div></div>
+<div class="svc"><span class="tile" style="background: #E8F5EC; color: #15803D">辦</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">待辦專案「2027 歲修」</div><a href="#" style="font-size: 12px">到待辦設定</a></div></div>
+<div class="svc"><span class="tile" style="background: #F0F2F5; color: #14171C">聊</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">聊天：本頻道</div><div style="font-size: 12px; color: #5B6270">在公司 IM 裡，RQO 不另做聊天</div></div></div>
+</section>
+<section class="card" style="padding: 20px" aria-labelledby="channel-rule-h">
+<h2 id="channel-rule-h" style="margin: 0; font-size: 16px">平台規則（擁有者不能變更）</h2>
+<div style="font-size: 13px; color: #5B6270; margin: 6px 0 4px">由資安處設定，套用在所有頻道。</div>
+<div class="rule"><span style="flex: 0 0 18px; color: #5B6270">1</span><div>外部協力最高只能「檢視」，且看不到機密等級的內容</div></div>
+<div class="rule"><span style="flex: 0 0 18px; color: #5B6270">2</span><div>成員調部門或離職時，依人資異動自動移出頻道</div></div>
+<div class="rule"><span style="flex: 0 0 18px; color: #5B6270">3</span><div>擁有者每季覆核一次成員；逾期未覆核，外部成員先暫停</div></div>
+<div class="rule"><span style="flex: 0 0 18px; color: #5B6270">4</span><div>每次存取與權限變更都寫入稽核紀錄</div></div>
+</section>
+</aside>
+</div>
+<p style="margin: 28px 0 0; font-size: 12px; color: #5B6270">畫面中的人名與數字皆為示意。</p>
+</main>
+</div>
+</section>
+<section class="screen" id="s-orgchannel" aria-label="組織頻道">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 0">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #2A4FD7; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px">RQO</div>
+<a class="nav" href="#s-main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>首頁</a>
+<a class="nav" href="#s-approval"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg>待辦</a>
+<a class="nav" href="#s-catalog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>服務</a>
+<a class="nav" href="#s-orgchannel" aria-current="page" style="background: #EEF2FF; color: #2A4FD7"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><circle cx="17" cy="10" r="2.4"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M15 15.2c2.6-.4 4.6.9 5.2 3.8"/></svg>頻道</a>
+<a class="nav" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>文件</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
+<a href="#" style="font-size: 13px">← 我的頻道</a>
+<header style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
+<div style="min-width: 0">
+<h1 style="margin: 0; font-size: 26px">財務部 會計課</h1>
+<div style="font-size: 14px; color: #5B6270; margin-top: 4px">組織頻道 · 擁有者 課長 吳俊傑（依職務） · 代理人 組長 李宗翰 · 14 位成員</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; font-size: 12px"><span style="background: #EEF2FF; color: #2A4FD7; border-radius: 6px; padding: 2px 8px">組織型</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">成員來源：人資組織資料</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">資料分級：機密</span></div>
+</div>
+<div style="display: flex; gap: 10px"><a class="btn" href="#" style="display: inline-flex; align-items: center; border: 1px solid #D5D9E0; color: #14171C; background: #fff">在 IM 開啟課群組</a><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">加入支援人員</button></div>
+</header>
+
+<div role="tablist" aria-label="頻道設定" style="margin-top: 24px; display: flex; gap: 24px; border-bottom: 1px solid #E3E6EB; font-size: 14px">
+<button role="tab" aria-selected="false" style="font: inherit; background: none; border: 0; padding: 10px 0; color: #5B6270; cursor: pointer">概覽</button>
+<button role="tab" aria-selected="true" style="font: inherit; background: none; border: 0; border-bottom: 2px solid #2A4FD7; padding: 10px 0; color: #14171C; font-weight: 600; cursor: pointer">成員與服務存取</button>
+<button role="tab" aria-selected="false" style="font: inherit; background: none; border: 0; padding: 10px 0; color: #5B6270; cursor: pointer">綁定的服務</button>
+<button role="tab" aria-selected="false" style="font: inherit; background: none; border: 0; padding: 10px 0; color: #5B6270; cursor: pointer">稽核紀錄</button>
+</div>
+
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+<section class="card" style="padding: 22px" aria-labelledby="orgchannel-due-h">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; justify-content: space-between">
+<h2 id="orgchannel-due-h" style="margin: 0; font-size: 18px">課長要把關的事</h2>
+<span style="font-size: 12px; background: #FEF3E2; color: #B45309; border-radius: 6px; padding: 2px 8px">4 件待處理</span>
+</div>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">人資異動會自動加入或移出成員，但權限是否合適、資料由誰接手，需要擁有者確認。逾期未處理會通知代理人。</p>
+<div class="task" style="margin-top: 10px"><span class="tile" style="background: #E8F5EC; color: #15803D">新</span><div style="flex: 1; min-width: 0"><div style="font-size: 14px; font-weight: 600">林佳蓉 2027/01/01 調入本課</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">生效日起自動加入，預設套用「課員」角色</div></div><button class="sbtn">確認角色</button></div>
+<div class="task"><span class="tile" style="background: #FEF3E2; color: #B45309">離</span><div style="flex: 1; min-width: 0"><div style="font-size: 14px; font-weight: 600">張志豪 12/31 調往稽核室</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">3 筆待辦、硬碟資料夾「月結底稿」的擁有權需要移交</div></div><button class="sbtn">指定接手人</button></div>
+<div class="task"><span class="tile" style="background: #F0F2F5; color: #14171C">支</span><div style="flex: 1; min-width: 0"><div style="font-size: 14px; font-weight: 600">支援人員 陳怡君 2027/01/15 到期</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">資訊處，支援月結系統切換；到期自動移出</div></div><button class="sbtn">延長期限</button></div>
+<div class="task"><span class="tile" style="background: #FCEDEA; color: #C2410C">享</span><div style="flex: 1; min-width: 0"><div style="font-size: 14px; font-weight: 600">「會計課共用」有 2 個檔案分享給課外的人</div><div style="font-size: 13px; color: #5B6270; margin-top: 2px">檔案服務偵測，請確認是否仍需要分享</div></div><button class="sbtn">檢查分享</button></div>
+</section>
+
+<section class="card" style="padding: 22px" aria-labelledby="orgchannel-mx-h">
+<h2 id="orgchannel-mx-h" style="margin: 0; font-size: 18px">依職務決定誰能做什麼</h2>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">組織頻道不逐人設定，而是依人資資料裡的職務與雇用類型套用規則。人換了，規則不用改。</p>
+<div style="margin-top: 16px; overflow-x: auto">
+<table class="mx">
+<thead><tr>
+<th scope="col" class="who">職務（依人資資料）</th>
+<th scope="col">頻道角色</th>
+<th scope="col">公告</th>
+<th scope="col">行事曆</th>
+<th scope="col">文件</th>
+<th scope="col">檔案</th>
+<th scope="col">待辦</th>
+<th scope="col">聊天</th>
+</tr></thead>
+<tbody>
+<tr><td class="who"><div style="font-weight: 600">課長</div><div style="font-size: 12px; color: #5B6270">1 人 · 休假時由代理人接手</div></td><td><span class="r r-m">擁有者</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">組長</div><div style="font-size: 12px; color: #5B6270">2 人</div></td><td><span class="r r-e">編輯者</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">課員（正職）</div><div style="font-size: 12px; color: #5B6270">9 人，含王小明</div></td><td><span class="r r-e">編輯者</span></td><td><span class="r r-v r-x">檢視＊</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">約聘人員</div><div style="font-size: 12px; color: #5B6270">1 人</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">支援人員</div><div style="font-size: 12px; color: #5B6270">1 人 · 手動加入，有到期日</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-e">發言</span></td></tr>
+</tbody>
+</table>
+</div>
+<div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: #5B6270"><span><span class="r r-e r-x" style="min-width: 0">＊</span> 與頻道角色的預設不同</span><span>— 看不到這個服務的頻道資源</span><span>行事曆「編輯」讓同仁自己登記排休</span></div>
+</section>
+
+<section class="card" style="padding: 22px" aria-labelledby="orgchannel-cmp-h">
+<h2 id="orgchannel-cmp-h" style="margin: 0; font-size: 18px">組織頻道與專案頻道的差別</h2>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">兩種都是動態頻道，用同一套角色與服務綁定；差在成員從哪裡來、擁有者怎麼決定。</p>
+<div style="margin-top: 14px; overflow-x: auto">
+<table class="cmp">
+<thead><tr><th scope="col">項目</th><th scope="col">組織頻道（本頁）</th><th scope="col"><a href="#s-channel">專案頻道</a></th></tr></thead>
+<tbody>
+<tr><th scope="row">成員來源</th><td>人資組織資料，自動加入與移出</td><td>擁有者邀請</td></tr>
+<tr><th scope="row">擁有者</th><td>由職務決定（課長），休假時由代理人接手</td><td>建立者，可移交給他人</td></tr>
+<tr><th scope="row">角色設定</th><td>依職務與雇用類型套用規則</td><td>逐人設定</td></tr>
+<tr><th scope="row">課外的人</th><td>支援人員，必須有到期日</td><td>外部協力，必須有到期日</td></tr>
+<tr><th scope="row">結束時</th><td>隨組織存在；課裁撤時封存並移交</td><td>專案結束時封存</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+
+<aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section class="card" style="padding: 20px" aria-labelledby="orgchannel-bind-h">
+<h2 id="orgchannel-bind-h" style="margin: 0; font-size: 16px">課長設定好的共用資源</h2>
+<div style="font-size: 13px; color: #5B6270; margin: 6px 0 4px; line-height: 1.55">頻道只記錄綁了哪個資源；細部設定在各服務裡。</div>
+<div class="svc"><span class="tile" style="background: #FEF3E2; color: #B45309">公</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">公告類別「會計課公告」</div><a href="#" style="font-size: 12px">到公告服務設定</a></div></div>
+<div class="svc"><span class="tile" style="background: #EEF2FF; color: #2A4FD7">曆</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">行事曆「排休與月結」</div><a href="#" style="font-size: 12px">到行事曆設定</a></div></div>
+<div class="svc"><span class="tile" style="background: #F0F2F5; color: #14171C">文</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">文件空間「作業手冊」</div><a href="#" style="font-size: 12px">到文件設定</a></div></div>
+<div class="svc"><span class="tile" style="background: #E6F4F6; color: #0E7490">檔</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">雲端硬碟「會計課共用」</div><div style="font-size: 12px; color: #5B6270">子資料夾「薪資」在檔案服務限課長與組長</div></div></div>
+<div class="svc"><span class="tile" style="background: #E8F5EC; color: #15803D">辦</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">待辦專案「月結作業」</div><a href="#" style="font-size: 12px">到待辦設定</a></div></div>
+<div class="svc"><span class="tile" style="background: #F0F2F5; color: #14171C">聊</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">聊天：會計課群組</div><div style="font-size: 12px; color: #5B6270">在公司 IM 裡，成員與本頁同步</div></div></div>
+</section>
+<section class="card" style="padding: 20px" aria-labelledby="orgchannel-own-h">
+<h2 id="orgchannel-own-h" style="margin: 0; font-size: 16px">擁有者與代理</h2>
+<div style="margin-top: 12px; font-size: 13px; color: #5B6270">擁有者</div>
+<div style="font-size: 14px; margin-top: 4px; line-height: 1.55">由職務決定：誰是會計課課長，誰就是擁有者。課長異動時自動轉給新課長。</div>
+<div style="margin-top: 14px; font-size: 13px; color: #5B6270">代理人</div>
+<div style="font-size: 14px; margin-top: 4px; line-height: 1.55">組長 李宗翰。課長的請假簽核通過後，代理期間自動取得擁有者權限，結束後收回。</div>
+<div style="margin-top: 14px; background: #F7F8FA; border-radius: 10px; padding: 12px 14px; font-size: 13px; color: #3F4654; line-height: 1.6">課長不能手動移除組織成員，也不能讓支援人員沒有到期日。這兩條是平台規則。</div>
+</section>
+</aside>
+</div>
+<p style="margin: 28px 0 0; font-size: 12px; color: #5B6270">畫面中的人名與數字皆為示意。</p>
+</main>
 </div>
 </section>
 <script>
