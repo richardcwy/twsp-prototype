@@ -355,7 +355,7 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-widgets .mute{color:#3F4654;background:#F0F2F5}</style>
 </head>
 <body>
-<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-roadmap"><span>設計說明</span>桌面與 Web 路線</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
 <section class="screen" id="s-main" aria-label="Dashboard">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
 <nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
@@ -2203,6 +2203,150 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </div>
 </div>
 </section>
+<section class="screen" id="s-roadmap" aria-label="桌面與 Web 發展路線">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1600px; margin: 0 auto; padding: 32px 32px 48px; box-sizing: border-box">
+<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計說明</div>
+<p style="margin: 8px 0 16px; font-size: 15px; color: #3F4654; line-height: 1.7">現有的公司 IM 是 Windows 桌面軟體，RQO 則以 Web 為基礎。路線分四個階段：2027 上半年先在桌面推出、下半年推出 Web、2028 起換掉桌面殼層。關鍵規則：2027 年 1 月起新功能一律用 Web 寫，在桌面 IM 裡用 WebView2 承載。窄螢幕可左右捲動圖表。</p>
+<div style="overflow-x: auto; border: 1px solid #E3E6EB; border-radius: 12px; background: #F5F6F8">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1014" role="img" aria-labelledby="rm-title" style="display:block;width:100%;min-width:1100px;height:auto" font-family="Inter, 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif">
+<title id="rm-title">桌面與 Web 發展路線：A 準備、B 桌面先行（2027 上半年）、C 推出 Web（2027 下半年）、D 桌面殼層換新（2028 起）；功能內容只寫一份 Web 程式，會更換的只有殼層</title>
+<defs><marker id="rm-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2A4FD7"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1014" rx="0" fill="#F5F6F8"/>
+<rect x="40" y="36" width="40" height="40" rx="10" fill="#2A4FD7"/>
+<text x="60" y="61" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">RQO</text>
+<text x="96" y="66" font-size="32" font-weight="700" fill="#14171C" text-anchor="start">桌面與 Web 發展路線：先換內容，再換殼</text>
+<text x="40" y="104" font-size="15" font-weight="400" fill="#3F4654" text-anchor="start">依〈桌面與 Web 發展策略〉繪製。功能內容從 2027 年起只寫一份 Web 程式；會更換的只有承載它的殼層。</text>
+<line x1="60" y1="206" x2="1566" y2="206" stroke="#2A4FD7" stroke-width="4" marker-end="url(#rm-arr)"/>
+<text x="239.0" y="172" font-size="14" font-weight="600" fill="#5B6270" text-anchor="middle">2026-12 ～ 2027-01</text>
+<rect x="164.0" y="189" width="150" height="34" rx="17" fill="#2A4FD7"/>
+<text x="239.0" y="212" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">A　準備</text>
+<text x="613.0" y="172" font-size="14" font-weight="600" fill="#5B6270" text-anchor="middle">2027 上半年</text>
+<rect x="538.0" y="189" width="150" height="34" rx="17" fill="#2A4FD7"/>
+<text x="613.0" y="212" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">B　桌面先行</text>
+<text x="987.0" y="172" font-size="14" font-weight="600" fill="#5B6270" text-anchor="middle">2027 下半年</text>
+<rect x="912.0" y="189" width="150" height="34" rx="17" fill="#2A4FD7"/>
+<text x="987.0" y="212" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">C　推出 Web</text>
+<text x="1361.0" y="172" font-size="14" font-weight="600" fill="#5B6270" text-anchor="middle">2028 起</text>
+<rect x="1286.0" y="189" width="150" height="34" rx="17" fill="#2A4FD7"/>
+<text x="1361.0" y="212" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">D　桌面殼層換新</text>
+<path d="M426.0,193 L439.0,206 L426.0,219 L413.0,206 z" fill="#FFFFFF" stroke="#15803D" stroke-width="3"/>
+<text x="426.0" y="244" font-size="12" font-weight="700" fill="#15803D" text-anchor="middle">檢查點 ①</text>
+<path d="M800.0,193 L813.0,206 L800.0,219 L787.0,206 z" fill="#FFFFFF" stroke="#15803D" stroke-width="3"/>
+<text x="800.0" y="244" font-size="12" font-weight="700" fill="#15803D" text-anchor="middle">檢查點 ②</text>
+<path d="M1174.0,193 L1187.0,206 L1174.0,219 L1161.0,206 z" fill="#FFFFFF" stroke="#15803D" stroke-width="3"/>
+<text x="1174.0" y="244" font-size="12" font-weight="700" fill="#15803D" text-anchor="middle">檢查點 ③</text>
+<path d="M1530,193 L1543,206 L1530,219 L1517,206 z" fill="#FFFFFF" stroke="#15803D" stroke-width="3"/>
+<text x="1530" y="244" font-size="12" font-weight="700" fill="#15803D" text-anchor="middle">檢查點 ④</text>
+<rect x="60" y="262" width="358" height="344" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<rect x="76" y="278" width="30" height="26" rx="6" fill="#2A4FD7"/>
+<text x="91" y="296" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="116" y="297" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">準備</text>
+<rect x="76" y="318" width="326" height="46" rx="8" fill="#EEF2FF"/>
+<text x="88" y="337" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">使用者看到</text>
+<text x="88" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">尚無變化，平台與 IM 團隊先訂介面</text>
+<text x="76" y="392" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">該做什麼</text>
+<circle cx="82" cy="413.5" r="3" fill="#2A4FD7"/>
+<text x="92" y="418" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">殼層技術選型：IM 能否嵌入 WebView2</text>
+<circle cx="82" cy="440.5" r="3" fill="#2A4FD7"/>
+<text x="92" y="445" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">JSAPI 規格：同一份規格，三種實作</text>
+<circle cx="82" cy="467.5" r="3" fill="#2A4FD7"/>
+<text x="92" y="472" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">互動卡片格式：宣告式 JSON</text>
+<circle cx="82" cy="494.5" r="3" fill="#2A4FD7"/>
+<text x="92" y="499" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">深連結格式：每個頁面有穩定網址</text>
+<circle cx="82" cy="521.5" r="3" fill="#2A4FD7"/>
+<text x="92" y="526" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">與 IM 團隊談定容器、橋接、側欄入口</text>
+<line x1="76" y1="544" x2="402" y2="544" stroke="#EEF0F3"/>
+<rect x="76" y="556" width="326" height="34" rx="8" fill="#E8F5EC"/>
+<path d="M92,566 L99,573 L92,580 L85,573 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<text x="106" y="578" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ①　IM 團隊協議與 JSAPI 規格定案</text>
+<rect x="434" y="262" width="358" height="344" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<rect x="450" y="278" width="30" height="26" rx="6" fill="#2A4FD7"/>
+<text x="465" y="296" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<text x="490" y="297" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">桌面先行</text>
+<rect x="450" y="318" width="326" height="46" rx="8" fill="#EEF2FF"/>
+<text x="462" y="337" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">使用者看到</text>
+<text x="462" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">桌面 IM 裡多出 RQO 的入口與功能</text>
+<text x="450" y="392" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">該做什麼</text>
+<circle cx="456" cy="413.5" r="3" fill="#2A4FD7"/>
+<text x="466" y="418" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">底座：IAM、NATS、應用註冊、API 網關、審計</text>
+<circle cx="456" cy="440.5" r="3" fill="#2A4FD7"/>
+<text x="466" y="445" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">首批功能：5-1 通知卡片、5-7 公告、5-2 待辦</text>
+<circle cx="456" cy="467.5" r="3" fill="#2A4FD7"/>
+<text x="466" y="472" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">側欄放 7 個核心服務入口，未完成先隱藏</text>
+<circle cx="456" cy="494.5" r="3" fill="#2A4FD7"/>
+<text x="466" y="499" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">新功能一律用 Web 寫，以 WebView2 嵌入</text>
+<line x1="450" y1="544" x2="776" y2="544" stroke="#EEF0F3"/>
+<rect x="450" y="556" width="326" height="34" rx="8" fill="#E8F5EC"/>
+<path d="M466,566 L473,573 L466,580 L459,573 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<text x="480" y="578" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ②　首批功能在桌面上線</text>
+<rect x="808" y="262" width="358" height="344" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<rect x="824" y="278" width="30" height="26" rx="6" fill="#2A4FD7"/>
+<text x="839" y="296" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<text x="864" y="297" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">推出 Web</text>
+<rect x="824" y="318" width="326" height="46" rx="8" fill="#EEF2FF"/>
+<text x="836" y="337" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">使用者看到</text>
+<text x="836" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">用瀏覽器也能打開 RQO，功能與桌面一致</text>
+<text x="824" y="392" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">該做什麼</text>
+<circle cx="830" cy="413.5" r="3" fill="#2A4FD7"/>
+<text x="840" y="418" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">推出 Web 殼層：主選單、搜尋、通知、工作台</text>
+<circle cx="830" cy="440.5" r="3" fill="#2A4FD7"/>
+<text x="840" y="445" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">功能沿用 B 的 Web 頁面，只換 JSAPI 實作</text>
+<circle cx="830" cy="467.5" r="3" fill="#2A4FD7"/>
+<text x="840" y="472" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">FO 手機版提早落地</text>
+<circle cx="830" cy="494.5" r="3" fill="#2A4FD7"/>
+<text x="840" y="499" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">聊天：IM 有 Web 版就放，沒有先導回桌面</text>
+<line x1="824" y1="544" x2="1150" y2="544" stroke="#EEF0F3"/>
+<rect x="824" y="556" width="326" height="34" rx="8" fill="#E8F5EC"/>
+<path d="M840,566 L847,573 L840,580 L833,573 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<text x="854" y="578" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ③　Web 版上線</text>
+<rect x="1182" y="262" width="358" height="344" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<rect x="1198" y="278" width="30" height="26" rx="6" fill="#2A4FD7"/>
+<text x="1213" y="296" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">D</text>
+<text x="1238" y="297" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">桌面殼層換新</text>
+<rect x="1198" y="318" width="326" height="46" rx="8" fill="#EEF2FF"/>
+<text x="1210" y="337" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">使用者看到</text>
+<text x="1210" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">桌面版成為「裝在電腦上的 RQO Web 版」</text>
+<text x="1198" y="392" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">該做什麼</text>
+<circle cx="1204" cy="413.5" r="3" fill="#2A4FD7"/>
+<text x="1214" y="418" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">新桌面殼層：WebView2 或 Electron（看跨平台）</text>
+<circle cx="1204" cy="440.5" r="3" fill="#2A4FD7"/>
+<text x="1214" y="445" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">保留桌面獨有：截圖防護、受管裝置、系統通知</text>
+<circle cx="1204" cy="467.5" r="3" fill="#2A4FD7"/>
+<text x="1214" y="472" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">原生畫面逐一替換：設定 → 群組 → 聊天最後</text>
+<line x1="1198" y1="544" x2="1524" y2="544" stroke="#EEF0F3"/>
+<rect x="1198" y="556" width="326" height="34" rx="8" fill="#E8F5EC"/>
+<path d="M1214,566 L1221,573 L1214,580 L1207,573 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<text x="1228" y="578" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ④　舊原生 IM 下線</text>
+<rect x="60" y="636" width="1480" height="300" rx="12" fill="#FAFBFC" stroke="#E3E6EB" stroke-width="1"/>
+<text x="76" y="666" font-size="15" font-weight="700" fill="#2A4FD7" text-anchor="start">殼層（會換）</text>
+<text x="180" y="666" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">承載功能的外框；每換一次殼，功能不必重寫</text>
+<rect x="76" y="682" width="1448" height="30" rx="8" fill="#E9EBEF"/>
+<text x="88" y="702" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">現有桌面 IM（原生）：聊天仍在這裡，畫面依序被替換</text>
+<rect x="434" y="720" width="748" height="30" rx="8" fill="#DCE4FB"/>
+<text x="446" y="740" font-size="13" font-weight="600" fill="#2A4FD7" text-anchor="start">WebView2 嵌入桌面 IM 的區塊</text>
+<rect x="808" y="758" width="716" height="30" rx="8" fill="#C7D3F7"/>
+<text x="820" y="778" font-size="13" font-weight="600" fill="#2A4FD7" text-anchor="start">瀏覽器的 Web 殼層</text>
+<rect x="1182" y="796" width="342" height="30" rx="8" fill="#2A4FD7"/>
+<text x="1194" y="816" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">新桌面殼層（WebView2 或 Electron）</text>
+<line x1="76" y1="844" x2="1524" y2="844" stroke="#E3E6EB"/>
+<text x="76" y="872" font-size="15" font-weight="700" fill="#15803D" text-anchor="start">內容（不換）</text>
+<text x="180" y="872" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">服務只透過 JSAPI 和殼溝通</text>
+<rect x="434" y="886" width="1090" height="34" rx="8" fill="#15803D"/>
+<text x="446" y="908" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start">同一份 Web 程式：公告、待辦、通知卡片…，之後上架的服務也一樣</text>
+<rect x="76" y="886" width="342" height="34" rx="8" fill="#E8F5EC" stroke="#15803D" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="88" y="908" font-size="13" font-weight="600" fill="#15803D" text-anchor="start">訂介面：JSAPI、卡片格式、深連結</text>
+<rect x="60" y="952" width="1480" height="38" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
+<text x="76" y="977" font-size="13" font-weight="700" fill="#A15C00" text-anchor="start">規則</text>
+<text x="120" y="977" font-size="13" font-weight="500" fill="#7A4500" text-anchor="start">2027 年 1 月起，新功能一律用 Web 技術寫，在桌面 IM 裡用 WebView2 承載；不再新增原生 UI（殼層本身需要的原生能力除外）。</text>
+</svg>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:20px">
+<div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">為什麼是「先換內容，再換殼」</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>功能從 2027 年起只寫一份 Web 程式；要遷移的是承載它的殼層，不是功能。</li><li>若上半年先在桌面寫原生 UI，下半年推 Web 時同一個功能要做兩次，開發框架也得重訂。</li><li>Slack、新版 Teams 都是「一份 Web 程式，多個殼」；原生畫面依 Strangler Fig 方式逐一替換，聊天最後換。</li></ul></div><div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">殼層技術：WebView2 或 Electron</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>階段 B 用 WebView2：唯一能嵌進現有桌面 IM、不必換掉整個 IM 的做法。</li><li>階段 D 的新桌面殼層看跨平台需求：幾乎都是 Windows 就續用 WebView2，大量 macOS／Linux 就用 Electron。</li><li>功能只透過 JSAPI 和殼溝通，所以殼層技術可以晚點決定，日後也能再換。</li></ul></div><div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">桌面版不會消失</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>截圖防護與浮水印、受管裝置身分、系統層級通知、本機檔案整合，只有桌面殼層做得到。</li><li>同一份資料在受管桌面與個人裝置的瀏覽器上，可以有不同的授權結果（例如可下載與只能預覽）。</li><li>這直接用 1-4 授權的「情境條件」判斷，不另做一套規則。</li></ul></div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px;margin-top:16px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">待決定</h3><ol style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>IM 能否在 2027 下半年前提供 Web 版聊天？不能的話，Web 版的「訊息」先導回桌面。</li><li>公司電腦中 macOS、Linux 的比例（決定階段 D 用 WebView2 或 Electron）。</li><li>現有 IM 的技術能否嵌入 WebView2。</li><li>Web 版是否開放外網與個人裝置存取，哪些分類等級要限制。</li><li>互動卡片格式自訂，或採用 Adaptive Cards 這類現成格式。</li><li>FO 手機版要等 Web 版，還是另外規劃。</li></ol></div>
+<p style="margin:16px 0 0;font-size:12px;color:#5B6270">出處：〈桌面與 Web 發展策略〉討論稿 v0.1（2026-12-20），各項理由與參考來源見該文件的註腳。</p>
+</div>
+</section>
 <section class="screen" id="s-reference" aria-label="參考對照">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1280px; margin: 0 auto; padding: 44px 32px 56px; box-sizing: border-box">
 <div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計參考</div>
@@ -2288,6 +2432,7 @@ render();})();
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/RQO/blob/main/';
 var LOG=[
+ {v:'2026.12.20-12',t:'2026-12-20 22:19',topic:'roadmap',title:'新增桌面與 Web 發展路線',added:['s-roadmap'],changed:[],note:'四個階段（準備、桌面先行、推出 Web、桌面殼層換新）與檢查點；功能內容只寫一份 Web 程式，會更換的只有殼層。附殼層技術比較與待決定。'},
  {v:'2026.12.20-11',t:'2026-12-20 22:14',topic:'rd-home',title:'RD 側欄釘選改為「研發」',added:[],changed:['s-rd','s-catalog','s-navrules'],note:'RD 客群是半導體研發人員，側欄釘選的「開發」改為「研發」，圖示由程式碼符號換成燒瓶；服務目錄的說明文字與側欄規則的示意同步改名。'},
  {v:'2026.12.20-10',t:'2026-12-20 22:06',topic:'rd-home',title:'RD 首頁改為半導體研發情境',added:[],changed:['s-rd'],note:'RD 客群在 RQO 指半導體製造的研發人員。首頁改成量測判讀、實驗（DOE）、最新量測、論文與研究成果、研發常用與程式取用量測資料六張卡；資料分級直接標在畫面上。版面與側欄不變。'},
  {v:'2026.12.20-9',t:'2026-12-20 22:15',topic:'dashboard',title:'Dashboard 加入 AI 彙整（今天／本週）',added:[],changed:['s-main','s-widgets'],note:'Dashboard 頂端由 RQO 助理整理所有 widget 的重點，分「先處理」與「今天還有」，每點標出來源服務；本週版每週一早上產生，其他時間按重新整理。新增 widget 頁的開發者規則加第 6 條：服務提供摘要給 AI 彙整。'},
@@ -2302,6 +2447,9 @@ var LOG=[
  {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
 ];
 var TOPICS=[
+ {id:'roadmap',name:'桌面與 Web 發展路線',status:'討論稿 v0.1',sum:'既有 Windows 桌面 IM 與 RQO Web 版怎麼接軌：先換內容，再換殼。',
+  screens:[['s-roadmap','時間軸上的四個階段與檢查點、殼層與內容兩條軌道，下方是殼層技術比較與待決定']],
+  docs:[['桌面與 Web 發展策略','docs/桌面與 Web 發展策略.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md']]},
  {id:'rd-home',name:'RD 首頁：半導體研發情境',status:'設計稿',sum:'RD 是半導體製造的研發人員：首頁集中量測、實驗、論文與研究成果，並把資料分級寫在畫面上。',
   screens:[['s-rd','側欄釘選「研發」（燒瓶圖示）；待辦（量測判讀、DOE 審查、對外發表審查、機台預約）、我的實驗、最新量測表（機密標籤）、論文與研究成果、研發常用、用程式分析量測資料']],
   docs:[['設計更新：RD 首頁半導體研發情境','docs/design/2026-12-20-rd-semiconductor.md']]},
