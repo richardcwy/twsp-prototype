@@ -195,6 +195,7 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-rd .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:20px}
 #s-rd .li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid #EEF0F3;font-size:14px;flex-wrap:wrap}
 #s-rd .mono{font-family:'JetBrains Mono',monospace;font-size:13px}
+#s-rd .chip{display:inline-block;font-size:12px;font-weight:500;line-height:18px;padding:3px 8px;border-radius:6px;white-space:nowrap}
 #s-hr{margin:0;background:#F5F6F8}
 #s-hr a{color:#2A4FD7;text-decoration:none}
 #s-hr a:hover{color:#1D3BA8}
@@ -1148,41 +1149,74 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </nav>
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
 <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px">
-<div><h1 style="margin: 0; font-size: 26px">早安，柏翰</h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px">研發一處 · 韌體平台組 · 本週值班到 12/21</p></div>
-<span style="font-size: 13px; background: #FEF3E2; color: #B45309; border-radius: 999px; padding: 6px 12px">值班中 · 目前無告警</span>
+<div><h1 style="margin: 0; font-size: 26px">早安，柏翰</h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px">研發一處 · 先進製程整合部 · 蝕刻模組</p></div>
+<span style="font-size: 13px; background: #FEF3E2; color: #B45309; border-radius: 999px; padding: 6px 12px">實驗批 2 批在線上 · 1 批等量測</span>
 </div>
 
 <div style="margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px; align-items: start">
 <section class="card" aria-labelledby="rd-todo">
 <h2 id="rd-todo" style="margin: 0 0 4px; font-size: 17px">待辦</h2>
-<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">程式碼審查 · Git 服務</div><div style="font-weight: 600; margin-top: 4px">fw-core #2291 開機流程重構，等你審</div></div><a href="#" style="font-size: 13px">開啟</a></div>
-<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">開源授權審查 · 法務處</div><div style="font-weight: 600; margin-top: 4px">新增套件 <span class="mono">lz4 1.10</span> 需要你補用途說明</div></div><a href="#" style="font-size: 13px">補件</a></div>
-<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">實驗室資源 · 測試機台預約</div><div style="font-weight: 600; margin-top: 4px">環境測試箱 EC-07 明天 13:00 輪到你</div></div><a href="#" style="font-size: 13px">確認</a></div>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">量測結果判讀 · 量測資料服務</div><div style="font-weight: 600; margin-top: 4px">Lot <span class="mono">X2417</span> CD 量測完成，3 片超出規格</div></div><a href="#" style="font-size: 13px">判讀</a></div>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">實驗條件審查 · 實驗設計 DOE</div><div style="font-weight: 600; margin-top: 4px"><span class="mono">DOE-121</span> 偏壓功率分割，等你核准條件</div></div><a href="#" style="font-size: 13px">審查</a></div>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">對外發表審查 · 智財處</div><div style="font-weight: 600; margin-top: 4px">研討會投稿需補機密等級與去識別說明</div></div><a href="#" style="font-size: 13px">補件</a></div>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">機台預約 · 實驗室資源</div><div style="font-weight: 600; margin-top: 4px">膜厚量測機台 MT-03 明天 13:00 輪到你</div></div><a href="#" style="font-size: 13px">確認</a></div>
 </section>
 
-<section class="card" aria-labelledby="rd-own">
-<h2 id="rd-own" style="margin: 0 0 4px; font-size: 17px">我負責的服務</h2>
-<div class="li"><div><div style="font-weight: 600">韌體建置服務</div><div style="font-size: 13px; color: #5B6270">L3 · 被 14 個服務依賴</div></div><span style="font-size: 13px; color: #15803D">● 正常 · 99.97%</span></div>
-<div class="li"><div><div style="font-weight: 600">韌體版本查詢 MCP 工具</div><div style="font-size: 13px; color: #5B6270">L2 · 本週被 AI agent 呼叫 3,120 次</div></div><span style="font-size: 13px; color: #15803D">● 正常</span></div>
-<div class="li"><div><div style="font-weight: 600">舊版燒錄工具</div><div style="font-size: 13px; color: #5B6270">L1 · 預定 2027/03 下架</div></div><a href="#" style="font-size: 13px">下架計畫</a></div>
+<section class="card" aria-labelledby="rd-exp">
+<h2 id="rd-exp" style="margin: 0 0 4px; font-size: 17px">我的實驗</h2>
+<div class="li"><div style="min-width: 0"><div style="font-weight: 600"><span class="mono">DOE-118</span> 蝕刻時間 × 腔體壓力</div><div style="font-size: 13px; color: #5B6270">12 片 · 4 個分割 · 第 3／5 站</div></div><span class="chip" style="background: #FEF3E2; color: #B45309">等量測</span></div>
+<div class="li"><div style="min-width: 0"><div style="font-weight: 600"><span class="mono">DOE-121</span> 偏壓功率分割</div><div style="font-size: 13px; color: #5B6270">8 片 · 條件待核准 · 預計 12/23 投片</div></div><span class="chip" style="background: #F0F2F5; color: #3F4654">草稿</span></div>
+<div class="li"><div style="min-width: 0"><div style="font-weight: 600"><span class="mono">DOE-112</span> 光阻曝光窗口</div><div style="font-size: 13px; color: #5B6270">已完成 · 實驗報告未寫</div></div><a href="#" style="font-size: 13px">寫報告</a></div>
+<div class="li"><div style="min-width: 0"><div style="font-weight: 600"><span class="mono">DOE-105</span> 薄膜沉積均勻度</div><div style="font-size: 13px; color: #5B6270">已結案 · 結論已寫入研究成果庫</div></div><span class="chip" style="background: #E8F5EC; color: #15803D">已結案</span></div>
+</section>
+
+<section class="card" aria-labelledby="rd-meas">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap">
+<h2 id="rd-meas" style="margin: 0; font-size: 17px">最新量測</h2>
+<span class="chip" style="background: #FCEDEA; color: #C2410C">機密 · 研發網段限定</span>
+</div>
+<p style="margin: 6px 0 12px; font-size: 13px; color: #5B6270">Lot <span class="mono">X2417</span> · 蝕刻後關鍵尺寸 · 目標 18.0 ± 0.5 nm</p>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 14px">
+<thead><tr style="background: #F7F8FA; color: #5B6270; font-size: 12px; text-align: left"><th scope="col" style="padding: 8px 10px; font-weight: 500">晶圓</th><th scope="col" style="padding: 8px 10px; font-weight: 500">分割</th><th scope="col" style="padding: 8px 10px; font-weight: 500; text-align: right">平均 CD</th><th scope="col" style="padding: 8px 10px; font-weight: 500">判定</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #EEF0F3"><td class="mono" style="padding: 9px 10px">W01</td><td style="padding: 9px 10px">A</td><td class="mono" style="padding: 9px 10px; text-align: right">18.1</td><td style="padding: 9px 10px; color: #15803D">規格內</td></tr>
+<tr style="border-top: 1px solid #EEF0F3"><td class="mono" style="padding: 9px 10px">W04</td><td style="padding: 9px 10px">B</td><td class="mono" style="padding: 9px 10px; text-align: right">18.3</td><td style="padding: 9px 10px; color: #15803D">規格內</td></tr>
+<tr style="border-top: 1px solid #EEF0F3"><td class="mono" style="padding: 9px 10px">W07</td><td style="padding: 9px 10px">C</td><td class="mono" style="padding: 9px 10px; text-align: right">18.7</td><td style="padding: 9px 10px; color: #C2410C; font-weight: 600">超出</td></tr>
+<tr style="border-top: 1px solid #EEF0F3"><td class="mono" style="padding: 9px 10px">W10</td><td style="padding: 9px 10px">D</td><td class="mono" style="padding: 9px 10px; text-align: right">18.9</td><td style="padding: 9px 10px; color: #C2410C; font-weight: 600">超出</td></tr>
+</tbody>
+</table>
+</div>
+<div style="margin-top: 12px; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 13px"><span style="color: #5B6270">共 12 片，顯示 4 片</span><a href="#">在量測資料服務開啟</a></div>
+</section>
+
+<section class="card" aria-labelledby="rd-paper">
+<h2 id="rd-paper" style="margin: 0 0 4px; font-size: 17px">論文與研究成果</h2>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">技術報告 · 你是第一作者</div><div style="font-weight: 600; margin-top: 4px">高深寬比蝕刻輪廓控制</div></div><span class="chip" style="background: #E8F5EC; color: #15803D">已核定</span></div>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">研討會論文 · 共同作者 3 人</div><div style="font-weight: 600; margin-top: 4px">低溫原子層蝕刻的表面損傷分析</div></div><span class="chip" style="background: #FEF3E2; color: #B45309">對外發表審查中</span></div>
+<div class="li"><div style="min-width: 0"><div style="font-size: 12px; color: #5B6270">專利提案 · 智財處</div><div style="font-weight: 600; margin-top: 4px">腔體壓力分段控制方法</div></div><span class="chip" style="background: #F0F2F5; color: #3F4654">評估中</span></div>
+<p style="margin: 12px 0 0; font-size: 13px; color: #5B6270">研究成果依資料分級開放：同部門可看全文，其他部門只看摘要。</p>
 </section>
 
 <section class="card" aria-labelledby="rd-tools">
-<h2 id="rd-tools" style="margin: 0; font-size: 17px">開發者常用</h2>
+<h2 id="rd-tools" style="margin: 0; font-size: 17px">研發常用</h2>
 <div style="margin-top: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; font-size: 14px">
-<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>API 目錄</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">所有 L2 以上服務的介面文件</div></a>
-<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>MCP 工具目錄</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">讓你的 agent 呼叫公司服務</div></a>
-<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>開發環境申請</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">VM、GPU、測試帳號</div></a>
-<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>服務範本</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">已接好登入、稽核、通知</div></a>
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>量測資料查詢</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">CD、膜厚、缺陷檢測原始資料</div></a>
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>實驗設計 DOE</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">建立分割條件、派實驗批</div></a>
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>電子實驗紀錄</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">每筆紀錄帶時間戳與簽章</div></a>
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>研究成果庫</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">技術報告、論文、專利</div></a>
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>機台與實驗室預約</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">量測機台、分析實驗室排程</div></a>
+<a href="#" style="border: 1px solid #E3E6EB; border-radius: 10px; padding: 12px; color: #14171C"><b>對外發表審查</b><div style="font-size: 13px; color: #5B6270; margin-top: 4px">投稿、演講前的機密審查</div></a>
 </div>
 </section>
 
 <section class="card" aria-labelledby="rd-cli" style="background: #14171C; border-color: #14171C; color: #E6E8EC">
-<h2 id="rd-cli" style="margin: 0; font-size: 17px; color: #fff">從命令列也能用</h2>
-<p style="margin: 6px 0 12px; font-size: 13px; color: #B7BDC8">同一套身分與權限，網頁做得到的事 CLI 都做得到。</p>
-<div class="mono" style="line-height: 1.9; color: #E6E8EC">$ rqo login<br>$ rqo todo list --mine<br>$ rqo service new --template node-api<br>$ rqo service check  <span style="color: #86EFAC"># 檢查是否符合 L2</span></div>
+<h2 id="rd-cli" style="margin: 0; font-size: 17px; color: #fff">用程式分析量測資料</h2>
+<p style="margin: 6px 0 12px; font-size: 13px; color: #C9CED8">同一套身分與權限。資料分級跟著資料走：機密資料只能在研發網段讀取，每次存取都有紀錄。</p>
+<div class="mono" style="line-height: 1.9; color: #E6E8EC; overflow-x: auto; white-space: nowrap">$ rqo login<br>$ rqo meas pull --lot X2417 --step etch<br>$ rqo doe status DOE-118<br>$ rqo eln add --doe DOE-118 ./notebook.ipynb<br><span style="color: #86EFAC"># 結果寫回實驗紀錄，自動帶上分級</span></div>
 </section>
 </div>
+<p style="margin: 24px 0 0; font-size: 12px; color: #5B6270">畫面中的人名、批號、實驗編號與數字皆為示意。</p>
 </main>
 </div>
 </section>
@@ -2254,6 +2288,7 @@ render();})();
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/RQO/blob/main/';
 var LOG=[
+ {v:'2026.12.20-10',t:'2026-12-20 22:06',topic:'rd-home',title:'RD 首頁改為半導體研發情境',added:[],changed:['s-rd'],note:'RD 客群在 RQO 指半導體製造的研發人員。首頁改成量測判讀、實驗（DOE）、最新量測、論文與研究成果、研發常用與程式取用量測資料六張卡；資料分級直接標在畫面上。版面與側欄不變。'},
  {v:'2026.12.20-9',t:'2026-12-20 22:15',topic:'dashboard',title:'Dashboard 加入 AI 彙整（今天／本週）',added:[],changed:['s-main','s-widgets'],note:'Dashboard 頂端由 RQO 助理整理所有 widget 的重點，分「先處理」與「今天還有」，每點標出來源服務；本週版每週一早上產生，其他時間按重新整理。新增 widget 頁的開發者規則加第 6 條：服務提供摘要給 AI 彙整。'},
  {v:'2026.12.20-8',t:'2026-12-20 22:05',topic:'capabilities',title:'平台能力架構改名為 Platform Philosophy',added:[],changed:['s-philosophy'],note:'這份談的是高層次設計準則，能力是展開的細節。畫面網址改為 #s-philosophy（舊網址 #s-capabilities 會自動轉過去）；出處更新為〈RQO Platform Philosophy〉v0.11。'},
  {v:'2026.12.20-7',t:'2026-12-20 21:55',topic:'dashboard',title:'簽核與待辦分開；Dashboard 改由各服務提供 widget',added:['s-task','s-widgets','s-navrules'],changed:['s-main','s-approval','s-agent','s-chat','s-km','s-drive','s-announce','s-calendar','s-catalog','s-servicedetail','s-rd','s-hr','s-channel','s-orgchannel','s-reference'],note:'側欄改為 AI Agent、Dashboard、簽核、待辦、訊息、文件、檔案、公告、行事曆＋更多服務。首頁改為 Dashboard：平台依客群建議預設 widget，使用者可自行增減。新增待辦、新增 widget（含給開發者的 widget 宣告）與側欄規則（服務變多與 RWD）。'},
@@ -2266,6 +2301,9 @@ var LOG=[
  {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
 ];
 var TOPICS=[
+ {id:'rd-home',name:'RD 首頁：半導體研發情境',status:'設計稿',sum:'RD 是半導體製造的研發人員：首頁集中量測、實驗、論文與研究成果，並把資料分級寫在畫面上。',
+  screens:[['s-rd','待辦（量測判讀、DOE 審查、對外發表審查、機台預約）、我的實驗、最新量測表（機密標籤）、論文與研究成果、研發常用、用程式分析量測資料']],
+  docs:[['設計更新：RD 首頁半導體研發情境','docs/design/2026-12-20-rd-semiconductor.md']]},
  {id:'capabilities',name:'Platform Philosophy',status:'討論稿 v0.11',sum:'RQO 平台的高層次設計準則：14 項能力、編號與依賴順序；細節展開在各能力章節。',
   screens:[['s-philosophy','14 項能力的分層（底座 → 開放層 → 共用服務）、橫跨各層的 8、12–14，以及 3-1／3-2 的拆分']],
   docs:[['RQO Platform Philosophy','docs/RQO Platform Philosophy.md'],['能力 2 事件：NATS 導入與混用準則','docs/能力 2 事件 NATS 導入與混用準則.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md']]},
