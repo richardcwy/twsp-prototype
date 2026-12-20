@@ -354,7 +354,7 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-reference .mt button{font:inherit;background:none;border:0;padding:0;color:#2A4FD7;cursor:pointer;text-align:left}</style>
 </head>
 <body>
-<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
 <section class="screen" id="s-main" aria-label="Dashboard">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
 <nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
@@ -1982,6 +1982,168 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 </ol>
 <p style="margin: 14px 0 0; font-size: 13px; color: #5B6270; line-height: 1.6">參考：Material Design 3 建議直式側欄（navigation rail）放 3–7 個目的地，手機寬度改用底部導覽列；Teams 的 app 釘選在桌機是左側欄、手機是底部列。RQO 核心有 9 個，比 Material 的建議多 2 個，所以桌機以外一律收進「更多」。</p></section>
 </main>
+</div>
+</section>
+<section class="screen" id="s-devcredit" aria-label="功勞與能見度">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1600px; margin: 0 auto; padding: 32px 32px 48px; box-sizing: border-box">
+<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計說明</div>
+<p style="margin: 8px 0 16px; font-size: 15px; color: #3F4654; line-height: 1.7">開發者分層的實務面：怎麼讓 1st、2nd、3rd party 都拿得到 credit。畫面中的團隊名稱與數字皆為示意；窄螢幕可左右捲動圖表。</p>
+<div style="overflow-x: auto; border: 1px solid #E3E6EB; border-radius: 12px; background: #F5F6F8">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1090" role="img" aria-labelledby="dc-title" style="display:block;width:100%;min-width:1100px;height:auto" font-family="Inter, 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif"><title id="dc-title">功勞與能見度一頁圖：能見度落差、片尾名單、三層成績單、考績制度與說服方式</title>
+<rect x="0.0" y="0.0" width="1600.0" height="1090.0" rx="0" fill="#F5F6F8"/>
+<rect x="40.0" y="36.0" width="40.0" height="40.0" rx="10" fill="#2A4FD7"/>
+<text x="60.0" y="61.0" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">RQO</text>
+<text x="96.0" y="66.0" font-size="32" font-weight="700" fill="#14171C" text-anchor="start">功勞與能見度：讓三層都拿得到 credit</text>
+<text x="40.0" y="104.0" font-size="15" font-weight="400" fill="#3F4654" text-anchor="start">企業考績偏好看得見、用得到的成果，底層做得越好越沒人感覺得到。不處理，就沒人願意做 2nd、1st party，各團隊回頭自己重造。</text>
+<rect x="40.0" y="128.0" width="1020.0" height="162.0" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="60.0" y="162.0" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">能見度落差</text>
+<rect x="60.0" y="180.0" width="44.0" height="36.0" rx="10" fill="#F0F2F5"/>
+<text x="82.0" y="203.0" font-size="14" font-weight="700" fill="#14171C" text-anchor="middle">3rd</text>
+<text x="116.0" y="204.0" font-size="15" font-weight="600" fill="#14171C" text-anchor="start">服務團隊</text>
+<rect x="60.0" y="228.0" width="286.7" height="8.0" rx="4" fill="#F0F2F5"/>
+<rect x="60.0" y="228.0" width="258.0" height="8.0" rx="4" fill="#2A4FD7"/>
+<text x="60.0" y="254.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">高：服務直接面對使用者</text>
+<text x="60.0" y="272.0" font-size="12" font-weight="500" fill="#B45309" text-anchor="start">風險　拿走大部分功勞</text>
+<rect x="386.7" y="180.0" width="44.0" height="36.0" rx="10" fill="#F0F2F5"/>
+<text x="408.7" y="203.0" font-size="14" font-weight="700" fill="#14171C" text-anchor="middle">2nd</text>
+<text x="442.7" y="204.0" font-size="15" font-weight="600" fill="#14171C" text-anchor="start">能力維護者</text>
+<rect x="386.7" y="228.0" width="286.7" height="8.0" rx="4" fill="#F0F2F5"/>
+<rect x="386.7" y="228.0" width="100.3" height="8.0" rx="4" fill="#2A4FD7"/>
+<text x="386.7" y="254.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">低：積木藏在別人的服務裡</text>
+<text x="386.7" y="272.0" font-size="12" font-weight="500" fill="#B45309" text-anchor="start">風險　被當成順手幫忙，沒有保留工時</text>
+<rect x="713.3" y="180.0" width="44.0" height="36.0" rx="10" fill="#2A4FD7"/>
+<text x="735.3" y="203.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1st</text>
+<text x="769.3" y="204.0" font-size="15" font-weight="600" fill="#14171C" text-anchor="start">平台團隊</text>
+<rect x="713.3" y="228.0" width="286.7" height="8.0" rx="4" fill="#F0F2F5"/>
+<rect x="713.3" y="228.0" width="43.0" height="8.0" rx="4" fill="#2A4FD7"/>
+<text x="713.3" y="254.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">最低：做得越好越沒人感覺得到</text>
+<text x="713.3" y="272.0" font-size="12" font-weight="500" fill="#B45309" text-anchor="start">風險　只有出事時才被看見</text>
+<rect x="40.0" y="308.0" width="1020.0" height="232.0" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="60.0" y="342.0" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">機制一：每個服務都有「片尾名單」</text>
+<text x="60.0" y="364.0" font-size="13" font-weight="400" fill="#5B6270" text-anchor="start">由服務管理的依賴關係與實際 API 呼叫紀錄自動產生，不靠人工申報；上線公告也自動帶入，共同掛名。</text>
+<rect x="60.0" y="384.0" width="300.0" height="136.0" rx="12" fill="#F7F8FA" stroke="#E3E6EB" stroke-width="1"/>
+<rect x="76.0" y="400.0" width="44.0" height="44.0" rx="10" fill="#E8F5EC"/>
+<text x="98.0" y="428.0" font-size="18" font-weight="700" fill="#15803D" text-anchor="middle">請</text>
+<text x="132.0" y="418.0" font-size="15" font-weight="600" fill="#14171C" text-anchor="start">請假服務</text>
+<text x="132.0" y="438.0" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">服務團隊：HR 數位組（示意）</text>
+<rect x="76.0" y="460.0" width="109.2" height="24.0" rx="6" fill="#F0F2F5"/>
+<text x="130.6" y="476.3" font-size="12" font-weight="500" fill="#3F4654" text-anchor="middle">3rd party 服務</text>
+<rect x="188.0" y="460.0" width="75.6" height="24.0" rx="6" fill="#EEF2FF"/>
+<text x="225.8" y="476.3" font-size="12" font-weight="600" fill="#2A4FD7" text-anchor="middle">L2 已整合</text>
+<text x="76.0" y="506.0" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">上線 3 週 · 每月 2.4 萬次使用（示意）</text>
+<line x1="368" y1="452" x2="400" y2="452" stroke="#5B6270" stroke-width="1.8"/>
+<path d="M400,446 L410,452 L400,458 z" fill="#5B6270"/>
+<text x="424.0" y="388.0" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">建構於</text>
+<rect x="424.0" y="404.0" width="40.0" height="22.0" rx="10" fill="#F0F2F5"/>
+<text x="444.0" y="419.3" font-size="12" font-weight="700" fill="#14171C" text-anchor="middle">2nd</text>
+<text x="476.0" y="420.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">簽核流程步驟</text>
+<text x="624.0" y="420.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">維護者：資訊處 流程組</text>
+<text x="1040.0" y="420.0" font-size="13" font-weight="500" fill="#5B6270" text-anchor="end">被 12 個服務使用</text>
+<line x1="424" y1="430" x2="1040" y2="430" stroke="#EEF0F3" stroke-width="1"/>
+<rect x="424.0" y="434.0" width="40.0" height="22.0" rx="10" fill="#F0F2F5"/>
+<text x="444.0" y="449.3" font-size="12" font-weight="700" fill="#14171C" text-anchor="middle">2nd</text>
+<text x="476.0" y="450.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">HR 系統連接器</text>
+<text x="624.0" y="450.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">維護者：人資資訊組</text>
+<text x="1040.0" y="450.0" font-size="13" font-weight="500" fill="#5B6270" text-anchor="end">被 9 個服務使用</text>
+<line x1="424" y1="460" x2="1040" y2="460" stroke="#EEF0F3" stroke-width="1"/>
+<rect x="424.0" y="464.0" width="40.0" height="22.0" rx="10" fill="#2A4FD7"/>
+<text x="444.0" y="479.3" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1st</text>
+<text x="476.0" y="480.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">身分與授權</text>
+<text x="624.0" y="480.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">維護者：平台團隊</text>
+<text x="1040.0" y="480.0" font-size="13" font-weight="500" fill="#5B6270" text-anchor="end">全部服務</text>
+<line x1="424" y1="490" x2="1040" y2="490" stroke="#EEF0F3" stroke-width="1"/>
+<rect x="424.0" y="494.0" width="40.0" height="22.0" rx="10" fill="#2A4FD7"/>
+<text x="444.0" y="509.3" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1st</text>
+<text x="476.0" y="510.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">通知與待辦</text>
+<text x="624.0" y="510.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">維護者：平台團隊</text>
+<text x="1040.0" y="510.0" font-size="13" font-weight="500" fill="#5B6270" text-anchor="end">全部服務</text>
+<rect x="40.0" y="560.0" width="1020.0" height="196.0" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="60.0" y="594.0" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">機制二：三層各有自己的成績單</text>
+<text x="340.0" y="594.0" font-size="13" font-weight="400" fill="#5B6270" text-anchor="start">翻成主管看得懂的話；不只看採用率，也看省了多少、穩不穩</text>
+<rect x="41.0" y="610.0" width="1018.0" height="30.0" rx="0" fill="#F7F8FA"/>
+<text x="60.0" y="630.0" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">層</text>
+<text x="140.0" y="630.0" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">主要成績</text>
+<text x="600.0" y="630.0" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">主管看得懂的說法（示意）</text>
+<rect x="60.0" y="647.0" width="40.0" height="22.0" rx="10" fill="#F0F2F5"/>
+<text x="80.0" y="662.3" font-size="12" font-weight="700" fill="#14171C" text-anchor="middle">3rd</text>
+<text x="140.0" y="663.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">使用者數、滿意度、流程縮短的時間</text>
+<text x="600.0" y="663.0" font-size="13" font-weight="500" fill="#14171C" text-anchor="start">「替 FO 把請假從 3 天縮到當天完成」</text>
+<line x1="60" y1="676" x2="1040" y2="676" stroke="#EEF0F3" stroke-width="1"/>
+<rect x="60.0" y="683.0" width="40.0" height="22.0" rx="10" fill="#F0F2F5"/>
+<text x="80.0" y="698.3" font-size="12" font-weight="700" fill="#14171C" text-anchor="middle">2nd</text>
+<text x="140.0" y="699.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">實際使用的服務數、替採用團隊省下的開發天數、事故數</text>
+<text x="600.0" y="699.0" font-size="13" font-weight="500" fill="#14171C" text-anchor="start">「MES 連接器讓 6 個服務少做 4 個月」</text>
+<line x1="60" y1="712" x2="1040" y2="712" stroke="#EEF0F3" stroke-width="1"/>
+<rect x="60.0" y="719.0" width="40.0" height="22.0" rx="10" fill="#2A4FD7"/>
+<text x="80.0" y="734.3" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1st</text>
+<text x="140.0" y="735.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">下游影響範圍、可用率、退役的重複系統數、資安合規事件</text>
+<text x="600.0" y="735.0" font-size="13" font-weight="500" fill="#14171C" text-anchor="start">「全公司每天的登入、待辦和稽核都跑在這上面」</text>
+<rect x="1090.0" y="128.0" width="470.0" height="282.0" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="1110.0" y="162.0" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">機制三：寫進考績制度</text>
+<circle cx="1122" cy="185" r="11" fill="#EEF2FF"/>
+<text x="1122.0" y="190.0" font-size="12" font-weight="700" fill="#2A4FD7" text-anchor="middle">1</text>
+<text x="1142.0" y="190.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">保留工時</text>
+<text x="1142.0" y="211.0" font-size="13" font-weight="400" fill="#5B6270" text-anchor="start">2nd party 維護者的年度目標保留固定比例給維護（例如 20%，待</text>
+<text x="1142.0" y="231.2" font-size="13" font-weight="400" fill="#5B6270" text-anchor="start">定）</text>
+<circle cx="1122" cy="256.3" r="11" fill="#EEF2FF"/>
+<text x="1122.0" y="261.3" font-size="12" font-weight="700" fill="#2A4FD7" text-anchor="middle">2</text>
+<text x="1142.0" y="261.3" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">使用方回饋</text>
+<text x="1142.0" y="282.3" font-size="13" font-weight="400" fill="#5B6270" text-anchor="start">依賴某個積木的團隊，正式回饋給維護者，納入考評</text>
+<circle cx="1122" cy="307.45" r="11" fill="#EEF2FF"/>
+<text x="1122.0" y="312.4" font-size="12" font-weight="700" fill="#2A4FD7" text-anchor="middle">3</text>
+<text x="1142.0" y="312.4" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">晉升看影響範圍</text>
+<text x="1142.0" y="333.4" font-size="13" font-weight="400" fill="#5B6270" text-anchor="start">1st、2nd party 以影響範圍與槓桿評估，不看 feature 數</text>
+<circle cx="1122" cy="358.59999999999997" r="11" fill="#EEF2FF"/>
+<text x="1122.0" y="363.6" font-size="12" font-weight="700" fill="#2A4FD7" text-anchor="middle">4</text>
+<text x="1142.0" y="363.6" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">主管責任</text>
+<text x="1142.0" y="384.6" font-size="13" font-weight="400" fill="#5B6270" text-anchor="start">主管把底層成員的貢獻帶進考評會議，寫進主管職責</text>
+<rect x="1090.0" y="430.0" width="470.0" height="136.0" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="1110.0" y="464.0" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">防止灌水</text>
+<circle cx="1116" cy="487" r="3" fill="#5B6270"/>
+<text x="1128.0" y="492.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">只算有實際流量的依賴</text>
+<circle cx="1116" cy="513.15" r="3" fill="#5B6270"/>
+<text x="1128.0" y="518.1" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">當期出過重大事故的積木不計分</text>
+<circle cx="1116" cy="539.3" r="3" fill="#5B6270"/>
+<text x="1128.0" y="544.3" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">依賴數與上架數只作參考，不當主要目標</text>
+<rect x="1090.0" y="586.0" width="470.0" height="170.0" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="1110.0" y="620.0" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">讓底層也有「前台」</text>
+<circle cx="1116" cy="643" r="3" fill="#5B6270"/>
+<text x="1128.0" y="648.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">1st party 至少擁有一個看得見的服務，例如公告或待辦</text>
+<circle cx="1116" cy="669.15" r="3" fill="#5B6270"/>
+<text x="1128.0" y="674.1" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">平台月報：更新、用量、最常被使用的積木</text>
+<circle cx="1116" cy="695.3" r="3" fill="#5B6270"/>
+<text x="1128.0" y="700.3" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">每季 demo day：3rd party 分享怎麼用積木快速上線</text>
+<circle cx="1116" cy="721.4499999999999" r="3" fill="#5B6270"/>
+<text x="1128.0" y="726.4" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">非金錢肯定：最常被使用的積木、年度維護者獎</text>
+<rect x="40.0" y="776.0" width="1520.0" height="268.0" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="60.0" y="810.0" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">怎麼說服不同的人</text>
+<text x="220.0" y="810.0" font-size="13" font-weight="400" fill="#5B6270" text-anchor="start">再好的指標也量化不了全部的底層工作，主管替成員爭取的角色不能省。</text>
+<rect x="41.0" y="826.0" width="1518.0" height="30.0" rx="0" fill="#F7F8FA"/>
+<text x="60.0" y="846.0" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">對象</text>
+<text x="250.0" y="846.0" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">他會擔心</text>
+<text x="500.0" y="846.0" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">怎麼說</text>
+<text x="60.0" y="879.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">1st party 工程師</text>
+<text x="250.0" y="879.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">做底層沒人看見</text>
+<text x="500.0" y="879.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">你的成績是乘數：底座被 N 個服務、M 萬人依賴，片尾名單和月報會把這個數字放到台面上</text>
+<line x1="60" y1="892" x2="1540" y2="892" stroke="#EEF0F3" stroke-width="1"/>
+<text x="60.0" y="915.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">被拉去當 2nd party 的人</text>
+<text x="250.0" y="915.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">多做事卻沒加分</text>
+<text x="500.0" y="915.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">升格成跨部門能力的維護者，是晉升時最有力的影響範圍證據；而且有保留工時</text>
+<line x1="60" y1="928" x2="1540" y2="928" stroke="#EEF0F3" stroke-width="1"/>
+<text x="60.0" y="951.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">3rd party 團隊</text>
+<text x="250.0" y="951.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">掛別人名字會分走功勞</text>
+<text x="500.0" y="951.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">用積木讓你上線更快、更穩；共同掛名凸顯的是你整合得好</text>
+<line x1="60" y1="964" x2="1540" y2="964" stroke="#EEF0F3" stroke-width="1"/>
+<text x="60.0" y="987.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">3rd party 的主管</text>
+<text x="250.0" y="987.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">人力被借走</text>
+<text x="500.0" y="987.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">維護工時寫進目標並計入團隊績效，不是無償支援</text>
+<line x1="60" y1="1000" x2="1540" y2="1000" stroke="#EEF0F3" stroke-width="1"/>
+<text x="60.0" y="1023.0" font-size="14" font-weight="600" fill="#14171C" text-anchor="start">SP 與高層</text>
+<text x="250.0" y="1023.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">為什麼要動考績</text>
+<text x="500.0" y="1023.0" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">不處理就沒人做底層，各團隊自己重造，「不重造輪子」的目標失敗；內部使用者沒得選，只會出現私下的替代工具</text>
+<text x="40.0" y="1072.0" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">畫面中的團隊名稱與數字皆為示意。出處見 docs/開發者分層架構.md 第五節與附錄 [^22]–[^28]。</text>
+</svg>
+</div>
 </div>
 </section>
 <section class="screen" id="s-reference" aria-label="參考對照">
