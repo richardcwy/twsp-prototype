@@ -203,10 +203,58 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-reference .mt thead th{background:#F7F8FA;font-size:13px;color:#3F4654}
 #s-reference .mt tbody tr:last-child>*{border-bottom:0}
 #s-reference .mt button{font:inherit;background:none;border:0;padding:0;color:#2A4FD7;cursor:pointer;text-align:left}
+/* ===== 輔助資訊：議題目錄、更新紀錄、每頁更新標示 ===== */
+.top nav a{position:relative}
+.top nav a .mt-dot{position:absolute;top:5px;right:4px;width:7px;height:7px;border-radius:4px;background:#5B8CFF}
+#s-topics,#s-changelog{margin:0;background:#F5F6F8}
+#s-topics a,#s-changelog a{color:#2A4FD7;text-decoration:none}
+#s-topics a:hover,#s-changelog a:hover{color:#1D3BA8}
+.mt-wrap{font-family:Inter,'Noto Sans TC',sans-serif;color:#14171C;max-width:1280px;margin:0 auto;padding:48px 32px 56px;box-sizing:border-box}
+.mt-eyebrow{font-size:13px;color:#2A4FD7;font-weight:600}
+.mt-wrap>h1{margin:8px 0 0;font-size:32px}
+.mt-lead{margin:10px 0 0;font-size:15px;color:#3F4654;max-width:860px;line-height:1.7}
+.mt-grid{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr));gap:16px;align-items:start}
+.mt-card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:20px}
+.mt-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mt-head h2{margin:0;font-size:17px;flex:1 1 auto}
+.mt-chip{font-size:12px;font-weight:500;background:#F0F2F5;color:#3F4654;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.mt-when{font-size:12px;color:#5B6270;white-space:nowrap}
+.mt-sum{margin:8px 0 0;font-size:14px;line-height:1.6;color:#3F4654}
+.mt-card h3{margin:16px 0 6px;font-size:13px;color:#5B6270;font-weight:600}
+.mt-look,.mt-docs{list-style:none;margin:0;padding:0}
+.mt-look li{display:flex;gap:10px;padding:8px 0;border-top:1px solid #EEF0F3;font-size:14px;line-height:1.55}
+.mt-look li span{color:#3F4654;flex:1 1 auto;min-width:0}
+.mt-scr{flex:0 0 auto;display:inline-block;font-size:13px;font-weight:500;background:#EEF2FF;border-radius:6px;padding:1px 8px;margin:0 6px 4px 0;white-space:nowrap}
+.mt-look li .mt-scr{margin:0}
+.mt-docs li{font-size:14px;padding:4px 0}
+.mt-note{margin-top:28px;font-size:13px;color:#5B6270;line-height:1.7}
+.mt-filter{margin-top:24px;display:flex;gap:6px;flex-wrap:wrap}
+.mt-pill{font:inherit;font-size:13px;border:1px solid #D5D9E0;background:#fff;color:#14171C;border-radius:999px;padding:6px 14px;cursor:pointer}
+.mt-pill[aria-pressed="true"]{background:#14171C;color:#fff;border-color:#14171C}
+.mt-log{list-style:none;margin:20px 0 0;padding:0;background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+.mt-entry{display:flex;flex-wrap:wrap;gap:8px 24px;padding:18px 20px;border-top:1px solid #EEF0F3}
+.mt-entry:first-child{border-top:0}
+.mt-meta{flex:0 0 170px;display:flex;flex-direction:column;gap:4px}
+.mt-meta time{font-size:14px;font-weight:600}
+.mt-ver{font-family:'JetBrains Mono',monospace;font-size:12px;color:#5B6270}
+.mt-body{flex:1 1 420px;min-width:0}
+.mt-title{font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mt-body p{margin:6px 0 0;font-size:14px;line-height:1.65;color:#3F4654}
+.mt-row{margin-top:10px;font-size:13px;display:flex;flex-wrap:wrap;align-items:center}
+.mt-row b{font-weight:600;color:#5B6270;margin-right:10px}
+#mt-pagechip{position:fixed;right:16px;bottom:16px;z-index:20;display:none;gap:6px;align-items:center;font-family:Inter,'Noto Sans TC',sans-serif;font-size:12px;background:rgba(20,23,28,.88);color:#C9CED8;border-radius:999px;padding:6px 12px;box-shadow:0 4px 14px rgba(20,23,28,.18)}
+#mt-pagechip a{color:#fff;text-decoration:none}
+#mt-pagechip button{font:inherit;font-size:14px;line-height:1;background:none;border:0;color:#9AA1AD;cursor:pointer;padding:0 0 0 4px}
+#mt-pagechip button:hover{color:#fff}
+.mt-look li.mt-multi{flex-direction:column;gap:6px}
+.mt-scrs{display:flex;flex-wrap:wrap}
+.mt-look li .mt-scrs .mt-scr{margin:0 6px 4px 0}
+#mt-pagechip a:hover{text-decoration:underline}
+@media print{#mt-pagechip{display:none!important}}
 </style>
 </head>
 <body>
-<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-main"><span>辦公室同仁</span>首頁工作台</a><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-approval"><span>核心服務</span>待辦：簽核詳情</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-capabilities"><span>設計說明</span>平台能力架構</a><a href="#s-reference"><span>設計說明</span>參考對照</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<header class="top"><b>RQO 介面設計方案</b><nav aria-label="畫面"><a href="#s-main"><span>辦公室同仁</span>首頁工作台</a><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-approval"><span>核心服務</span>待辦：簽核詳情</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-capabilities"><span>設計說明</span>平台能力架構</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
 <section class="screen" id="s-main" aria-label="首頁工作台">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
 <nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
@@ -1716,6 +1764,120 @@ function render(){
 }
 $('rf-list').onclick=function(){set('view','list')};$('rf-matrix').onclick=function(){set('view','matrix')};
 render();})();
+</script>
+<section class="screen" id="s-topics" aria-label="議題目錄">
+<div class="mt-wrap">
+<div class="mt-eyebrow">導覽</div>
+<h1>議題目錄</h1>
+<p class="mt-lead">每個議題對應哪些畫面、各畫面要看什麼，以及背後的參考文件。參考文件放在 RQO 文件庫（GitHub 私有 repo），需要權限才能開啟。</p>
+<div class="mt-grid" id="mt-topics"></div>
+<p class="mt-note">畫面中的公司、人名與數字皆為示意。</p>
+</div>
+</section>
+<section class="screen" id="s-changelog" aria-label="更新紀錄">
+<div class="mt-wrap">
+<div class="mt-eyebrow">導覽</div>
+<h1>更新紀錄</h1>
+<p class="mt-lead" id="mt-ver"></p>
+<p class="mt-lead" style="margin-top:4px">每次更新的時間、議題，以及新增或修改了哪些畫面。點畫面名稱可直接前往。</p>
+<div class="mt-filter" id="mt-filter" role="group" aria-label="依議題篩選"></div>
+<ol class="mt-log" id="mt-log"></ol>
+</div>
+</section>
+<script>
+(function(){
+/* ===== RQO prototype 輔助資訊：更新紀錄、議題目錄、每頁更新標示 =====
+   之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
+var REPO='https://github.com/richardcwy/RQO/blob/main/';
+var LOG=[
+ {v:'2026.12.20-6',t:'2026-12-20 21:36',topic:'meta',title:'新增議題目錄與更新紀錄',added:['s-topics','s-changelog'],changed:[],note:'既有畫面內容不變。頂部導覽在最近一次更新動到的畫面旁加上藍點；每個畫面右下角顯示該頁最後更新時間與相關議題。'},
+ {v:'2026.12.20-5',t:'2026-12-20 21:27',topic:'capabilities',title:'平台能力架構：能力 3 拆成 3-1、3-2',added:[],changed:['s-capabilities'],note:'能力 3 拆為 3-1 共同開發框架（應用清單、SDK）與 3-2 資訊架構（殼層、接入點）；出處更新為〈RQO 平台能力目錄〉v0.9。'},
+ {v:'2026.12.20-4',t:'2026-12-20 21:11',topic:'capabilities',title:'新增平台能力架構圖',added:['s-capabilities'],changed:[],note:'14 項能力依底座、開放層、共用服務分層；身份、組織、授權合併為 1 IAM；SP 的 17 項基礎能力全部有對應。'},
+ {v:'2026.12.20-3',t:'2026-12-20 17:00',topic:'devtiers',title:'新增開發者分層一頁圖',added:['s-devtiers'],changed:[],note:'1st／2nd／3rd party 依「產出什麼、給誰用」分類，附審查強度、晉升路徑與四家平台對照。'},
+ {v:'2026.12.20-2',t:'2026-12-20 16:58',topic:'sidebar',title:'左側主選單改為 7 個核心服務＋更多服務',added:['s-agent','s-chat','s-km','s-drive','s-announce','s-calendar'],changed:['s-main','s-approval','s-catalog','s-servicedetail','s-rd','s-hr','s-channel','s-orgchannel','s-reference'],note:'新增 6 個核心服務畫面，側欄每一格都點得進去；所有桌面畫面的左側欄同步更新，畫面主體不變。RD、HR 示範依客群釘選服務。'},
+ {v:'2026.12.20-1',t:'2026-12-20 10:20',topic:'channel',title:'新增動態頻道：專案頻道、組織頻道',added:['s-channel','s-orgchannel'],changed:['s-approval','s-reference'],note:'頻道擁有者管理成員角色，並逐服務調整存取；組織頻道的成員依人資資料自動加入或移出。簽核詳情與參考對照只調整連結。'},
+ {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
+];
+var TOPICS=[
+ {id:'capabilities',name:'平台能力架構',status:'討論稿 v0.9',sum:'RQO 平台要搞定的 14 項能力、編號與依賴順序。',
+  screens:[['s-capabilities','14 項能力的分層（底座 → 開放層 → 共用服務）、橫跨各層的 8、12–14，以及 3-1／3-2 的拆分']],
+  docs:[['RQO 平台能力目錄','docs/RQO 平台能力目錄.md'],['能力 2 事件：NATS 導入與混用準則','docs/能力 2 事件 NATS 導入與混用準則.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md']]},
+ {id:'devtiers',name:'開發者分層（1st／2nd／3rd party）',status:'討論稿',sum:'誰在 RQO 上開發、產出什麼、審查多嚴。',
+  screens:[['s-devtiers','三層定義、審查強度與晉升路徑，下方是四家平台對照'],['s-itconsole','3rd party 服務實際上架的步驟：L1 → L2 的自動檢查與資安審查']],
+  docs:[['開發者分層架構','docs/開發者分層架構.md']]},
+ {id:'sidebar',name:'左側主選單與 7 個核心服務',status:'設計稿',sum:'側欄固定 7 個平台核心服務，依客群釘選最多 3 個，其他進「更多服務」。',
+  screens:[['s-main','左側欄：RQO 標誌、7 個核心服務、分隔線下的釘選區、更多服務'],['s-agent','AI Agent：以誰的身分執行、動作前先確認'],[['s-chat','s-km','s-drive','s-announce','s-calendar'],'其他 5 個核心服務的示意頁：側欄每一格都點得進去，未處理數量以紅色徽章標示'],['s-rd','釘選示範：RD 釘「開發」'],['s-hr','釘選示範：HR 釘「人事」']],
+  docs:[['設計更新：左側主選單','docs/design/2026-12-20-sidebar-core-services.md']]},
+ {id:'channel',name:'動態頻道',status:'設計稿',sum:'跨服務的共用權限容器：一個頻道綁定公告、行事曆、文件、檔案、待辦與聊天。',
+  screens:[['s-channel','成員與服務存取表：每人一個頻道角色，擁有者逐服務調整（＊為與預設不同）'],['s-orgchannel','組織頻道：人資異動自動加入或移出成員，課長確認角色與資料移交']],
+  docs:[['設計更新：動態頻道','docs/design/2026-12-20-dynamic-channel.md'],['權限模型平台對照','docs/權限模型平台對照.md'],['公告服務權限情境','docs/公告服務權限情境.md'],['行事曆服務權限情境','docs/行事曆服務權限情境.md']]},
+ {id:'consent',name:'三層授權與服務上架',status:'討論稿',sum:'代表你、服務自己、只限某範圍三層權限，以及 L1–L3 整合等級。',
+  screens:[['s-servicedetail','「權限與資料」分頁：三層權限各由誰同意、誰能用與能讀誰'],['s-catalog','服務卡片上的 L1–L3 整合等級與資料分級'],['s-itconsole','申請權限時每項都要寫用途；L2 自動檢查清單']],
+  docs:[['權限模型平台對照','docs/權限模型平台對照.md'],['RQO Philosophy & Framework','docs/philosophy-and-framework.md']]},
+ {id:'todo',name:'統一待辦與簽核',status:'設計稿',sum:'所有服務的待辦集中一處，簽核關卡由組織主資料自動算出。',
+  screens:[['s-main','「統一待辦」卡片：標明來自哪個服務，可直接同意或退回'],['s-approval','AI 摘要、核決權限提示與簽核流程']],
+  docs:[['RQO Philosophy & Framework','docs/philosophy-and-framework.md']]},
+ {id:'personas',name:'客群畫面（FO、RD、HR、IT）',status:'設計稿',sum:'同一個平台，依客群給不同的入口。',
+  screens:[['s-fo','FO 手機版：四個大按鈕、公告朗讀、多語切換'],['s-rd','RD 首頁：程式碼審查待辦、我負責的服務、命令列工具'],['s-hr','人事異動預覽：生效前先看各服務會做什麼'],['s-itconsole','IT 服務上架主控台']],
+  docs:[['RQO Philosophy & Framework（客群定義）','docs/philosophy-and-framework.md']]},
+ {id:'reference',name:'設計參考對照',status:'持續更新',sum:'每個設計借了 Teams、Slack、釘釘、飛書的哪些做法，又改了什麼。',
+  screens:[['s-reference','可依平台與主題篩選；每個概念都附出處']],
+  docs:[]}
+];
+var TN={meta:'輔助資訊',base:'初版'};TOPICS.forEach(function(t){TN[t.id]=t.name});
+function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function nm(id){var s=document.getElementById(id);return s?(s.getAttribute('aria-label')||id):id}
+function scr(id){return '<a class="mt-scr" href="#'+id+'">'+e(nm(id))+'</a>'}
+function md(t){return t.slice(5,10).replace('-','/')+' '+t.slice(11)}
+/* 每個畫面的最後更新與相關議題 */
+var LAST={},TOP={};
+LOG.slice().reverse().forEach(function(x){x.added.concat(x.changed).forEach(function(id){LAST[id]=x})});
+function ids(s){return [].concat(s[0])}
+TOPICS.forEach(function(t){t.screens.forEach(function(s){ids(s).forEach(function(id){(TOP[id]=TOP[id]||[]).indexOf(t.id)<0&&TOP[id].push(t.id)})})});
+/* 頂部導覽：最近一次（不含本輔助資訊）更新動到的畫面加藍點 */
+var latest=LOG.filter(function(x){return x.topic!=='meta'})[0];
+var fresh={};if(latest)latest.added.concat(latest.changed).forEach(function(id){fresh[id]=1});
+document.querySelectorAll('.top nav a').forEach(function(a){var id=(a.getAttribute('href')||'').slice(1);if(fresh[id]){var d=document.createElement('i');d.className='mt-dot';d.title='最近更新：'+latest.t;a.appendChild(d)}});
+/* 議題目錄 */
+var h='';
+TOPICS.forEach(function(t){
+ var last=null;LOG.forEach(function(x){if(!last&&x.topic===t.id)last=x});
+ h+='<article class="mt-card"><div class="mt-head"><h2>'+e(t.name)+'</h2><span class="mt-chip">'+e(t.status)+'</span>'+(last?'<span class="mt-when">最後更新 '+e(md(last.t))+'</span>':'')+'</div><p class="mt-sum">'+e(t.sum)+'</p>';
+ h+='<h3>要看哪些畫面</h3><ul class="mt-look">';t.screens.forEach(function(s){var l=ids(s);h+='<li class="'+(l.length>1?'mt-multi':'')+'">'+(l.length>1?'<span class="mt-scrs">'+l.map(scr).join('')+'</span>':scr(l[0]))+'<span>'+e(s[1])+'</span></li>'});h+='</ul>';
+ if(t.docs.length){h+='<h3>參考文件</h3><ul class="mt-docs">';t.docs.forEach(function(d){h+='<li><a href="'+e(REPO+encodeURI(d[1]))+'" target="_blank" rel="noopener">'+e(d[0])+'</a></li>'});h+='</ul>'}
+ h+='</article>';
+});
+document.getElementById('mt-topics').innerHTML=h;
+/* 更新紀錄 */
+var fsel='all';
+function renderLog(){
+ var f=document.getElementById('mt-filter'),b='';
+ [['all','全部']].concat(TOPICS.map(function(t){return[t.id,t.name]})).forEach(function(p){if(p[0]!=='all'&&!LOG.some(function(x){return x.topic===p[0]}))return;b+='<button class="mt-pill" data-f="'+p[0]+'" aria-pressed="'+(fsel===p[0])+'">'+e(p[1])+'</button>'});
+ f.innerHTML=b;f.querySelectorAll('button').forEach(function(x){x.onclick=function(){fsel=x.getAttribute('data-f');renderLog()}});
+ var r='';LOG.filter(function(x){return fsel==='all'||x.topic===fsel}).forEach(function(x){
+  r+='<li class="mt-entry"><div class="mt-meta"><time>'+e(x.t)+'</time><span class="mt-ver">v'+e(x.v)+'</span></div><div class="mt-body"><div class="mt-title">'+e(x.title)+' <span class="mt-chip">'+e(TN[x.topic]||x.topic)+'</span></div><p>'+e(x.note)+'</p>';
+  if(x.added.length)r+='<div class="mt-row"><b>新增</b>'+x.added.map(scr).join('')+'</div>';
+  if(x.changed.length)r+='<div class="mt-row"><b>修改</b>'+x.changed.map(scr).join('')+'</div>';
+  r+='</div></li>'});
+ document.getElementById('mt-log').innerHTML=r;
+}
+renderLog();
+document.getElementById('mt-ver').textContent='目前版本 v'+LOG[0].v+' · '+LOG[0].t+'（台北時間）';
+/* 每頁右下角的更新標示 */
+var chip=document.createElement('aside');chip.id='mt-pagechip';chip.setAttribute('aria-label','本頁更新資訊');document.body.appendChild(chip);
+var hidden=false;
+function upd(){
+ var id=(location.hash||'#s-main').slice(1);if(!document.getElementById(id)||!/^s-/.test(id))id='s-main';
+ if(hidden||id==='s-topics'||id==='s-changelog'){chip.style.display='none';return}
+ var x=LAST[id],tp=(TOP[id]||[]).map(function(k){return TN[k]});
+ if(!x){chip.style.display='none';return}
+ chip.innerHTML='<a href="#s-changelog">最後更新 '+e(md(x.t))+'</a>'+(tp.length?'<span>·</span><a href="#s-topics">議題：'+e(tp.slice(0,2).join('、'))+(tp.length>2?' 等':'')+'</a>':'')+'<button type="button" aria-label="隱藏更新標示" title="隱藏（重新整理後恢復）">×</button>';
+ chip.querySelector('button').onclick=function(){hidden=true;upd()};
+ chip.style.display='flex';
+}
+window.addEventListener('hashchange',upd);upd();
+})();
+
 </script>
 <script>
 function show(){var id=(location.hash||'#s-main').slice(1);if(!document.getElementById(id)||!/^s-/.test(id))id='s-main';
