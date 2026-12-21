@@ -227,6 +227,40 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-channel .tile{flex:0 0 36px;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
 #s-channel .rule{display:flex;gap:10px;padding:9px 0;border-top:1px solid #EEF0F3;font-size:13px;line-height:1.55;color:#3F4654}
 #s-channel .split{flex:1 1 260px;min-width:0;border-radius:12px;padding:18px}
+#s-sharedgroup{margin:0;background:#F5F6F8}
+#s-sharedgroup .wrap{font-family:Inter,'Noto Sans TC',sans-serif;color:#14171C;max-width:1280px;margin:0 auto;padding:32px 32px 72px;box-sizing:border-box}
+#s-sharedgroup a{color:#2A4FD7;text-decoration:none}
+#s-sharedgroup a:hover{color:#1D3BA8}
+#s-sharedgroup .eb{font-size:13px;color:#2A4FD7;font-weight:600}
+#s-sharedgroup h1{margin:8px 0 0;font-size:28px}
+#s-sharedgroup h2{margin:0;font-size:18px}
+#s-sharedgroup .lead{margin:10px 0 0;font-size:15px;line-height:1.7;color:#3F4654;max-width:820px}
+#s-sharedgroup .p{margin:8px 0 0;font-size:14px;line-height:1.6;color:#5B6270}
+#s-sharedgroup .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:22px;margin-top:20px;min-width:0;box-sizing:border-box}
+#s-sharedgroup .hd{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+#s-sharedgroup .tag{font-size:12px;border-radius:6px;padding:2px 8px}
+#s-sharedgroup .tag.b{background:#EEF2FF;color:#2A4FD7}
+#s-sharedgroup .tag.o{background:#FEF3E2;color:#B45309}
+#s-sharedgroup .flow{margin-top:16px}
+#s-sharedgroup .grp{background:#2A4FD7;color:#fff;border-radius:10px;padding:14px 16px;text-align:center}
+#s-sharedgroup .grp .i{color:#fff}
+#s-sharedgroup .ar{text-align:center;font-size:13px;color:#5B6270;padding:12px 0;line-height:1.5}
+#s-sharedgroup .cts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+#s-sharedgroup .ct{background:#F5F7FF;border:1px solid #DCE3FB;border-radius:10px;padding:14px 12px;text-align:center}
+#s-sharedgroup .k{font-size:12px}
+#s-sharedgroup .ct .k{color:#2A4FD7;font-weight:600}
+#s-sharedgroup .v{font-size:16px;font-weight:700;margin-top:4px}
+#s-sharedgroup .i{font-size:13px;color:#5B6270;margin-top:4px}
+#s-sharedgroup .tw{margin-top:14px;overflow-x:auto}
+#s-sharedgroup table{width:100%;min-width:640px;border-collapse:collapse;font-size:14px;line-height:1.6}
+#s-sharedgroup th,#s-sharedgroup td{text-align:left;padding:10px 12px;border-bottom:1px solid #EEF0F3;vertical-align:top}
+#s-sharedgroup thead th{background:#F7F8FA;color:#3F4654;font-weight:600;border-bottom:1px solid #E3E6EB}
+#s-sharedgroup tbody th{font-weight:600;white-space:nowrap}
+#s-sharedgroup .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#s-sharedgroup .card>a{font-size:14px}
+#s-sharedgroup ol{margin:12px 0;padding-left:22px;font-size:14px;line-height:1.8}
+#s-sharedgroup .note{margin:24px 0 0;font-size:12px;color:#5B6270;line-height:1.6}
+@media (max-width:760px){#s-sharedgroup .wrap{padding:24px 16px 72px}#s-sharedgroup .cts{grid-template-columns:repeat(2,minmax(0,1fr))}#s-sharedgroup .two{grid-template-columns:minmax(0,1fr);gap:0}#s-sharedgroup .card{padding:18px 16px}}
 #s-orgchannel{margin:0;background:#F5F6F8}
 #s-orgchannel a{color:#2A4FD7;text-decoration:none}
 #s-orgchannel a:hover{color:#1D3BA8}
@@ -419,7 +453,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </style>
 </head>
 <body>
-<header class="top"><b>TW$P 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-roadmap"><span>設計說明</span>桌面與 Web 路線</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<header class="top"><b>TW$P 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-sharedgroup"><span>設計說明</span>共用服務與群組</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-roadmap"><span>設計說明</span>桌面與 Web 路線</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
 <section class="screen" id="s-main" aria-label="Dashboard">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
 <nav aria-label="主選單" style="flex: 1 1 88px; max-width: 88px; background: #fff; border-right: 1px solid #E3E6EB; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0 12px; box-sizing: border-box">
@@ -874,9 +908,9 @@ body.nt-picking .screen.on{cursor:crosshair}
 <div style="margin-top: 18px; display: flex; gap: 6px; flex-wrap: wrap; font-size: 13px"><span style="background: #14171C; color: #fff; border-radius: 999px; padding: 7px 14px">全部</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">須確認 1</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">我的頻道</span><span style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 7px 14px">我發布的</span></div>
 <div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
 <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<article class="card" style="padding: 18px; border-color: #F0B9A6"><div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><span class="chip" style="background: #C2410C; color: #fff">須確認已讀</span><span class="meta">資安處 · 全公司 · 12/18</span></div><h2 style="margin: 8px 0 0; font-size: 17px">1/1 起所有服務改用公司帳號單一登入</h2><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.7; color: #2B303A">舊的個別帳號密碼將停用。請在 12/31 前用公司帳號登入一次各服務，確認資料已轉移。</p><div style="margin-top: 12px; display: flex; gap: 8px; align-items: center"><button class="btn p">我知道了</button><span class="meta">截止 12/31</span></div></article>
-<article class="card" style="padding: 18px"><div style="display: flex; gap: 8px; align-items: center"><span class="chip">財務部 會計課</span><span class="meta">王小明 · 12/12</span></div><h2 style="margin: 8px 0 0; font-size: 17px">年底關帳：報帳截止 12/27</h2><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.7; color: #2B303A">12/27 之後送出的報帳併入 2027 年 1 月處理。</p></article>
-<article class="card" style="padding: 18px"><div style="display: flex; gap: 8px; align-items: center"><span class="chip">人資處 · 全公司</span><span class="meta">12/16</span></div><h2 style="margin: 8px 0 0; font-size: 17px">2027 年度行事曆與補班日</h2></article>
+<article class="card" style="padding: 18px; border-color: #F0B9A6"><div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><span class="chip" style="background: #C2410C; color: #fff">須確認已讀</span><span class="meta">發布單位 資安處 · 發給 全公司 · 12/18</span></div><h2 style="margin: 8px 0 0; font-size: 17px">1/1 起所有服務改用公司帳號單一登入</h2><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.7; color: #2B303A">舊的個別帳號密碼將停用。請在 12/31 前用公司帳號登入一次各服務，確認資料已轉移。</p><div style="margin-top: 12px; display: flex; gap: 8px; align-items: center"><button class="btn p">我知道了</button><span class="meta">截止 12/31</span></div></article>
+<article class="card" style="padding: 18px"><div style="display: flex; gap: 8px; align-items: center"><span class="chip">發布單位 會計課</span><span class="meta">發布者 王小明 · 發給 會計課 頻道 · 12/12</span></div><h2 style="margin: 8px 0 0; font-size: 17px">年底關帳：報帳截止 12/27</h2><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.7; color: #2B303A">12/27 之後送出的報帳併入 2027 年 1 月處理。</p></article>
+<article class="card" style="padding: 18px"><div style="display: flex; gap: 8px; align-items: center"><span class="chip">發布單位 人資處</span><span class="meta">發給 全公司 · 12/16</span></div><h2 style="margin: 8px 0 0; font-size: 17px">2027 年度行事曆與補班日</h2></article>
 </div>
 <aside class="card" style="flex: 1 1 280px; min-width: 0; padding: 18px" aria-label="我發布的公告">
 <div style="font-weight: 600">我發布的：年底關帳</div><div class="meta" style="margin-top: 4px">發到 財務部 會計課 頻道</div>
@@ -884,7 +918,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 <div style="height: 8px; border-radius: 4px; background: #EEF0F3; margin-top: 8px"><div style="width: 83%; height: 8px; border-radius: 4px; background: #2A4FD7"></div></div>
 <div class="meta" style="margin-top: 10px; line-height: 1.7">未讀：林志豪（休假中）、黃美玲</div>
 <button class="btn" style="margin-top: 12px; width: 100%">提醒未讀的人</button>
-<div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #EEF0F3; font-size: 12px; color: #3F4654; line-height: 1.6">誰能在哪個類別發布，由頻道角色決定：會計課的「編輯」以上才能發到這個頻道。</div>
+<div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #EEF0F3; font-size: 12px; color: #3F4654; line-height: 1.6">發布單位是會計課：王小明離職或調職後，由會計課接手更正與下架。能發給誰，看公告發布者角色與管理範圍。</div>
 </aside>
 </div>
 </main>
@@ -1414,7 +1448,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 <header style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
 <div style="min-width: 0">
 <h1 style="margin: 0; font-size: 26px">新竹三廠 2027 歲修專案</h1>
-<div style="font-size: 14px; color: #5B6270; margin-top: 4px">專案頻道 · 擁有者 吳俊傑（建立者） · 6 位成員 · 綁定 6 個服務資源 · <a href="#s-orgchannel">看組織頻道的例子</a></div>
+<div style="font-size: 14px; color: #5B6270; margin-top: 4px">專案頻道 · 擁有者 吳俊傑（建立者） · 6 位成員 · 綁定 5 個服務資源 · <a href="#s-orgchannel">看組織頻道的例子</a></div>
 <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; font-size: 12px"><span style="background: #EEF2FF; color: #2A4FD7; border-radius: 6px; padding: 2px 8px">專案型</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">資料分級：機密</span><span style="background: #F0F2F5; border-radius: 6px; padding: 2px 8px">含 1 位外部協力</span><span style="background: #FEF3E2; color: #B45309; border-radius: 6px; padding: 2px 8px">成員覆核 2027/03/31 到期</span></div>
 </div>
 <div style="display: flex; gap: 10px"><a class="btn" href="#" style="display: inline-flex; align-items: center; border: 1px solid #D5D9E0; color: #14171C; background: #fff">在 IM 開啟頻道</a><button class="btn" style="background: #2A4FD7; color: #fff; border: 0">邀請成員</button></div>
@@ -1431,13 +1465,12 @@ body.nt-picking .screen.on{cursor:crosshair}
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <section class="card" style="padding: 22px" aria-labelledby="channel-mx-h">
 <h2 id="channel-mx-h" style="margin: 0; font-size: 18px">誰能在哪個服務做什麼</h2>
-<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">每位成員先有一個頻道角色，各服務預設沿用。擁有者可以逐服務調整，例如讓現場同仁只看到公告、待辦與聊天。</p>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">每位成員先有一個頻道角色，各服務預設沿用。擁有者可以逐服務調整，例如讓現場同仁只看到待辦與聊天。</p>
 <div style="margin-top: 16px; overflow-x: auto">
 <table class="mx">
 <thead><tr>
 <th scope="col" class="who">成員</th>
 <th scope="col">頻道角色</th>
-<th scope="col">公告</th>
 <th scope="col">行事曆</th>
 <th scope="col">文件</th>
 <th scope="col">檔案</th>
@@ -1445,16 +1478,16 @@ body.nt-picking .screen.on{cursor:crosshair}
 <th scope="col">聊天</th>
 </tr></thead>
 <tbody>
-<tr><td class="who"><div style="font-weight: 600">吳俊傑</div><div style="font-size: 12px; color: #5B6270">部門主管 · 正職</div></td><td><span class="r r-m">擁有者</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td></tr>
-<tr><td class="who"><div style="font-weight: 600">陳怡君</div><div style="font-size: 12px; color: #5B6270">資訊處 · 正職</div></td><td><span class="r r-e">編輯者</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">發言</span></td></tr>
-<tr><td class="who"><div style="font-weight: 600">柏翰</div><div style="font-size: 12px; color: #5B6270">研發一處 · 正職</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e">發言</span></td></tr>
-<tr><td class="who"><div style="font-weight: 600">王小明</div><div style="font-size: 12px; color: #5B6270">財務部 · 正職</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e">發言</span></td></tr>
-<tr><td class="who"><div style="font-weight: 600">阮氏芳</div><div style="font-size: 12px; color: #5B6270">新竹三廠 B 線 · FO</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e">發言</span></td></tr>
-<tr><td class="who"><div style="font-weight: 600">協力廠商 A 窗口</div><div style="font-size: 12px; color: #5B6270">外部協力 · 2027/03/31 到期</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">唯讀</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">吳俊傑</div><div style="font-size: 12px; color: #5B6270">部門主管 · 正職</div></td><td><span class="r r-m">擁有者</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">陳怡君</div><div style="font-size: 12px; color: #5B6270">資訊處 · 正職</div></td><td><span class="r r-e">編輯者</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">柏翰</div><div style="font-size: 12px; color: #5B6270">研發一處 · 正職</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">王小明</div><div style="font-size: 12px; color: #5B6270">財務部 · 正職</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">阮氏芳</div><div style="font-size: 12px; color: #5B6270">新竹三廠 B 線 · FO</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">協力廠商 A 窗口</div><div style="font-size: 12px; color: #5B6270">外部協力 · 2027/03/31 到期</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">唯讀</span></td></tr>
 </tbody>
 </table>
 </div>
-<div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: #5B6270"><span><span class="r r-e r-x" style="min-width: 0">＊</span> 與頻道角色的預設不同</span><span>— 看不到這個服務的頻道資源</span><span>外部協力的「檢視」不含機密等級的文件與檔案</span></div>
+<div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: #5B6270"><span><span class="r r-e r-x" style="min-width: 0">＊</span> 與頻道角色的預設不同</span><span>— 看不到這個服務的頻道資源</span><span>公告不在表裡：發給這個頻道的公告，成員都收得到</span><span>外部協力看不到機密等級的內容，包含公告</span></div>
 </section>
 
 <section class="card" style="padding: 22px" aria-labelledby="channel-split-h">
@@ -1474,7 +1507,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 <div class="split" style="background: #fff; border: 1px solid #E3E6EB">
 <div style="font-size: 12px; color: #5B6270; font-weight: 600">各服務</div>
 <div style="font-size: 15px; font-weight: 600; margin-top: 6px">資源裡的細節</div>
-<ul style="margin: 8px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.7; color: #3F4654"><li>公告的「編輯」＝可在此類別發布</li><li>行事曆的「編輯」＝可建立事件</li><li>單則公告、私人事件給誰看</li><li>保密等級、轉傳與下載規則</li></ul>
+<ul style="margin: 8px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.7; color: #3F4654"><li>待辦的「編輯」＝可新增、指派與完成</li><li>行事曆的「編輯」＝可建立事件</li><li>單則公告、私人事件給誰看</li><li>保密等級、轉傳與下載規則</li></ul>
 </div>
 </div>
 </section>
@@ -1484,12 +1517,12 @@ body.nt-picking .screen.on{cursor:crosshair}
 <section class="card" style="padding: 20px" aria-labelledby="channel-bind-h">
 <h2 id="channel-bind-h" style="margin: 0; font-size: 16px">綁定的服務資源</h2>
 <div style="font-size: 13px; color: #5B6270; margin: 6px 0 4px; line-height: 1.55">頻道只記錄綁了哪個資源；資源的細部設定在各服務裡。</div>
-<div class="svc"><span class="tile" style="background: #FEF3E2; color: #B45309">公</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">公告類別「歲修公告」</div><a href="#" style="font-size: 12px">到公告服務設定</a></div></div>
 <div class="svc"><span class="tile" style="background: #EEF2FF; color: #2A4FD7">曆</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">行事曆「歲修排程」</div><a href="#" style="font-size: 12px">到行事曆設定</a></div></div>
 <div class="svc"><span class="tile" style="background: #F0F2F5; color: #14171C">文</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">文件空間「歲修手冊」</div><a href="#" style="font-size: 12px">到文件設定</a></div></div>
 <div class="svc"><span class="tile" style="background: #E6F4F6; color: #0E7490">檔</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">雲端硬碟「歲修圖面」</div><a href="#" style="font-size: 12px">到檔案設定</a></div></div>
 <div class="svc"><span class="tile" style="background: #E8F5EC; color: #15803D">辦</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">待辦專案「2027 歲修」</div><a href="#" style="font-size: 12px">到待辦設定</a></div></div>
 <div class="svc"><span class="tile" style="background: #F0F2F5; color: #14171C">聊</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">聊天：本頻道</div><div style="font-size: 12px; color: #5B6270">在公司 IM 裡，TW$P 不另做聊天</div></div></div>
+<div style="margin-top: 12px; background: #FEF3E2; border-radius: 10px; padding: 12px 14px; font-size: 13px; color: #3F4654; line-height: 1.6"><b>公告不用綁定。</b>這個頻道是公告的發送對象，公告分頁會列出發給這裡的公告。能不能發，看發布者角色與管理範圍。</div>
 </section>
 <section class="card" style="padding: 20px" aria-labelledby="channel-rule-h">
 <h2 id="channel-rule-h" style="margin: 0; font-size: 16px">平台規則（擁有者不能變更）</h2>
@@ -1562,7 +1595,6 @@ body.nt-picking .screen.on{cursor:crosshair}
 <thead><tr>
 <th scope="col" class="who">職務（依人資資料）</th>
 <th scope="col">頻道角色</th>
-<th scope="col">公告</th>
 <th scope="col">行事曆</th>
 <th scope="col">文件</th>
 <th scope="col">檔案</th>
@@ -1570,15 +1602,15 @@ body.nt-picking .screen.on{cursor:crosshair}
 <th scope="col">聊天</th>
 </tr></thead>
 <tbody>
-<tr><td class="who"><div style="font-weight: 600">課長</div><div style="font-size: 12px; color: #5B6270">1 人 · 休假時由代理人接手</div></td><td><span class="r r-m">擁有者</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td></tr>
-<tr><td class="who"><div style="font-weight: 600">組長</div><div style="font-size: 12px; color: #5B6270">2 人</div></td><td><span class="r r-e">編輯者</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">發言</span></td></tr>
-<tr><td class="who"><div style="font-weight: 600">課員（正職）</div><div style="font-size: 12px; color: #5B6270">9 人，含王小明</div></td><td><span class="r r-e">編輯者</span></td><td><span class="r r-v r-x">檢視＊</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">發言</span></td></tr>
-<tr><td class="who"><div style="font-weight: 600">約聘人員</div><div style="font-size: 12px; color: #5B6270">1 人</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-e">發言</span></td></tr>
-<tr><td class="who"><div style="font-weight: 600">支援人員</div><div style="font-size: 12px; color: #5B6270">1 人 · 手動加入，有到期日</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">課長</div><div style="font-size: 12px; color: #5B6270">1 人 · 休假時由代理人接手</div></td><td><span class="r r-m">擁有者</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td><td><span class="r r-m">管理</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">組長</div><div style="font-size: 12px; color: #5B6270">2 人</div></td><td><span class="r r-e">編輯者</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">課員（正職）</div><div style="font-size: 12px; color: #5B6270">9 人，含王小明</div></td><td><span class="r r-e">編輯者</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">編輯</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">約聘人員</div><div style="font-size: 12px; color: #5B6270">1 人</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-e">發言</span></td></tr>
+<tr><td class="who"><div style="font-weight: 600">支援人員</div><div style="font-size: 12px; color: #5B6270">1 人 · 手動加入，有到期日</div></td><td><span class="r r-v">檢視者</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-v">檢視</span></td><td><span class="r r-n r-x" aria-label="無權限，已調整">—＊</span></td><td><span class="r r-e r-x">編輯＊</span></td><td><span class="r r-e">發言</span></td></tr>
 </tbody>
 </table>
 </div>
-<div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: #5B6270"><span><span class="r r-e r-x" style="min-width: 0">＊</span> 與頻道角色的預設不同</span><span>— 看不到這個服務的頻道資源</span><span>行事曆「編輯」讓同仁自己登記排休</span></div>
+<div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: #5B6270"><span><span class="r r-e r-x" style="min-width: 0">＊</span> 與頻道角色的預設不同</span><span>— 看不到這個服務的頻道資源</span><span>公告不在表裡：發給這個頻道的公告，成員都收得到</span><span>行事曆「編輯」讓同仁自己登記排休</span></div>
 </section>
 
 <section class="card" style="padding: 22px" aria-labelledby="orgchannel-cmp-h">
@@ -1603,12 +1635,12 @@ body.nt-picking .screen.on{cursor:crosshair}
 <section class="card" style="padding: 20px" aria-labelledby="orgchannel-bind-h">
 <h2 id="orgchannel-bind-h" style="margin: 0; font-size: 16px">課長設定好的共用資源</h2>
 <div style="font-size: 13px; color: #5B6270; margin: 6px 0 4px; line-height: 1.55">頻道只記錄綁了哪個資源；細部設定在各服務裡。</div>
-<div class="svc"><span class="tile" style="background: #FEF3E2; color: #B45309">公</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">公告類別「會計課公告」</div><a href="#" style="font-size: 12px">到公告服務設定</a></div></div>
 <div class="svc"><span class="tile" style="background: #EEF2FF; color: #2A4FD7">曆</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">行事曆「排休與月結」</div><a href="#" style="font-size: 12px">到行事曆設定</a></div></div>
 <div class="svc"><span class="tile" style="background: #F0F2F5; color: #14171C">文</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">文件空間「作業手冊」</div><a href="#" style="font-size: 12px">到文件設定</a></div></div>
 <div class="svc"><span class="tile" style="background: #E6F4F6; color: #0E7490">檔</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">雲端硬碟「會計課共用」</div><div style="font-size: 12px; color: #5B6270">子資料夾「薪資」在檔案服務限課長與組長</div></div></div>
 <div class="svc"><span class="tile" style="background: #E8F5EC; color: #15803D">辦</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">待辦專案「月結作業」</div><a href="#" style="font-size: 12px">到待辦設定</a></div></div>
 <div class="svc"><span class="tile" style="background: #F0F2F5; color: #14171C">聊</span><div style="min-width: 0; flex: 1"><div style="font-size: 14px; font-weight: 600">聊天：會計課群組</div><div style="font-size: 12px; color: #5B6270">在公司 IM 裡，成員與本頁同步</div></div></div>
+<div style="margin-top: 12px; background: #FEF3E2; border-radius: 10px; padding: 12px 14px; font-size: 13px; color: #3F4654; line-height: 1.6"><b>公告不用綁定。</b>這個頻道是公告的發送對象，公告分頁會列出發給這裡的公告。能不能發，看發布者角色與管理範圍。</div>
 </section>
 <section class="card" style="padding: 20px" aria-labelledby="orgchannel-own-h">
 <h2 id="orgchannel-own-h" style="margin: 0; font-size: 16px">擁有者與代理</h2>
@@ -1622,6 +1654,34 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 <p style="margin: 28px 0 0; font-size: 12px; color: #5B6270">畫面中的人名與數字皆為示意。</p>
 </main>
+</div>
+</section>
+<section class="screen" id="s-sharedgroup" aria-label="共用服務與共用群組">
+<div class="wrap">
+<div class="eb">設計說明</div>
+<h1>共用服務與共用群組</h1>
+<p class="lead">建一個共用群組，就能啟用多個共用服務，並以容器為單位給權限。不是每個服務都有容器，所以共用服務分成兩型。</p>
+
+<section class="card" aria-labelledby="sg-a"><div class="hd"><h2 id="sg-a">容器型：內容由一群人長期一起維護</h2><span class="tag b">群組可以啟用</span></div>
+<div class="flow">
+<div class="grp"><div class="k">共用群組</div><div class="v">新竹三廠 2027 歲修專案</div><div class="i">登記在 GAM，由擁有者管理成員</div></div>
+<div class="ar">↓ 啟用服務、給角色（管理／編輯／檢視）</div>
+<div class="cts"><div class="ct"><div class="k">文件</div><div class="v">文件空間</div><div class="i">頁面</div></div><div class="ct"><div class="k">檔案</div><div class="v">雲端硬碟</div><div class="i">資料夾、檔案</div></div><div class="ct"><div class="k">待辦</div><div class="v">待辦專案</div><div class="i">待辦</div></div><div class="ct"><div class="k">行事曆</div><div class="v">行事曆</div><div class="i">事件、會議</div></div><div class="ct"><div class="k">聊天</div><div class="v">IM 頻道</div><div class="i">訊息</div></div></div>
+<div class="ar">平台管到容器為止；容器裡的細節由各服務管</div>
+</div></section>
+
+<section class="card" aria-labelledby="sg-b"><div class="hd"><h2 id="sg-b">逐件型：每一件有自己的發起人和對象</h2><span class="tag o">個案處理，沒有容器</span></div>
+<p class="p">沒有容器，不代表沒有人管。每個逐件型服務都要回答四個問題。除了「發布單位」已定，其餘為建議。</p><div class="tw"><table><thead><tr><th scope="col">問題</th><th scope="col">公告</th><th scope="col">簽核</th></tr></thead><tbody><tr><th scope="row">誰負責這一件？</th><td>發布者，加上他代表的<b>發布單位</b></td><td>申請人；流程規則由表單的負責單位管</td></tr><tr><th scope="row">誰看得到？</th><td>這一則的發布範圍，不能超出發布者的管理範圍</td><td>流程參與人與抄送人</td></tr><tr><th scope="row">群組怎麼參與？</th><td>群組是發送對象</td><td>不能在群組啟用；可以用卡片分享到聊天</td></tr><tr><th scope="row">負責的人離開怎麼辦？</th><td>由發布單位接手更正與下架</td><td>進行中的任務轉交，已結案的留存</td></tr></tbody></table></div></section>
+
+<section class="card" aria-labelledby="sg-c"><h2 id="sg-c">三個相近的概念</h2><div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">GAM 群組</th><th scope="col">共用群組</th><th scope="col">動態頻道</th></tr></thead><tbody><tr><th scope="row">是什麼</th><td>公司層級的群組</td><td>一起使用一組資源的人</td><td>啟用了聊天的共用群組</td></tr><tr><th scope="row">成員怎麼來</th><td>依屬性規則自動決定</td><td>擁有者邀請，或引用 GAM 群組</td><td>和共用群組相同</td></tr><tr><th scope="row">誰能建</th><td>管理員</td><td>一般員工自助建立</td><td>群組啟用聊天時產生</td></tr><tr><th scope="row">例子</th><td>新竹廠全體</td><td>2027 歲修專案</td><td><a href="#s-channel">專案頻道</a>、<a href="#s-orgchannel">組織頻道</a></td></tr></tbody></table></div></section>
+
+<section class="card" aria-labelledby="sg-d"><h2 id="sg-d">其他平台怎麼把群組接上容器</h2><div class="tw"><table><thead><tr><th scope="col">平台</th><th scope="col">接法</th><th scope="col">TW$P 的取捨</th></tr></thead><tbody><tr><th scope="row">Microsoft 365</th><td>群組擁有資源，加入就能用全部；群組到期未續，資源幾乎一起刪除</td><td>採用一次開通；改成可逐服務給角色，結束時封存並移交</td></tr><tr><th scope="row">飛書</th><td>容器各自獨立，群組是成員之一</td><td>採用容器獨立；補上統一的開通畫面</td></tr><tr><th scope="row">Google Workspace</th><td>群組是授權名單；共用雲端硬碟的檔案屬於團隊</td><td>採用「歸群組，不歸個人」</td></tr><tr><th scope="row">Atlassian</th><td>管理員管的群組與自助的 team 並存</td><td>採用兩種群組並存</td></tr><tr><th scope="row">Notion</th><td>teamspace 本身就是群組加容器</td><td>概念最好懂，但只涵蓋頁面</td></tr></tbody></table></div></section>
+
+<div class="two">
+<section class="card" aria-labelledby="sg-e"><h2 id="sg-e">已定</h2><ol><li>動態頻道就是啟用了聊天的共用群組。</li><li>共用群組登記在 GAM，是可自助建立的另一種類型。</li><li>不強制每個服務都有容器；公告與簽核逐件處理。</li><li>公告要記錄發布單位。</li></ol></section>
+<section class="card" aria-labelledby="sg-f"><h2 id="sg-f">要先問 GAM 團隊的四題</h2><ol><li>能否依組織架構自動產生群組，並選擇含不含子部門？</li><li>新進、轉調、離職多久會反映到群組成員？</li><li>一般員工能否自助建立群組，或透過 API 建立？</li><li>GAM 只管「誰在群組裡」，還是也判斷「群組能存取什麼」？</li></ol><a href="https://github.com/richardcwy/TWSP/blob/main/docs/GAM%20%E5%9C%98%E9%9A%8A%E9%96%8B%E6%94%BE%E5%95%8F%E9%A1%8C.md" target="_blank" rel="noopener">看完整提問清單 ↗</a></section>
+</div>
+<p class="note">各平台做法的出處見<a href="https://github.com/richardcwy/TWSP/blob/main/docs/%E8%83%BD%E5%8A%9B%205%20%E5%85%B1%E7%94%A8%E6%9C%8D%E5%8B%99%20%E7%AE%A1%E7%90%86%E5%AE%B9%E5%99%A8%E8%88%87%E5%85%B1%E7%94%A8%E7%BE%A4%E7%B5%84.md" target="_blank" rel="noopener">〈能力 5 共用服務：管理容器與共用群組〉↗</a>。畫面中的公司、人名與專案皆為示意。</p>
 </div>
 </section>
 <section class="screen" id="s-devtiers" aria-label="開發者分層">
@@ -1895,7 +1955,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 <text x="993.0" y="574" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">時間項目匯聚、事件層級權限</text>
 <rect x="186" y="606" width="1048" height="34" rx="8" fill="#EEF2FF"/>
 <text x="200" y="628" font-size="13" font-weight="700" fill="#2A4FD7" text-anchor="start">動態頻道</text>
-<text x="274" y="628" font-size="12" font-weight="400" fill="#2A4FD7" text-anchor="start">一個頻道＝一個 IM 群組，同時綁定公告類別、行事曆、文件空間、雲端硬碟與待辦專案；平台管成員與角色，服務管細部權限</text>
+<text x="274" y="628" font-size="12" font-weight="400" fill="#2A4FD7" text-anchor="start">啟用了聊天的共用群組；綁定行事曆、文件空間、雲端硬碟與待辦專案，平台管成員與角色。公告與簽核逐件處理，不綁頻道</text>
 <rect x="186.0" y="652" width="253.0" height="70" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
 <rect x="198.0" y="664" width="30" height="24" rx="6" fill="#EEF2FF"/>
 <text x="213.0" y="680.5" font-size="13" font-weight="700" fill="#2A4FD7" text-anchor="middle">6</text>
@@ -2066,7 +2126,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 <rect x="820" y="995" width="40" height="20" rx="5" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-dasharray="5 4"/>
 <text x="870" y="1010" font-size="12" font-weight="400" fill="#3F4654" text-anchor="start">不在目錄內：業務應用與外部既有系統</text>
 <text x="60" y="1042" font-size="12" font-weight="400" fill="#3F4654" text-anchor="start">SP 的 17 項基礎能力全部有對應；SP #1–#3 合併為 1 IAM；5-3、5-7、5-8（SP 列為應用）改列為共用服務，5-6 聊天由公司 IM 提供；1-3、3-2、12、14 為新增。</text>
-<text x="60" y="1062" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">出處：〈TW$P Platform Philosophy〉v0.11（2026-12-20），各項範圍、已定方向、待決定與註腳見該文件。編號：大項 1–14，子項如 1-3、5-3。</text>
+<text x="60" y="1062" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">出處：〈TW$P Platform Philosophy〉v0.12（2026-12-21），各項範圍、已定方向、待決定與註腳見該文件。編號：大項 1–14，子項如 1-3、5-3。</text>
 <text x="1560" y="1118" font-size="11" font-weight="400" fill="#5B6270" text-anchor="end">TW$P · Platform Philosophy · 2026-12-20</text>
 </svg>
 </div>
@@ -2496,6 +2556,7 @@ render();})();
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.21-4',t:'2026-12-21 23:00',topic:'sharedgroup',title:'新增共用服務與共用群組；公告改記發布單位',added:['s-sharedgroup'],changed:['s-channel','s-orgchannel','s-announce','s-philosophy'],note:'共用服務分容器型（文件、檔案、待辦、行事曆、聊天）與逐件型（公告、簽核）。動態頻道改定義為啟用了聊天的共用群組，不再綁定公告類別，成員存取表拿掉公告一欄。公告畫面標出發布單位與發送對象。'},
  {v:'2026.12.21-3',t:'2026-12-21 22:50',topic:'meta',title:'新增筆記模式（預設關閉）',added:[],changed:[],note:'討論時可在任一畫面點選位置留下筆記，並標記為想法、問題、要改或決議。一般瀏覽不受影響，既有畫面內容不變。'},
  {v:'2026.12.21-2',t:'2026-12-21 22:39',topic:'meta',title:'頂部導覽改成依類別收納的下拉選單',added:[],changed:[],note:'核心服務、服務目錄、客群畫面、設計說明各收成一個下拉選單；議題目錄與更新紀錄維持直接顯示。按鈕會顯示目前所在的畫面，最近更新過的類別有藍點。所有畫面內容不變。'},
  {v:'2026.12.21-1',t:'2026-12-21 22:31',topic:'meta',title:'平台名稱統一為 TW$P',added:[],changed:[],note:'所有畫面、圖與文件連結的平台名稱統一為 TW$P，左上角標誌同步更新；網址改為 richardcwy.github.io/twsp-prototype。畫面內容與操作不變。'},
@@ -2514,13 +2575,16 @@ var LOG=[
  {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
 ];
 var TOPICS=[
+ {id:'sharedgroup',name:'共用服務與共用群組',status:'討論稿 v0.3',sum:'一個共用群組可以啟用多個服務，並以容器為單位給權限；公告與簽核沒有容器，逐件處理。',
+  screens:[['s-sharedgroup','兩型服務、三個相近概念的分工、五家平台的取捨，以及要問 GAM 團隊的四題'],[['s-channel','s-orgchannel'],'頻道只綁定容器型服務，公告改成發送對象'],['s-announce','每則公告標出發布單位與發送對象']],
+  docs:[['能力 5 共用服務：管理容器與共用群組','docs/能力 5 共用服務 管理容器與共用群組.md'],['給 GAM 團隊的開放問題','docs/GAM 團隊開放問題.md']]},
  {id:'roadmap',name:'桌面與 Web 發展路線',status:'討論稿 v0.1',sum:'既有 Windows 桌面 IM 與 TW$P Web 版怎麼接軌：先換內容，再換殼。',
   screens:[['s-roadmap','時間軸上的四個階段與檢查點、殼層與內容兩條軌道，下方是殼層技術比較與待決定']],
   docs:[['桌面與 Web 發展策略','docs/桌面與 Web 發展策略.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md']]},
  {id:'rd-home',name:'RD 首頁：半導體研發情境',status:'設計稿',sum:'RD 是半導體製造的研發人員：首頁集中量測、實驗、論文與研究成果，並把資料分級寫在畫面上。',
   screens:[['s-rd','側欄釘選「研發」（燒瓶圖示）；待辦（量測判讀、DOE 審查、對外發表審查、機台預約）、我的實驗、最新量測表（機密標籤）、論文與研究成果、研發常用、用程式分析量測資料']],
   docs:[['設計更新：RD 首頁半導體研發情境','docs/design/2026-12-20-rd-semiconductor.md']]},
- {id:'capabilities',name:'Platform Philosophy',status:'討論稿 v0.11',sum:'TW$P 平台的高層次設計準則：14 項能力、編號與依賴順序；細節展開在各能力章節。',
+ {id:'capabilities',name:'Platform Philosophy',status:'討論稿 v0.12',sum:'TW$P 平台的高層次設計準則：14 項能力、編號與依賴順序；細節展開在各能力章節。',
   screens:[['s-philosophy','14 項能力的分層（底座 → 開放層 → 共用服務）、橫跨各層的 8、12–14，以及 3-1／3-2 的拆分']],
   docs:[['TW$P Platform Philosophy','docs/TWSP Platform Philosophy.md'],['能力 2 事件：NATS 導入與混用準則','docs/能力 2 事件 NATS 導入與混用準則.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md']]},
  {id:'devtiers',name:'開發者分層（1st／2nd／3rd party）',status:'討論稿',sum:'誰在 TW$P 上開發、產出什麼、審查多嚴。',
@@ -2532,7 +2596,7 @@ var TOPICS=[
  {id:'sidebar',name:'左側主選單與核心服務',status:'設計稿',sum:'側欄：AI Agent、Dashboard＋7 個核心服務，依客群釘選最多 3 個，其他進「更多服務」；服務變多與 RWD 時由下往上收。',
   screens:[['s-main','左側欄：AI Agent、Dashboard、7 個核心服務、分隔線下的釘選區、更多服務'],['s-navrules','服務變多與 RWD：桌機 9 格、平板 5 格、手機底部 5 格'],['s-agent','AI Agent：以誰的身分執行、動作前先確認'],[['s-chat','s-km','s-drive','s-announce','s-calendar'],'其他 5 個核心服務的示意頁：側欄每一格都點得進去，未處理數量以紅色徽章標示'],['s-rd','釘選示範：RD 釘「研發」'],['s-hr','釘選示範：HR 釘「人事」']],
   docs:[['設計更新：左側主選單','docs/design/2026-12-20-sidebar-core-services.md'],['設計更新：簽核、待辦與 Dashboard','docs/design/2026-12-20-approval-task-dashboard.md']]},
- {id:'channel',name:'動態頻道',status:'設計稿',sum:'跨服務的共用權限容器：一個頻道綁定公告、行事曆、文件、檔案、待辦與聊天。',
+ {id:'channel',name:'動態頻道',status:'設計稿',sum:'啟用了聊天的共用群組：一個頻道綁定行事曆、文件、檔案、待辦與聊天，並可作為公告的發送對象。',
   screens:[['s-channel','成員與服務存取表：每人一個頻道角色，擁有者逐服務調整（＊為與預設不同）'],['s-orgchannel','組織頻道：人資異動自動加入或移出成員，課長確認角色與資料移交']],
   docs:[['設計更新：動態頻道','docs/design/2026-12-20-dynamic-channel.md'],['權限模型平台對照','docs/權限模型平台對照.md'],['公告服務權限情境','docs/公告服務權限情境.md'],['行事曆服務權限情境','docs/行事曆服務權限情境.md']]},
  {id:'consent',name:'三層授權與服務上架',status:'討論稿',sum:'代表你、服務自己、只限某範圍三層權限，以及 L1–L3 整合等級。',
