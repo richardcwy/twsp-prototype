@@ -86,6 +86,24 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-agent .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
 #s-agent .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
 #s-agent .meta{font-size:13px;color:#5B6270}
+#s-agent .sh{font-size:13px;font-weight:600;color:#3F4654;padding:4px 6px 8px}
+#s-agent .ag{display:flex;gap:10px;align-items:center;padding:10px;border-radius:10px;color:#14171C}
+#s-agent .av{flex:0 0 36px;width:36px;height:36px;border-radius:10px;background:#F3EEFE;color:#6D3FD4;display:flex;align-items:center;justify-content:center;font-weight:700}
+#s-agent .sc{display:inline-block;font-size:11px;font-weight:500;border-radius:5px;padding:1px 6px;margin-top:3px}
+#s-agent .sc.r{background:#E8F5EC;color:#166534}
+#s-agent .sc.w{background:#FEF3E2;color:#9A3412}
+#s-agent .hi{display:block;padding:8px 10px;border-radius:8px;color:#14171C;font-size:13px;line-height:1.5}
+#s-agent .hi:hover{background:#F5F6F8}
+#s-agent .st{display:flex;gap:10px;align-items:flex-start;padding:8px 0;font-size:14px;line-height:1.55}
+#s-agent .dot{flex:0 0 20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;margin-top:1px}
+#s-agent .ib{display:block;padding:10px 12px;border:1px solid #E3E6EB;border-radius:10px;color:#14171C;font-size:13px;line-height:1.55}
+#s-agent .ib:hover{border-color:#B9C4F2}
+#s-agent .sg{font:inherit;font-size:13px;height:auto;padding:8px 12px;border-radius:999px;border:1px solid #DCE3FB;background:#F5F7FF;color:#1D3BA8;cursor:pointer;line-height:1.4;text-align:left}
+#s-agent .rt{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;background:#fff;border:1px solid #E3E6EB;border-radius:12px;overflow:clip}
+#s-agent .rt th,#s-agent .rt td{padding:11px 14px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:top;line-height:1.55}
+#s-agent .rt thead th{background:#F7F8FA;font-size:13px;color:#3F4654}
+#s-agent .rt tbody tr:last-child>*{border-bottom:0}
+@media (max-width:720px){#s-agent main aside{max-width:none!important}#s-agent main section[aria-label="與 TW$P 助理的對話"]{order:-1}}
 #s-approval{margin:0;background:#F5F6F8}
 #s-approval a{color:#2A4FD7;text-decoration:none}
 #s-approval a:hover{color:#1D3BA8}
@@ -433,10 +451,22 @@ body.nt-picking .screen.on{cursor:crosshair}
 .screen{padding-left:88px}
 @media (min-width:721px) and (max-height:700px){#twsp-rail{gap:0;padding:6px 0 4px}#twsp-rail .logo{flex-basis:32px;height:32px;width:36px;font-size:10px;margin-bottom:2px}#twsp-rail .nav{min-height:40px}#twsp-rail .nav svg{width:19px;height:19px}#twsp-rail [role=separator]{margin:2px 0}}
 @media (max-width:720px){.screen{padding-left:0}#twsp-rail{position:sticky;bottom:auto;width:auto;height:60px;flex-direction:row;padding:6px 8px;border-right:0;border-bottom:1px solid #E3E6EB;overflow-x:auto;overflow-y:hidden}#twsp-rail .logo{margin:0 6px 0 0}#twsp-rail .nav{flex:0 0 64px;height:48px}#twsp-rail [role=separator]{flex:0 0 1px;height:36px;margin:0 4px}}
+#s-agentref{margin:0;background:#F5F6F8}
+#s-agentref a{color:#2A4FD7;text-decoration:none}
+#s-agentref a:hover{color:#1D3BA8}
+#s-agentref .mt{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;background:#fff;border:1px solid #E3E6EB;border-radius:12px;overflow:clip}
+#s-agentref .mt th,#s-agentref .mt td{padding:12px 14px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:top;line-height:1.6}
+#s-agentref .mt thead th{background:#F7F8FA;font-size:13px;color:#3F4654}
+#s-agentref .mt tbody th{font-size:14px;width:120px}
+#s-agentref .mt tbody tr:last-child>*{border-bottom:0}
+#s-agentref .fn{font-size:11px;color:#2A4FD7;vertical-align:super;margin-left:1px}
+#s-agentref .k{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:18px 20px}
+#s-agentref .k li{margin:8px 0;line-height:1.65}
+#s-agentref .src li{margin:4px 0;line-height:1.6;word-break:break-word}
 </style>
 </head>
 <body>
-<header class="top"><b>TW$P 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-sharedgroup"><span>設計說明</span>共用服務與群組</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-roadmap"><span>設計說明</span>桌面與 Web 路線</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<header class="top"><b>TW$P 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-sharedgroup"><span>設計說明</span>共用服務與群組</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-roadmap"><span>設計說明</span>桌面與 Web 路線</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-agentref"><span>設計說明</span>AI Agent 參考對照</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
 <!-- ===== 共用框架：左側主選單。全站只有這一份，不要再放進各個 section ===== -->
 <nav id="twsp-rail" aria-label="主選單">
 <a class="logo" href="#s-main" aria-label="TW$P，回到 Dashboard" title="Dashboard">TW$P</a>
@@ -568,32 +598,98 @@ body.nt-picking .screen.on{cursor:crosshair}
 <section class="screen" id="s-agent" aria-label="AI Agent">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
-<div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">AI Agent <span style="font-size: 18px; color: #5B6270; font-weight: 500">Agent</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">和 TW$P 助理或各服務的 agent 對話。agent 只能用你本來就有的權限，要改動資料前一定先讓你確認。</p></div>
-<div style="display: flex; gap: 8px; flex-wrap: wrap"><a class="btn" href="#s-catalog" style="display: inline-flex; align-items: center">瀏覽 Agent 目錄</a></div>
+<div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">AI Agent <span style="font-size: 18px; color: #5B6270; font-weight: 500">Agent</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">和 TW$P 助理或各服務的 agent 對話，也可以交辦在背景完成的工作。agent 只能用你本來就有的權限，每一步做了什麼都看得到；要改動資料前一定先讓你確認。</p></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">＋ 新對話</button><a class="btn" href="#s-catalog" style="display: inline-flex; align-items: center">瀏覽 Agent 目錄</a></div>
 </header>
+
 <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<aside class="card" aria-label="我的 Agent" style="flex: 1 1 260px; max-width: 300px; padding: 14px">
-<div style="font-size: 13px; font-weight: 600; color: #3F4654; padding: 4px 6px 8px">我的 Agent</div>
-<a href="#" style="display: flex; gap: 10px; align-items: center; padding: 10px; border-radius: 10px; background: #EEF2FF; color: #14171C"><span style="width: 36px; height: 36px; border-radius: 10px; background: #2A4FD7; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 10px">TW$P</span><span style="min-width: 0"><b style="font-size: 14px">TW$P 助理</b><span class="meta" style="display: block; font-size: 12px">平台 · 以你的身分執行</span></span></a>
-<a href="#" style="display: flex; gap: 10px; align-items: center; padding: 10px; border-radius: 10px; color: #14171C"><span style="width: 36px; height: 36px; border-radius: 10px; background: #F3EEFE; color: #6D3FD4; display: flex; align-items: center; justify-content: center; font-weight: 700">合</span><span style="min-width: 0"><b style="font-size: 14px">合約審閱助理</b><span class="meta" style="display: block; font-size: 12px">法務處 · 以你的身分執行</span></span></a>
-<a href="#" style="display: flex; gap: 10px; align-items: center; padding: 10px; border-radius: 10px; color: #14171C"><span style="width: 36px; height: 36px; border-radius: 10px; background: #F3EEFE; color: #6D3FD4; display: flex; align-items: center; justify-content: center; font-weight: 700">帳</span><span style="min-width: 0"><b style="font-size: 14px">報帳小幫手</b><span class="meta" style="display: block; font-size: 12px">財務部 · 以你的身分執行</span></span></a>
-<a href="#" style="display: flex; gap: 10px; align-items: center; padding: 10px; border-radius: 10px; color: #14171C"><span style="width: 36px; height: 36px; border-radius: 10px; background: #F3EEFE; color: #6D3FD4; display: flex; align-items: center; justify-content: center; font-weight: 700">庫</span><span style="min-width: 0"><b style="font-size: 14px">庫存查詢</b><span class="meta" style="display: block; font-size: 12px">物流處 · 服務自己的身分</span></span></a>
-<div style="margin-top: 10px; padding: 10px; background: #F7F8FA; border-radius: 10px; font-size: 12px; color: #3F4654; line-height: 1.6">紫色代表 agent。每個 agent 都寫明以誰的身分執行；以服務身分執行的，只能用管理員核准的範圍。</div>
+
+<aside style="flex: 1 1 250px; max-width: 280px; display: flex; flex-direction: column; gap: 16px">
+<div class="card" aria-label="我的 Agent" style="padding: 14px">
+<div class="sh">我的 Agent</div>
+<a class="ag" href="#" style="background: #EEF2FF"><span class="av" style="background: #2A4FD7; color: #fff; font-size: 10px">TW$P</span><span style="min-width: 0"><b style="font-size: 14px">TW$P 助理</b><span class="meta" style="display: block; font-size: 12px">平台 · 以你的身分</span><span class="sc r">讀取</span> <span class="sc w">寫入需確認</span></span></a>
+<a class="ag" href="#"><span class="av">合</span><span style="min-width: 0"><b style="font-size: 14px">合約審閱助理</b><span class="meta" style="display: block; font-size: 12px">法務處 · 以你的身分</span><span class="sc r">讀取</span></span></a>
+<a class="ag" href="#"><span class="av">帳</span><span style="min-width: 0"><b style="font-size: 14px">報帳小幫手</b><span class="meta" style="display: block; font-size: 12px">財務部 · 以你的身分</span><span class="sc r">讀取</span> <span class="sc w">寫入需確認</span></span></a>
+<a class="ag" href="#"><span class="av">庫</span><span style="min-width: 0"><b style="font-size: 14px">庫存查詢</b><span class="meta" style="display: block; font-size: 12px">物流處 · 服務自己的身分</span><span class="sc r">讀取（管理員核准範圍）</span></span></a>
+<div style="margin-top: 8px; padding: 10px; background: #F7F8FA; border-radius: 10px; font-size: 12px; color: #3F4654; line-height: 1.6">紫色代表 agent。每個 agent 寫明以誰的身分執行，以及能讀、能寫什麼；負責單位可以隨時停用。</div>
+</div>
+<div class="card" aria-label="最近的對話" style="padding: 14px">
+<div class="sh">最近的對話</div>
+<a class="hi" href="#" style="background: #F5F6F8">Q4 預算檢討會議<span class="meta" style="display: block; font-size: 12px">今天 · 等你確認</span></a>
+<a class="hi" href="#">11 月差旅報帳缺哪些發票<span class="meta" style="display: block; font-size: 12px">昨天 · 報帳小幫手</span></a>
+<a class="hi" href="#">NDA 草稿條款比對<span class="meta" style="display: block; font-size: 12px">12/18 · 合約審閱助理</span></a>
+<div style="margin-top: 6px; font-size: 12px; color: #5B6270; line-height: 1.6">對話保留期限依公司政策；可隨時刪除單則對話。</div>
+</div>
+<div class="card" aria-label="排程任務" style="padding: 14px">
+<div class="sh">排程任務</div>
+<div class="hi"><b style="font-weight: 600">本週重點彙整</b><span class="meta" style="display: block; font-size: 12px">每週一 08:30 · 下次 12/28 · 只讀取</span></div>
+<div class="hi"><b style="font-weight: 600">未簽單據提醒</b><span class="meta" style="display: block; font-size: 12px">平日 17:30 · 下次明天 · 只讀取</span></div>
+<button class="btn" style="margin-top: 6px; width: 100%; height: 36px; font-size: 13px">＋ 新增排程</button>
+<div style="margin-top: 8px; font-size: 12px; color: #5B6270; line-height: 1.6">排程執行時沒有人在旁邊，所以只能做讀取類工作；需要寫入的步驟會停下來，放進右邊「需要你決定」。</div>
+</div>
 </aside>
-<section class="card" aria-label="與 TW$P 助理的對話" style="flex: 999 1 520px; min-width: 0; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+
+<section class="card" aria-label="與 TW$P 助理的對話" style="flex: 999 1 480px; min-width: 0; padding: 20px; display: flex; flex-direction: column; gap: 16px">
 <div style="align-self: flex-end; max-width: 520px; background: #F0F2F5; border-radius: 12px 12px 4px 12px; padding: 12px 14px; font-size: 14px; line-height: 1.6">下週二下午幫我訂一間 6 人會議室，開 Q4 預算檢討，邀請會計課全員。</div>
-<div style="max-width: 640px; background: #F5F7FF; border: 1px solid #DCE3FB; border-radius: 12px; padding: 16px">
-<div style="display: flex; gap: 8px; align-items: center; font-size: 13px; font-weight: 600; color: #2A4FD7"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>TW$P 助理 · 準備執行以下動作</div>
+
+<div style="max-width: 660px">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 13px; font-weight: 600; color: #2A4FD7"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>TW$P 助理 · 執行過程</div>
+<ol aria-label="執行步驟" style="list-style: none; margin: 8px 0 0; padding: 4px 14px; border: 1px solid #E3E6EB; border-radius: 10px">
+<li class="st"><span class="dot" style="background: #E8F5EC; color: #166534" aria-hidden="true">✓</span><span style="flex: 1; min-width: 0">找出「財務部 會計課」成員 8 人<span class="meta" style="display: block; font-size: 12px">GAM 群組 · 讀取 · 以你的身分</span></span></li>
+<li class="st" style="border-top: 1px solid #EEF0F3"><span class="dot" style="background: #E8F5EC; color: #166534" aria-hidden="true">✓</span><span style="flex: 1; min-width: 0">比對 8 人 12/29（二）下午的忙閒：14:00–15:00 全員有空<span class="meta" style="display: block; font-size: 12px">行事曆 · 讀取 · 只看得到忙碌與空閒，看不到別人的事件內容</span></span></li>
+<li class="st" style="border-top: 1px solid #EEF0F3"><span class="dot" style="background: #E8F5EC; color: #166534" aria-hidden="true">✓</span><span style="flex: 1; min-width: 0">找到 2 間有空的 6 人會議室<span class="meta" style="display: block; font-size: 12px">會議室與座位 · 讀取</span></span></li>
+<li class="st" style="border-top: 1px solid #EEF0F3"><span class="dot" style="background: #2A4FD7; color: #fff" aria-hidden="true">4</span><span style="flex: 1; min-width: 0"><b style="font-weight: 600">等你確認</b>：建立會議、預約會議室<span class="meta" style="display: block; font-size: 12px">寫入 · 會寄出邀請給 8 人</span></span></li>
+</ol>
+</div>
+
+<div style="max-width: 660px; background: #F5F7FF; border: 1px solid #DCE3FB; border-radius: 12px; padding: 16px">
+<div style="display: flex; gap: 8px; align-items: center; justify-content: space-between; flex-wrap: wrap"><span style="font-size: 13px; font-weight: 600; color: #2A4FD7">準備執行以下動作</span><span class="chip" style="background: #FEF3E2; color: #9A3412">會通知他人 · 每次確認</span></div>
 <div style="margin-top: 12px; background: #fff; border: 1px solid #E3E6EB; border-radius: 10px">
 <div style="display: flex; gap: 12px; padding: 12px 14px; border-bottom: 1px solid #EEF0F3; font-size: 14px"><span class="chip">行事曆</span><div>建立會議「Q4 預算檢討」<div class="meta">12/29（二）14:00–15:00 · 邀請 財務部 會計課 8 人</div></div></div>
 <div style="display: flex; gap: 12px; padding: 12px 14px; font-size: 14px"><span class="chip">會議室與座位</span><div>預約 新竹 A3-12（6 人，有視訊設備）<div class="meta">另有 A3-08 可選，距離較遠</div></div></div>
 </div>
-<div style="margin-top: 12px; display: flex; gap: 8px"><button class="btn p">確認執行</button><button class="btn">修改</button></div>
-<div style="margin-top: 10px; font-size: 12px; color: #5B6270; line-height: 1.6">按下確認前不會建立任何東西。這兩個動作都以你的身分執行，並記錄在稽核紀錄。</div>
+<div style="margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap"><button class="btn p">確認執行</button><button class="btn">修改</button><button class="btn">取消</button></div>
+<div style="margin-top: 10px; font-size: 12px; color: #5B6270; line-height: 1.6">按下確認前不會建立任何東西。這兩個動作都以你的身分執行，並記錄在稽核紀錄。會通知他人的動作沒有「本次都允許」，每次都要確認。</div>
 </div>
-<label style="margin-top: auto; display: flex; gap: 10px; align-items: center; border: 1px solid #D5D9E0; border-radius: 10px; padding: 0 12px; height: 48px"><span style="position: absolute; left: -9999px">輸入訊息</span><input type="text" placeholder="問 TW$P 助理，或用 @ 指定 agent" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent"><button class="btn p" style="height: 34px">送出</button></label>
+
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
+<div role="group" aria-label="建議的提問" style="display: flex; gap: 8px; flex-wrap: wrap"><button class="sg">今天要簽的單，哪些超過我的權限？</button><button class="sg">整理 Q4 預算文件第 3 節的留言</button><button class="sg">每週一早上幫我彙整本週重點</button></div>
+<div style="display: flex; gap: 10px; align-items: center; border: 1px solid #D5D9E0; border-radius: 10px; padding: 0 8px 0 12px; height: 48px"><button class="btn" aria-label="附加檔案或指定 agent" style="height: 34px; width: 34px; padding: 0">＋</button><input type="text" aria-label="輸入訊息" placeholder="問 TW$P 助理，或用 @ 指定 agent" style="flex: 1; min-width: 0; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent"><button class="btn p" style="height: 34px">送出</button></div>
+</div>
 </section>
+
+<aside class="card" aria-label="交辦中的工作" style="flex: 1 1 250px; max-width: 300px; padding: 14px">
+<div class="sh" style="display: flex; justify-content: space-between"><span>交辦中的工作</span><span class="meta" style="font-weight: 400; font-size: 12px">4 項</span></div>
+<div style="font-size: 12px; font-weight: 600; color: #9A3412; padding: 8px 6px 6px">需要你決定 · 1</div>
+<a class="ib" href="#" style="border-color: #F5C9A8; background: #FFFAF5">Q4 預算檢討會議<span class="meta" style="display: block; font-size: 12px">TW$P 助理 · 等你確認 2 個動作</span></a>
+<div style="font-size: 12px; font-weight: 600; color: #1D3BA8; padding: 12px 6px 6px">進行中 · 1</div>
+<a class="ib" href="#">整理 11 月發票<span class="meta" style="display: block; font-size: 12px">報帳小幫手 · 3/5 張已比對</span><span aria-hidden="true" style="display: block; margin-top: 6px; height: 4px; border-radius: 2px; background: #E3E6EB"><span style="display: block; width: 60%; height: 4px; border-radius: 2px; background: #2A4FD7"></span></span></a>
+<div style="font-size: 12px; font-weight: 600; color: #166534; padding: 12px 6px 6px">已完成 · 2</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a class="ib" href="#">NDA 草稿標出 4 處差異<span class="meta" style="display: block; font-size: 12px">合約審閱助理 · 今天 10:12</span></a>
+<a class="ib" href="#">本週重點彙整<span class="meta" style="display: block; font-size: 12px">排程 · 12/21 08:30</span></a>
 </div>
+<div style="font-size: 12px; font-weight: 600; color: #5B6270; padding: 12px 6px 6px">失敗 · 0</div>
+<div style="margin-top: 6px; padding: 10px; background: #F7F8FA; border-radius: 10px; font-size: 12px; color: #3F4654; line-height: 1.6">交辦的工作在背景進行，完成或需要你決定時會在這裡和通知出現。背景工作一樣只用你的權限。</div>
+</aside>
+</div>
+
+<section aria-labelledby="agent-rules-h" style="margin-top: 28px">
+<h2 id="agent-rules-h" style="margin: 0; font-size: 18px">什麼時候要你確認</h2>
+<p style="margin: 6px 0 12px; font-size: 14px; color: #5B6270; line-height: 1.6; max-width: 860px">確認規則由平台統一訂，依動作的影響範圍分四級；服務上架時為每個工具標出等級，agent 不能自己降級。</p>
+<div style="overflow-x: auto">
+<table class="rt" style="min-width: 760px">
+<thead><tr><th style="width: 24%">動作</th><th style="width: 30%">例子</th><th style="width: 24%">對話中</th><th>排程與背景工作</th></tr></thead>
+<tbody>
+<tr><td><b>讀取</b>你看得到的資料</td><td>查忙閒、找文件、彙整待辦</td><td>不用確認；回答標出出處</td><td>可以自動執行</td></tr>
+<tr><td><b>寫入</b>，只影響你自己</td><td>存草稿、建立個人待辦</td><td>確認；可選「本次對話都允許」</td><td>停下來，等你決定</td></tr>
+<tr><td><b>寫入</b>，會通知或影響他人</td><td>寄會議邀請、在頻道發訊息</td><td>每次確認</td><td>停下來，等你決定</td></tr>
+<tr><td><b>不可逆或對外</b></td><td>送出簽核、寄信到公司外、刪除</td><td>每次確認，並再顯示一次影響範圍</td><td>不能排程</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 10px 0 0; font-size: 13px; color: #5B6270; line-height: 1.6">agent 只透過服務上架的 API 與 scope 做事，不會用你的登入狀態去操作網頁。各家做法的對照見 <a href="#s-agentref">AI Agent 參考對照</a>。</p>
+</section>
 </main>
 </div>
 </section>
@@ -2233,6 +2329,94 @@ body.nt-picking .screen.on{cursor:crosshair}
 <p style="margin:16px 0 0;font-size:12px;color:#5B6270">出處：〈桌面與 Web 發展策略〉討論稿 v0.1（2026-12-20），各項理由與參考來源見該文件的註腳。</p>
 </div>
 </section>
+<section class="screen" id="s-agentref" aria-label="AI Agent 參考對照">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1280px; margin: 0 auto; padding: 44px 32px 56px; box-sizing: border-box">
+<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計參考 · AI Agent</div>
+<h1 style="margin: 8px 0 0; font-size: 32px">各家 AI agent 怎麼做，TW$P 借了什麼</h1>
+<p style="margin: 10px 0 0; font-size: 15px; color: #3F4654; max-width: 900px; line-height: 1.7">比較 Google、Microsoft、Claude、Grok、Meta 五家在 2026 年推出的 agent，看四件事：入口長什麼樣子、背景工作怎麼呈現、什麼時候要使用者確認、公司怎麼管理 agent。資料截至 2026-12-21，上標數字對應頁尾出處。</p>
+
+<div style="margin-top: 24px; overflow-x: auto">
+<table class="mt" style="min-width: 1080px">
+<thead><tr><th>平台</th><th style="width: 23%">入口與版面</th><th style="width: 22%">背景工作與進度</th><th style="width: 23%">確認與權限</th><th>管理與治理</th></tr></thead>
+<tbody>
+<tr><th scope="row">Google<div style="font-weight: 400; font-size: 12px; color: #5B6270">Gemini agent、AI Mode、Gemini Enterprise</div></th>
+<td>Gemini app 左側選單新增 Agent 分頁；問答、計畫、跑腿都在同一條持續的對話串，早上主動給摘要<span class="fn">1</span>。Google 首頁左側收合欄列出最近的 AI 對話<span class="fn">6</span>。</td>
+<td>隨時在 Activity 看即時進度，也能自己接手畫面<span class="fn">1</span>。agent 會在事件發生時主動提醒，例如發現重複訂位<span class="fn">2</span>。Gemini Enterprise 的 Inbox 把 agent 活動分成「需要你輸入」「錯誤」「已完成」<span class="fn">3</span>。</td>
+<td>傳訊息、完成購買這類重要動作，要用語音或點一下確認<span class="fn">1</span>。</td>
+<td>Agent Gallery 集中 Google 預建、公司自建與合作夥伴的 agent<span class="fn">5</span>；管理員可以啟用、停用、暫停或刪除自建 agent<span class="fn">4</span>。</td></tr>
+<tr><th scope="row">Microsoft<div style="font-weight: 400; font-size: 12px; color: #5B6270">Microsoft 365 Copilot、Agent 365</div></th>
+<td>Copilot Cowork 跨 Microsoft 365 寄信、排會議、建文件，每一步由人核准<span class="fn">7</span>。</td>
+<td>Cowork 處理長時間、多步驟的工作<span class="fn">7</span>。</td>
+<td>Copilot Studio 可逐一工具要求核准；請求直接出現在對話裡，可選核准、本次工作階段都核准或拒絕<span class="fn">8</span>。</td>
+<td>啟用 Agent 365 後，只有核准的 agent 會出現，被封鎖的無法使用，管理員有監控與稽核<span class="fn">9</span>。</td></tr>
+<tr><th scope="row">Claude<div style="font-weight: 400; font-size: 12px; color: #5B6270">Anthropic，Cowork 併入一般對話</div></th>
+<td>2026 年 9 月起 Cowork 與對話合併，舊任務和對話一起放在最近清單<span class="fn">12</span>。</td>
+<td>排程任務可每小時、每天、每週或平日執行<span class="fn">13</span>。</td>
+<td>三種模式：手動核准、自動核准（自動檢查可能漏掉風險）、略過所有核准；連接器工具可設成需要核准<span class="fn">10</span>。自動模式會在執行前逐一審查動作<span class="fn">11</span>。</td>
+<td>使用者自己控制可以用哪些連接器<span class="fn">10</span>。</td></tr>
+<tr><th scope="row">Grok<div style="font-weight: 400; font-size: 12px; color: #5B6270">xAI Grok Bot（beta）</div></th>
+<td>每個 bot 有自己的常駐雲端電腦，用使用者的帳號登入既有工具<span class="fn">14</span>。</td>
+<td>全天在背景做多步驟工作，需要核准時才回來找你<span class="fn">15</span>。</td>
+<td>以「需要核准時才回來」為主；未見公開的逐步確認設計<span class="fn">15</span>。</td>
+<td>未見公開的企業治理說明。</td></tr>
+<tr><th scope="row">Meta<div style="font-weight: 400; font-size: 12px; color: #5B6270">Muse、Meta AI（Muse Spark）</div></th>
+<td>Muse 是聊天介面，可自訂名稱、頭像與語氣；內建瀏覽器讓你看著 agent 工作<span class="fn">16</span>。</td>
+<td>為長時間任務設計，每位使用者的 agent 在自己的雲端虛擬機執行<span class="fn">16</span>。Meta AI 可規劃、連接信箱與行事曆、做簡報<span class="fn">18</span>。</td>
+<td>Sentinel 控制 agent 能存取哪些服務，並區分讀與寫<span class="fn">16</span>。</td>
+<td>以個人消費者為主<span class="fn">17</span>。</td></tr>
+</tbody>
+</table>
+</div>
+
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+<section class="k" aria-labelledby="agr-take" style="flex: 1 1 460px; min-width: 0">
+<h2 id="agr-take" style="margin: 0; font-size: 18px">TW$P 借用的做法</h2>
+<ul style="margin: 8px 0 0; padding-left: 20px; font-size: 14px">
+<li><b>執行過程逐步顯示</b>：每一步寫出用了哪個服務、讀或寫、以誰的身分（Gemini Activity、Muse 看著它工作）。</li>
+<li><b>交辦中的工作</b>：分「需要你決定、進行中、已完成、失敗」（Gemini Enterprise Inbox）。</li>
+<li><b>確認分級</b>：依影響範圍分四級，只影響自己的寫入才能「本次對話都允許」（Copilot Studio 逐工具核准、Claude 核准模式、Gemini 重要動作確認）。</li>
+<li><b>讀寫分開標示</b>：每個 agent 標出能讀、能寫什麼（Muse Sentinel）。</li>
+<li><b>排程任務與最近對話</b>（Claude 排程任務、Google 首頁對話側欄）。</li>
+<li><b>Agent 目錄與停用</b>：負責單位與管理員可停用（Gemini Enterprise、Agent 365）。</li>
+</ul>
+</section>
+<section class="k" aria-labelledby="agr-skip" style="flex: 1 1 460px; min-width: 0">
+<h2 id="agr-skip" style="margin: 0; font-size: 18px">TW$P 不借的做法</h2>
+<ul style="margin: 8px 0 0; padding-left: 20px; font-size: 14px">
+<li><b>用使用者的登入狀態操作網頁</b>（Grok Bot、Muse 的雲端電腦）：繞過服務的 API 與 scope，稽核只看得到點擊，違反 Security 第一。TW$P 的 agent 只透過上架的 API 做事。</li>
+<li><b>略過所有確認的模式</b>：10 萬人的企業不提供；會通知他人或不可逆的動作永遠要確認。</li>
+<li><b>接手畫面</b>：沒有代操網頁，就不需要接手；要自己做，直接打開該服務。</li>
+<li><b>自訂 agent 名稱與人設</b>：agent 名稱由負責單位在上架時決定，避免同一個 agent 在不同人眼中叫不同名字。</li>
+</ul>
+</section>
+</div>
+
+<section aria-labelledby="agr-src" style="margin-top: 28px">
+<h2 id="agr-src" style="margin: 0; font-size: 18px">出處</h2>
+<p style="margin: 6px 0 0; font-size: 13px; color: #5B6270">Grok 與 Muse 的官方說明有限，多引用第三方報導，已在後面標出。</p>
+<ol class="src" style="margin: 10px 0 0; padding-left: 24px; font-size: 13px; color: #3F4654">
+<li>Google，〈Meet the new Gemini agent, built to stay steps ahead〉，2026-12。<a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">blog.google</a></li>
+<li>SiliconANGLE，〈Google releases new Gemini agent, major Gemini Live upgrade〉，2026-12-14。<a href="https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/">siliconangle.com</a></li>
+<li>Google Cloud，〈What's new in Gemini Enterprise〉，2026-04-22。<a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise">cloud.google.com</a></li>
+<li>Google，Gemini Enterprise Business edition release notes，2026-08-17。<a href="https://support.google.com/g/answer/16719009">support.google.com</a></li>
+<li>Google Cloud，〈Use a chat agent〉（Agent Gallery）。<a href="https://docs.cloud.google.com/gemini/enterprise/docs/agent-designer/use-agent">docs.cloud.google.com</a></li>
+<li>TechRepublic，〈Google Drops Search Button, Adds AI Chat History Sidebar〉，2026-11（第三方）。<a href="https://www.techrepublic.com/article/news-google-search-button-ai-chat-history-sidebar/">techrepublic.com</a></li>
+<li>Microsoft，Microsoft 365 Copilot agent resources：Copilot Cowork。<a href="https://microsoft.github.io/agent-resources/m365-copilot/">microsoft.github.io</a></li>
+<li>Microsoft 365 Roadmap RM570434，〈Copilot Studio: Enabling makers to require human approval for tool calls〉，2026-09（第三方鏡像）。<a href="https://mc.merill.net/message/RM570434">mc.merill.net</a></li>
+<li>Microsoft Learn，〈Validation and next steps〉（Agent 365）。<a href="https://learn.microsoft.com/en-us/training/modules/deploy-manage-agent-365-education/7-validation-next-steps">learn.microsoft.com</a></li>
+<li>Claude Help Center，〈Get started with Claude Cowork〉。<a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork">support.claude.com</a></li>
+<li>Claude Help Center，〈Use Claude Cowork safely〉。<a href="https://support.claude.com/en/articles/13364135-use-claude-cowork-safely">support.claude.com</a></li>
+<li>Buildcamp，〈Where did Claude Cowork go?〉，2026-11（第三方）。<a href="https://www.buildcamp.io/guides/what-is-claude-cowork">buildcamp.io</a></li>
+<li>Wotai，〈Claude scheduled tasks〉，2026-10（第三方）。<a href="https://wotai.co/blog/claude-scheduled-tasks">wotai.co</a></li>
+<li>Unite.AI，〈xAI Launches Grok Bot〉，2026-08（第三方）。<a href="https://www.unite.ai/xai-launches-grok-bot-always-on-ai-teammates-with-their-own-cloud-computers/">unite.ai</a></li>
+<li>AIToolsReview，〈Grok Bot: What Are xAI's Always-On Agents?〉，2026-11（第三方，引述 xAI 發表文）。<a href="https://aitoolsreview.co.uk/insights/grok-bot-agent-launch">aitoolsreview.co.uk</a></li>
+<li>Wikipedia，〈Muse (AI agent)〉（第三方）。<a href="https://en.wikipedia.org/wiki/Muse_(AI_agent)">en.wikipedia.org</a></li>
+<li>Built In，〈Meta's Muse Spark AI Model〉，2026-04（第三方）。<a href="https://builtin.com/articles/meta-muse-spark-ai-model">builtin.com</a></li>
+<li>AI TL;DR，〈Meta AI can now act〉，2026-07（第三方）。<a href="https://ai-tldr.dev/releases/meta-ai-agentic-muse-spark-jul24/">ai-tldr.dev</a></li>
+</ol>
+</section>
+</div>
+</section>
 <section class="screen" id="s-reference" aria-label="參考對照">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1280px; margin: 0 auto; padding: 44px 32px 56px; box-sizing: border-box">
 <div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計參考</div>
@@ -2318,6 +2502,7 @@ render();})();
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.21-7',t:'2026-12-21 23:12',topic:'ai-agent',title:'AI Agent 參考各家做法改版；新增 AI Agent 參考對照',added:['s-agentref'],changed:['s-agent'],note:'參考 Google、Microsoft、Claude、Grok、Meta 的 agent：AI Agent 頁加上執行過程、交辦中的工作（需要你決定／進行中／已完成／失敗）、最近對話、排程任務、每個 agent 的讀寫範圍，以及依影響範圍分四級的確認規則。新的參考對照頁附 18 筆出處。'},
  {v:'2026.12.21-6',t:'2026-12-21 23:10',topic:'sidebar',title:'左側主選單改為全站固定的共用框架',added:[],changed:['s-navrules','s-itconsole'],note:'原本每個畫面各有一份側欄，有些頁沒有、釘選圖示也不一致。改成全站共用一份：固定在最左邊、不隨頁面捲動，每頁圖示與順序相同（釘選區同時示範「研發」與「人事」）。IT 主控台頁首不再重複標誌。其他畫面的主體內容不變。'},
  {v:'2026.12.21-5',t:'2026-12-21 23:03',topic:'meta',title:'修正頂部選單的目前畫面標示',added:[],changed:['s-topics'],note:'切換畫面後，頂部選單會立即標出目前所在的畫面，不必重新整理。議題目錄的說明改為文件庫是公開 repo。其他畫面內容不變。'},
  {v:'2026.12.21-4',t:'2026-12-21 23:00',topic:'sharedgroup',title:'新增共用服務與共用群組；公告改記發布單位',added:['s-sharedgroup'],changed:['s-channel','s-orgchannel','s-announce','s-philosophy'],note:'共用服務分容器型（文件、檔案、待辦、行事曆、聊天）與逐件型（公告、簽核）。動態頻道改定義為啟用了聊天的共用群組，不再綁定公告類別，成員存取表拿掉公告一欄。公告畫面標出發布單位與發送對象。'},
@@ -2339,6 +2524,9 @@ var LOG=[
  {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
 ];
 var TOPICS=[
+ {id:'ai-agent',name:'AI Agent 介面與確認規則',status:'設計稿',sum:'agent 每一步做了什麼都看得到，交辦的工作有地方追；確認規則依影響範圍分四級，由平台統一訂。',
+  screens:[['s-agent','執行過程、交辦中的工作、最近對話與排程任務，以及「什麼時候要你確認」四級規則'],['s-agentref','五家 agent 在入口、背景工作、確認、治理四方面的對照，TW$P 借用與不借用的做法，附出處']],
+  docs:[['AI Agent 各家對照與 TW$P 設計','docs/research/ai-agent-comparison.md'],['設計更新：AI Agent 參考各家改版','docs/design/2026-12-21-ai-agent.md']]},
  {id:'sharedgroup',name:'共用服務與共用群組',status:'討論稿 v0.3',sum:'一個共用群組可以啟用多個服務，並以容器為單位給權限；公告與簽核沒有容器，逐件處理。',
   screens:[['s-sharedgroup','兩型服務、三個相近概念的分工、五家平台的取捨，以及要問 GAM 團隊的四題'],[['s-channel','s-orgchannel'],'頻道只綁定容器型服務，公告改成發送對象'],['s-announce','每則公告標出發布單位與發送對象']],
   docs:[['能力 5 共用服務：管理容器與共用群組','docs/能力 5 共用服務 管理容器與共用群組.md'],['給 GAM 團隊的開放問題','docs/GAM 團隊開放問題.md']]},
