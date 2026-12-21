@@ -463,10 +463,57 @@ body.nt-picking .screen.on{cursor:crosshair}
 #s-agentref .k{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:18px 20px}
 #s-agentref .k li{margin:8px 0;line-height:1.65}
 #s-agentref .src li{margin:4px 0;line-height:1.6;word-break:break-word}
+
+/* ===== 共用框架：平台 header（固定，不隨頁面捲動） ===== */
+#twsp-head{position:fixed;left:88px;right:0;top:57px;z-index:9;height:56px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 24px;background:#fff;border-bottom:1px solid #E3E6EB;font-family:Inter,'Noto Sans TC',sans-serif;color:#14171C}
+#twsp-head .hs{flex:0 1 560px;min-width:0;display:flex;align-items:center;gap:10px;height:40px;padding:0 12px;box-sizing:border-box;background:#F5F6F8;border:1px solid #D5D9E0;border-radius:10px;color:#5B6270}
+#twsp-head .hs svg{flex:0 0 18px}
+#twsp-head .hs:focus-within{border-color:#2A4FD7;background:#fff}
+#twsp-head input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:14px;color:#14171C}
+#twsp-head input::placeholder{color:#5B6270;opacity:1}
+#twsp-head kbd{font:inherit;font-size:12px;border:1px solid #D5D9E0;border-radius:6px;padding:2px 6px;white-space:nowrap;background:#fff}
+#twsp-head .hr{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+#twsp-head .hw{position:relative}
+#twsp-head .hb{position:relative;font:inherit;display:flex;align-items:center;justify-content:center;gap:10px;min-width:44px;height:44px;padding:0;border:0;border-radius:10px;background:none;color:#14171C;cursor:pointer;text-align:left}
+#twsp-head .hb.me{padding:0 8px}
+#twsp-head .hb:hover,#twsp-head .hb[aria-expanded="true"]{background:#ECEEF2}
+#twsp-head button:focus-visible,#twsp-head a:focus-visible{outline:2px solid #2A4FD7;outline-offset:-2px}
+#twsp-head .ct{position:absolute;top:3px;right:3px;min-width:18px;height:18px;box-sizing:border-box;padding:0 5px;border-radius:9px;background:#C2410C;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center}
+#twsp-head .av{flex:0 0 32px;height:32px;border-radius:16px;background:#DCE3FB;color:#2A4FD7;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center}
+#twsp-head .nm b,#twsp-head .nm small{display:block;font-size:13px;line-height:1.35;white-space:nowrap}
+#twsp-head .nm b{font-weight:600}#twsp-head .nm small{font-size:12px;color:#5B6270}
+#twsp-head .hp{position:absolute;right:0;top:50px;width:320px;max-width:calc(100vw - 24px);box-sizing:border-box;padding:8px;background:#fff;border:1px solid #E3E6EB;border-radius:12px;box-shadow:0 12px 36px rgba(20,23,28,.18);font-size:14px;line-height:1.5}
+#twsp-head #twsp-me-p{width:240px}
+#twsp-head .hp[hidden]{display:none}
+#twsp-head .ht{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 10px 10px;border-bottom:1px solid #EEF0F3;margin-bottom:4px}
+#twsp-head .ht span{font-size:12px;color:#5B6270}
+#twsp-head .hp a,#twsp-head .hp button{display:flex;gap:10px;width:100%;box-sizing:border-box;padding:10px;border:0;border-radius:8px;background:none;font:inherit;text-align:left;color:#14171C;text-decoration:none;cursor:pointer}
+#twsp-head .hp a:hover,#twsp-head .hp button:hover{background:#F0F2F5}
+#twsp-head .hp a i{flex:0 0 8px;height:8px;margin-top:7px;border-radius:4px;background:#C2410C}
+#twsp-head .hp a b{margin-right:6px}#twsp-head .hp a small{display:block;font-size:12px;color:#5B6270}
+#twsp-head hr{border:0;border-top:1px solid #EEF0F3;margin:4px 0}
+.screen{padding-top:56px}
+@media (max-width:720px){.screen{padding-top:0}#twsp-head{position:sticky;left:auto;right:auto;padding:0 12px;gap:8px}#twsp-head kbd,#twsp-head .nm{display:none}#twsp-head .hs{flex:1 1 auto}#twsp-head .hb.me{padding:0}#twsp-rail{top:113px}}
 </style>
 </head>
 <body>
 <header class="top"><b>TW$P 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>專案頻道</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-sharedgroup"><span>設計說明</span>共用服務與群組</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-roadmap"><span>設計說明</span>桌面與 Web 路線</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-agentref"><span>設計說明</span>AI Agent 參考對照</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<!-- ===== 共用框架：平台 header。全站只有這一份：搜尋、通知、個人選單 ===== -->
+<header id="twsp-head" aria-label="平台 header">
+<label class="hs"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="twsp-q" type="text" aria-label="搜尋或提問" placeholder="搜尋服務、文件、同事，或直接問 TW$P 助理"><kbd>Ctrl K</kbd></label>
+<div class="hr">
+<div class="hw"><button type="button" class="hb" id="twsp-bell" aria-label="通知，3 則未讀" title="通知" aria-expanded="false" aria-controls="twsp-bell-p"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="ct" aria-hidden="true">3</span></button>
+<div class="hp" id="twsp-bell-p" role="region" aria-label="通知" hidden><div class="ht"><b>通知</b><span>3 則未讀</span></div>
+<a href="#s-approval"><i></i><span><b>簽核</b>採購單 PO-2026-1184 今天到期，等你決定<small>採購申請 · 09:12</small></span></a>
+<a href="#s-announce"><i></i><span><b>公告</b>改用公司帳號單一登入，須確認已讀<small>資安處 · 12/18</small></span></a>
+<a href="#s-chat"><i></i><span><b>訊息</b>財務部 會計課 有新訊息<small>頻道 · 09:42</small></span></a>
+</div></div>
+<div class="hw"><button type="button" class="hb me" id="twsp-me" aria-label="個人選單" title="個人選單" aria-expanded="false" aria-controls="twsp-me-p"><span class="av" aria-hidden="true">明</span><span class="nm"><b>王小明</b><small>財務部 · 新竹</small></span></button>
+<div class="hp" id="twsp-me-p" role="region" aria-label="個人選單" hidden><div class="ht"><b class="mn">王小明</b><span class="md">財務部 · 新竹</span></div>
+<button type="button">個人資料</button><button type="button">通知與免打擾</button><button type="button">我授權過的服務</button><button type="button">語言：繁體中文</button><hr><button type="button">登出</button>
+</div></div>
+</div>
+</header>
 <!-- ===== 共用框架：左側主選單。全站只有這一份，不要再放進各個 section ===== -->
 <nav id="twsp-rail" aria-label="主選單">
 <a class="logo" href="#s-main" aria-label="TW$P，回到 Dashboard" title="Dashboard">TW$P</a>
@@ -486,20 +533,8 @@ body.nt-picking .screen.on{cursor:crosshair}
 <a class="nav" href="#s-catalog" title="更多服務（More）" aria-label="更多服務（More）"><span style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span>更多服務</span></span></a>
 </nav>
 <section class="screen" id="s-main" aria-label="Dashboard">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
-<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<label style="flex: 1 1 420px; max-width: 640px; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #D5D9E0; border-radius: 10px; height: 44px; padding: 0 14px; box-sizing: border-box">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6270" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-<span style="position: absolute; left: -9999px">搜尋或提問</span>
-<input type="text" placeholder="搜尋服務、文件、同事，或直接問 TW$P 助理" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent; color: #14171C">
-<span style="font-size: 12px; color: #5B6270; border: 1px solid #D5D9E0; border-radius: 6px; padding: 2px 6px">Ctrl K</span>
-</label>
-<div style="display: flex; align-items: center; gap: 12px">
-<button class="btn" aria-label="通知，3 則未讀" style="background: #fff; border: 1px solid #E3E6EB; width: 40px; padding: 0; position: relative"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="1.8" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span style="position: absolute; top: 6px; right: 7px; width: 8px; height: 8px; border-radius: 4px; background: #C2410C"></span></button>
-<div style="display: flex; align-items: center; gap: 10px"><div style="width: 36px; height: 36px; border-radius: 18px; background: #DCE3FB; color: #2A4FD7; font-weight: 600; display: flex; align-items: center; justify-content: center">明</div><div style="font-size: 13px; line-height: 1.35"><div style="font-weight: 600">王小明</div><div style="color: #5B6270">財務部 · 新竹</div></div></div>
-</div>
-</header>
-<section style="margin-top: 26px; display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
+<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box"><section style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
 <div><div class="meta">Dashboard</div><h1 style="margin: 4px 0 0; font-size: 26px">早安，小明</h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px">2 件簽核、3 件待辦，其中 1 件簽核今天到期。</p></div>
 <div style="display: flex; gap: 8px"><a class="sb" href="#s-widgets">＋ 新增 widget</a><button class="sb">編輯版面</button></div>
 </section>
@@ -596,7 +631,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-agent" aria-label="AI Agent">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
 <div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">AI Agent <span style="font-size: 18px; color: #5B6270; font-weight: 500">Agent</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">和 TW$P 助理或各服務的 agent 對話，也可以交辦在背景完成的工作。agent 只能用你本來就有的權限，每一步做了什麼都看得到；要改動資料前一定先讓你確認。</p></div>
 <div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">＋ 新對話</button><a class="btn" href="#s-catalog" style="display: inline-flex; align-items: center">瀏覽 Agent 目錄</a></div>
@@ -694,7 +729,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-approval" aria-label="簽核">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 
 <aside aria-label="簽核清單" style="flex: 1 1 300px; max-width: 320px; background: #fff; border-right: 1px solid #E3E6EB; padding: 20px 0">
 <div style="padding: 0 20px; font-size: 18px; font-weight: 700">簽核 <span style="font-size: 14px; color: #5B6270; font-weight: 500">Approval</span></div>
@@ -761,7 +796,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-task" aria-label="待辦">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
 <div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">待辦 <span style="font-size: 18px; color: #5B6270; font-weight: 500">Task</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">要由你或你的團隊完成的工作：自己建立的、別人指派的、IT 工單，以及簽核結束後自動產生的下一步。要你做「同意或退回」決定的事在 <a href="#s-approval">簽核 Approval</a>。</p></div>
 <div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">篩選</button><button class="btn p">＋ 新增待辦</button></div>
@@ -805,7 +840,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-chat" aria-label="訊息">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <aside aria-label="頻道與私訊" style="flex: 1 1 260px; max-width: 280px; background: #fff; border-right: 1px solid #E3E6EB; padding: 20px 12px; box-sizing: border-box">
 <div style="padding: 0 8px; font-size: 18px; font-weight: 700">訊息 <span style="font-size: 14px; color: #5B6270; font-weight: 500">Chat</span></div>
 <div style="padding: 14px 8px 6px; font-size: 12px; font-weight: 600; color: #5B6270">頻道</div>
@@ -836,7 +871,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-km" aria-label="文件">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <aside aria-label="文件空間" style="flex: 1 1 250px; max-width: 270px; background: #fff; border-right: 1px solid #E3E6EB; padding: 20px 12px; box-sizing: border-box; font-size: 14px">
 <div style="padding: 0 8px; font-size: 18px; font-weight: 700">文件 <span style="font-size: 14px; color: #5B6270; font-weight: 500">KM</span></div>
 <label style="display: block; margin: 14px 8px 8px"><span style="position: absolute; left: -9999px">搜尋文件</span><input type="text" placeholder="搜尋文件" style="width: 100%; box-sizing: border-box; height: 40px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 0 10px; font: inherit; font-size: 14px"></label>
@@ -868,7 +903,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-drive" aria-label="檔案">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
 <div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">檔案 <span style="font-size: 18px; color: #5B6270; font-weight: 500">Drive</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">個人與頻道的雲端檔案集中在這裡。檔案跟著頻道的權限走，分享到頻道外會留下紀錄並提醒擁有者。</p></div>
 <div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">新增資料夾</button><button class="btn p">上傳</button></div>
@@ -885,7 +920,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-announce" aria-label="公告">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
 <div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">公告 <span style="font-size: 18px; color: #5B6270; font-weight: 500">Announce</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">公司、部門與頻道的公告。須確認已讀的公告會一直留在最上面，直到你按下「我知道了」。</p></div>
 <div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn p">發布公告</button></div>
@@ -910,7 +945,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-calendar" aria-label="行事曆">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
 <div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">行事曆 <span style="font-size: 18px; color: #5B6270; font-weight: 500">Calendar</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">個人、頻道與會議室的行事曆疊在一起看。別人的私人事件只顯示「忙碌」。</p></div>
 <div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">今天</button><button class="btn p">新增會議</button></div>
@@ -934,7 +969,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-widgets" aria-label="新增 widget">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
 <div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">新增 widget <span style="font-size: 18px; color: #5B6270; font-weight: 500">Widget gallery</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">每個已上架的服務都可以提供 widget。標「建議預設」的是平台依你的客群預先放進 Dashboard 的項目。你看到的清單只包含你有權使用的服務；加入後 widget 以你的身分讀取資料。</p></div>
 <div style="display: flex; gap: 8px; flex-wrap: wrap"><a class="btn" href="#s-main" style="display: inline-flex; align-items: center">回 Dashboard</a></div>
@@ -984,7 +1019,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-catalog" aria-label="服務目錄">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
 <h1 style="margin: 0; font-size: 26px">服務目錄</h1>
 <p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">公司所有內部服務都在這裡登錄。先找有沒有現成的，再決定要不要自己做。等級標示服務整合到什麼程度：L1 已登錄、L2 已整合、L3 已認證。</p>
@@ -1066,7 +1101,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-servicedetail" aria-label="服務詳情與授權">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
 <a href="#s-catalog" style="font-size: 13px">← 服務目錄</a>
 <header style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
@@ -1124,7 +1159,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </main>
 </div>
 </section>
-<section class="screen" id="s-fo" aria-label="現場版（手機）"><div style="display:flex;justify-content:center;padding:32px 16px;background:#E9EBEF;min-height:calc(100vh - 57px);box-sizing:border-box"><div style="box-shadow:0 8px 30px rgba(20,23,28,.15);border-radius:24px;overflow:hidden;height:844px">
+<section class="screen" id="s-fo" aria-label="現場版（手機）"><div style="display:flex;justify-content:center;padding:32px 16px;background:#E9EBEF;min-height:calc(100vh - 113px);box-sizing:border-box"><div style="box-shadow:0 8px 30px rgba(20,23,28,.15);border-radius:24px;overflow:hidden;height:844px">
 <div style="width: 390px; height: 844px; box-sizing: border-box; background: #F5F6F8; font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; display: flex; flex-direction: column; overflow: hidden">
 <header style="background: #14171C; color: #fff; padding: 20px 20px 18px">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 13px; color: #C9CED8">新竹三廠 · B 線</span><button aria-label="切換語言" style="font: inherit; font-size: 13px; color: #fff; background: #2B303A; border: 0; border-radius: 999px; padding: 6px 12px">中文 ▾</button></div>
@@ -1158,7 +1193,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </div></div></section>
 <section class="screen" id="s-rd" aria-label="RD 首頁">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
 <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px">
 <div><h1 style="margin: 0; font-size: 26px">早安，柏翰</h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px">研發一處 · 先進製程整合部 · 蝕刻模組</p></div>
@@ -1233,7 +1268,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-hr" aria-label="人事異動">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box">
 <div style="font-size: 13px; color: #5B6270">人事 › 異動預覽</div>
 <h1 style="margin: 6px 0 0; font-size: 26px">吳俊傑 調任 新竹三廠 生管處長</h1>
@@ -1266,7 +1301,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-itconsole" aria-label="服務上架主控台">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px)">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px)">
 <header style="background: #fff; border-bottom: 1px solid #E3E6EB; padding: 14px 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px">
 <div style="display: flex; gap: 12px; align-items: center"><div style="font-weight: 600">開發者主控台</div><span style="font-size: 13px; color: #5B6270">供應鏈系統組</span></div>
 <nav aria-label="主控台選單" style="display: flex; gap: 20px; font-size: 14px"><a href="#" style="color: #14171C; font-weight: 600">我的服務</a><a href="#" style="color: #5B6270">共用能力</a><a href="#" style="color: #5B6270">文件</a><a href="#" style="color: #5B6270">審查佇列</a></nav>
@@ -1327,7 +1362,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-channel" aria-label="專案頻道">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
 <a href="#" style="font-size: 13px">← 我的頻道</a>
 <header style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
@@ -1424,7 +1459,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-orgchannel" aria-label="組織頻道">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 48px; box-sizing: border-box">
 <a href="#" style="font-size: 13px">← 我的頻道</a>
 <header style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
@@ -2004,7 +2039,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-navrules" aria-label="側欄規則">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 57px); display: flex; flex-wrap: wrap">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
 <main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
 <div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">側欄規則：服務變多與 RWD <span style="font-size: 18px; color: #5B6270; font-weight: 500">Navigation rules</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">核心服務增加或螢幕變小時，側欄怎麼收。畫面中的數字是示意。</p></div>
 <div style="display: flex; gap: 8px; flex-wrap: wrap"></div>
@@ -2012,6 +2047,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start"><figure class="card" style="margin: 0; padding: 16px; flex: 0 1 460px; min-width: 0"><figcaption><div style="font-weight: 700; font-size: 15px">桌機 ≥ 1024 px</div><div class="meta" style="margin-top: 2px">直式側欄：9 個核心＋釘選＋更多服務</div></figcaption><div style="margin-top: 12px"><div style="display: flex; gap: 10px; height: 590px; border: 1px solid #E3E6EB; border-radius: 10px; overflow: hidden; background: #F5F6F8"><div style="background: #fff; border-right: 1px solid #E3E6EB; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px"><div style="width: 28px; height: 28px; border-radius: 7px; background: #2A4FD7; color: #fff; font-size: 8px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 4px">TW$P</div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">AI Agent</div></div><div style="background: #EEF2FF; color: #2A4FD7; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">Dashboard</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"><span style="position: absolute; top: -4px; right: -8px; min-width: 16px; height: 16px; border-radius: 8px; background: #C2410C; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; padding: 0 4px; box-sizing: border-box">2</span></span><div style="margin-top: 2px">簽核</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"><span style="position: absolute; top: -4px; right: -8px; min-width: 16px; height: 16px; border-radius: 8px; background: #C2410C; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; padding: 0 4px; box-sizing: border-box">3</span></span><div style="margin-top: 2px">待辦</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">訊息</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">文件</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">檔案</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"><span style="position: absolute; top: -4px; right: -8px; min-width: 16px; height: 16px; border-radius: 8px; background: #C2410C; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; padding: 0 4px; box-sizing: border-box">1</span></span><div style="margin-top: 2px">公告</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">行事曆</div></div><div style="width: 36px; height: 1px; background: #E3E6EB; margin: 4px 0"></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">研發</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">更多服務</div></div></div><div style="flex: 1; padding: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-content: start"><div style="height: 90px; background: #fff; border: 1px solid #E3E6EB; border-radius: 8px; grid-column: span 2"></div><div style="height: 70px; background: #fff; border: 1px solid #E3E6EB; border-radius: 8px"></div><div style="height: 70px; background: #fff; border: 1px solid #E3E6EB; border-radius: 8px"></div></div></div></div></figure><figure class="card" style="margin: 0; padding: 16px; flex: 0 1 300px; min-width: 0"><figcaption><div style="font-weight: 700; font-size: 15px">平板 600–1023 px</div><div class="meta" style="margin-top: 2px">直式側欄只留前 5 個，其餘收進「更多」</div></figcaption><div style="margin-top: 12px"><div style="display: flex; gap: 10px; height: 590px; border: 1px solid #E3E6EB; border-radius: 10px; overflow: hidden; background: #F5F6F8"><div style="background: #fff; border-right: 1px solid #E3E6EB; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px"><div style="width: 28px; height: 28px; border-radius: 7px; background: #2A4FD7; color: #fff; font-size: 8px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 4px">TW$P</div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">AI Agent</div></div><div style="background: #EEF2FF; color: #2A4FD7; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">Dashboard</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"><span style="position: absolute; top: -4px; right: -8px; min-width: 16px; height: 16px; border-radius: 8px; background: #C2410C; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; padding: 0 4px; box-sizing: border-box">2</span></span><div style="margin-top: 2px">簽核</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"><span style="position: absolute; top: -4px; right: -8px; min-width: 16px; height: 16px; border-radius: 8px; background: #C2410C; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; padding: 0 4px; box-sizing: border-box">3</span></span><div style="margin-top: 2px">待辦</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">訊息</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 56px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"><span style="position: absolute; top: -4px; right: -8px; min-width: 16px; height: 16px; border-radius: 8px; background: #C2410C; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; padding: 0 4px; box-sizing: border-box">1</span></span><div style="margin-top: 2px">更多</div></div></div><div style="flex: 1; padding: 10px; display: grid; gap: 8px; align-content: start"><div style="height: 90px; background: #fff; border: 1px solid #E3E6EB; border-radius: 8px"></div><div style="height: 70px; background: #fff; border: 1px solid #E3E6EB; border-radius: 8px"></div></div></div></div></figure><figure class="card" style="margin: 0; padding: 16px; flex: 0 1 260px; min-width: 0"><figcaption><div style="font-weight: 700; font-size: 15px">手機 < 600 px</div><div class="meta" style="margin-top: 2px">底部列 5 格；「更多」打開完整清單</div></figcaption><div style="margin-top: 12px"><div style="width: 230px; height: 590px; border: 1px solid #E3E6EB; border-radius: 22px; overflow: hidden; background: #F5F6F8; display: flex; flex-direction: column; margin: 0 auto"><div style="flex: 1; padding: 10px; display: grid; gap: 8px; align-content: start"><div style="height: 80px; background: #fff; border: 1px solid #E3E6EB; border-radius: 8px"></div><div style="height: 60px; background: #fff; border: 1px solid #E3E6EB; border-radius: 8px"></div><div style="height: 60px; background: #fff; border: 1px solid #E3E6EB; border-radius: 8px"></div></div><div style="background: #fff; border-top: 1px solid #E3E6EB; display: flex; justify-content: space-around; padding: 4px 0 8px"><div style="background: #EEF2FF; color: #2A4FD7; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 42px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">總覽</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 42px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"><span style="position: absolute; top: -4px; right: -8px; min-width: 16px; height: 16px; border-radius: 8px; background: #C2410C; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; padding: 0 4px; box-sizing: border-box">2</span></span><div style="margin-top: 2px">簽核</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 42px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"><span style="position: absolute; top: -4px; right: -8px; min-width: 16px; height: 16px; border-radius: 8px; background: #C2410C; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; padding: 0 4px; box-sizing: border-box">3</span></span><div style="margin-top: 2px">待辦</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 42px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"></span><div style="margin-top: 2px">訊息</div></div><div style="color: #5B6270; border-radius: 8px; padding: 6px 2px; font-size: 11px; text-align: center; width: 42px"><span style="position: relative; display: inline-block; width: 18px; height: 18px; border-radius: 5px; border: 1.6px solid currentColor"><span style="position: absolute; top: -4px; right: -8px; min-width: 16px; height: 16px; border-radius: 8px; background: #C2410C; color: #fff; font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; padding: 0 4px; box-sizing: border-box">1</span></span><div style="margin-top: 2px">更多</div></div></div></div></div></figure></div>
 <section class="card" style="margin-top: 20px; padding: 20px" aria-labelledby="navrules-nr-h"><h2 id="navrules-nr-h" style="margin: 0 0 12px; font-size: 16px">規則</h2><ol style="margin: 0; padding-left: 22px; font-size: 14px; line-height: 1.75">
 <li><b>側欄是平台共用框架</b>：每個桌機畫面都是同一份側欄、同一順序，固定在最左邊，不隨頁面捲動，也不因頁面不同而少掉圖示。</li>
+<li><b>平台 header 也是共用框架</b>：每個畫面上方都有同一條 header，由左到右是搜尋（或直接問 TW$P 助理）、通知鈴鐺、個人選單，不隨頁面捲動。服務自己的標題與按鈕放在內容區，不放進 header。</li>
 <li><b>核心服務上限 9 個</b>（AI Agent、Dashboard 加 7 個服務），由平台決定，不隨服務增加而變長。新的平台服務先進「更多服務」，要升格成核心得經平台治理決定。</li>
 <li><b>釘選最多 3 個</b>（管理員依客群預設＋使用者自選）。超過時，請使用者先取消一個。</li>
 <li><b>空間不夠時從下往上收</b>：視窗太矮或太窄時，依序把釘選、再把排在後面的核心服務收進「更多」，不出現捲軸。</li>
@@ -2502,6 +2538,7 @@ render();})();
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.21-8',t:'2026-12-21 23:17',topic:'sidebar',title:'新增全站共用的平台 header',added:[],changed:['s-main','s-navrules'],note:'原本只有 Dashboard 有搜尋、通知與個人資訊。改成每個畫面共用同一條 header：搜尋、通知鈴鐺、個人選單，固定在上方。個人資訊會依示意畫面的客群切換。其他畫面的主體內容不變。'},
  {v:'2026.12.21-7',t:'2026-12-21 23:12',topic:'ai-agent',title:'AI Agent 參考各家做法改版；新增 AI Agent 參考對照',added:['s-agentref'],changed:['s-agent'],note:'參考 Google、Microsoft、Claude、Grok、Meta 的 agent：AI Agent 頁加上執行過程、交辦中的工作（需要你決定／進行中／已完成／失敗）、最近對話、排程任務、每個 agent 的讀寫範圍，以及依影響範圍分四級的確認規則。新的參考對照頁附 18 筆出處。'},
  {v:'2026.12.21-6',t:'2026-12-21 23:10',topic:'sidebar',title:'左側主選單改為全站固定的共用框架',added:[],changed:['s-navrules','s-itconsole'],note:'原本每個畫面各有一份側欄，有些頁沒有、釘選圖示也不一致。改成全站共用一份：固定在最左邊、不隨頁面捲動，每頁圖示與順序相同（釘選區同時示範「研發」與「人事」）。IT 主控台頁首不再重複標誌。其他畫面的主體內容不變。'},
  {v:'2026.12.21-5',t:'2026-12-21 23:03',topic:'meta',title:'修正頂部選單的目前畫面標示',added:[],changed:['s-topics'],note:'切換畫面後，頂部選單會立即標出目前所在的畫面，不必重新整理。議題目錄的說明改為文件庫是公開 repo。其他畫面內容不變。'},
@@ -2547,7 +2584,7 @@ var TOPICS=[
   docs:[['設計更新：簽核、待辦與 Dashboard','docs/design/2026-12-20-approval-task-dashboard.md']]},
  {id:'sidebar',name:'左側主選單與核心服務',status:'設計稿',sum:'側欄：AI Agent、Dashboard＋7 個核心服務，依客群釘選最多 3 個，其他進「更多服務」；服務變多與 RWD 時由下往上收。',
   screens:[['s-main','左側欄：AI Agent、Dashboard、7 個核心服務、分隔線下的釘選區、更多服務'],['s-navrules','服務變多與 RWD：桌機 9 格、平板 5 格、手機底部 5 格'],['s-agent','AI Agent：以誰的身分執行、動作前先確認'],[['s-chat','s-km','s-drive','s-announce','s-calendar'],'其他 5 個核心服務的示意頁：側欄每一格都點得進去，未處理數量以紅色徽章標示'],['s-rd','釘選示範：RD 釘「研發」'],['s-hr','釘選示範：HR 釘「人事」']],
-  docs:[['設計更新：左側主選單','docs/design/2026-12-20-sidebar-core-services.md'],['設計更新：簽核、待辦與 Dashboard','docs/design/2026-12-20-approval-task-dashboard.md']]},
+  docs:[['設計更新：平台共用框架','docs/design/2026-12-21-platform-shell.md'],['設計更新：左側主選單','docs/design/2026-12-20-sidebar-core-services.md'],['設計更新：簽核、待辦與 Dashboard','docs/design/2026-12-20-approval-task-dashboard.md']]},
  {id:'channel',name:'動態頻道',status:'設計稿',sum:'啟用了聊天的共用群組：一個頻道綁定行事曆、文件、檔案、待辦與聊天，並可作為公告的發送對象。',
   screens:[['s-channel','成員與服務存取表：每人一個頻道角色，擁有者逐服務調整（＊為與預設不同）'],['s-orgchannel','組織頻道：人資異動自動加入或移出成員，課長確認角色與資料移交']],
   docs:[['設計更新：動態頻道','docs/design/2026-12-20-dynamic-channel.md'],['權限模型平台對照','docs/權限模型平台對照.md'],['公告服務權限情境','docs/公告服務權限情境.md'],['行事曆服務權限情境','docs/行事曆服務權限情境.md']]},
@@ -2623,6 +2660,10 @@ window.addEventListener('hashchange',upd);upd();
 function show(){if(location.hash==='#s-capabilities'){history.replaceState(null,'','#s-philosophy')}var id=(location.hash||'#s-main').slice(1);if(!document.getElementById(id)||!/^s-/.test(id))id='s-main';
 document.querySelectorAll('.screen').forEach(function(e){e.classList.toggle('on',e.id===id)});
 document.querySelectorAll('.top nav a,.ng-menu a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+id)});
+/* header 的個人資料：示意畫面以哪個客群的身分在看，就顯示誰 */
+var ME={'s-rd':['翰','柏翰','研發一處'],'s-hr':['人','人資專員','人資處'],'s-itconsole':['宏','周建宏','供應鏈系統組'],'s-channel':['傑','吳俊傑','新竹三廠'],'s-orgchannel':['傑','吳俊傑','財務部 · 課長']}[id]||['明','王小明','財務部 · 新竹'];
+document.querySelector('#twsp-me .av').textContent=ME[0];[['#twsp-me .nm b',1],['#twsp-me .nm small',2],['#twsp-me-p .mn',1],['#twsp-me-p .md',2]].forEach(function(x){document.querySelector(x[0]).textContent=ME[x[1]]});
+document.getElementById('twsp-me').setAttribute('aria-label','個人選單：'+ME[1]);
 /* 側欄標示目前位置：RAIL 把沒有自己一格的畫面歸到所屬服務；設計說明、導覽與 FO 手機版不標示 */
 var RAIL={'s-widgets':'s-main','s-channel':'s-chat','s-orgchannel':'s-chat','s-servicedetail':'s-catalog','s-itconsole':'s-catalog'};
 document.querySelectorAll('#twsp-rail .nav').forEach(function(a){if(a.getAttribute('href')==='#'+(RAIL[id]||id)){a.setAttribute('aria-current','page');var r=a.parentNode;if(r.scrollWidth>r.clientWidth)r.scrollLeft=a.offsetLeft-r.clientWidth/2+34}else a.removeAttribute('aria-current')});
@@ -2630,6 +2671,23 @@ setTimeout(function(){window.scrollTo(0,0)},0);}
 window.addEventListener('hashchange',show);show();
 document.addEventListener('click',function(e){var a=e.target.closest('a[href="#"]');if(a)e.preventDefault();});
 window.addEventListener('load',function(){setTimeout(function(){window.scrollTo(0,0)},0)});
+</script>
+<script>
+(function(){
+/* ===== 共用框架：header 的通知與個人選單 ===== */
+var hd=document.getElementById('twsp-head'),bs=[].slice.call(hd.querySelectorAll('.hb'));
+function pn(b){return document.getElementById(b.getAttribute('aria-controls'))}
+function set(b,o){b.setAttribute('aria-expanded',o);pn(b).hidden=!o}
+function shut(x){bs.forEach(function(b){if(b!==x)set(b,false)})}
+bs.forEach(function(b){b.addEventListener('click',function(){var o=pn(b).hidden;shut(b);set(b,o)})});
+document.addEventListener('click',function(e){if(!e.target.closest('#twsp-head .hw'))shut()});
+hd.addEventListener('click',function(e){if(e.target.closest('.hp a'))shut()});
+window.addEventListener('hashchange',function(){shut()});
+document.addEventListener('keydown',function(e){
+ if(e.key==='Escape'){var o=bs.filter(function(b){return !pn(b).hidden})[0];if(o){shut();o.focus()}}
+ if((e.ctrlKey||e.metaKey)&&!e.altKey&&!e.shiftKey&&e.key.toLowerCase()==='k'){e.preventDefault();document.getElementById('twsp-q').focus()}
+});
+})();
 </script>
 <script>
 (function(){
@@ -2715,7 +2773,7 @@ function el(t,p,kids){var x=document.createElement(t);p=p||{};Object.keys(p).for
 function btn(t,c,f,p){return el('button',Object.assign({type:'button','class':c||null,text:t,on:{click:f}},p||{}))}
 function fmt(s){var d=new Date(s);function z(n){return('0'+n).slice(-2)}return d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())+' '+z(d.getHours())+':'+z(d.getMinutes())}
 function squash(s){return String(s||'').replace(/\s+/g,' ').trim().slice(0,60)}
-var RL=document.getElementById('twsp-rail');
+var RL=document.getElementById('twsp-rail'),HD=document.getElementById('twsp-head');
 function screenEl(){return document.querySelector('.screen.on')}
 function scrName(id){var s=document.getElementById(id);return s?s.getAttribute('aria-label')||id:id}
 function version(){var v=document.querySelector('#mt-log .mt-ver');return v?v.textContent:''}
@@ -2724,7 +2782,7 @@ function version(){var v=document.querySelector('#mt-log .mt-ver');return v?v.te
 function pathOf(x,root){var p=[];while(x&&x!==root){p.unshift(x.tagName.toLowerCase()+':nth-child('+([].indexOf.call(x.parentNode.children,x)+1)+')');x=x.parentElement}return p.join('>')}
 function find(n){
  var root=document.getElementById(n.screen);if(!root||!n.sel)return null;
- var x=null,ir=n.sel.indexOf('@rail>')===0;if(ir)root=RL;try{x=root.querySelector(':scope>'+(ir?n.sel.slice(6):n.sel))}catch(e){}
+ var x=null,ir=/^@(rail|head)>/.test(n.sel);if(ir)root=n.sel[1]==='r'?RL:HD;try{x=root.querySelector(':scope>'+(ir?n.sel.slice(6):n.sel))}catch(e){}
  if(x&&squash(x.textContent)===n.txt)return x;
  if(!n.txt)return null;
  var tag=n.sel.split('>').pop().split(':')[0],hit=[].filter.call(root.getElementsByTagName(tag),function(y){return squash(y.textContent)===n.txt});
@@ -2747,13 +2805,13 @@ function toast(s){tst.textContent=s;tst.hidden=false;clearTimeout(tt);tt=setTime
 /* ---------- 選位置 ---------- */
 function startPick(){if(!edit.hidden)return;closePanel();picking=true;hint.hidden=false;bar.hidden=true;document.body.classList.add('nt-picking')}
 function stopPick(){picking=false;hint.hidden=true;bar.hidden=false;box.hidden=true;document.body.classList.remove('nt-picking')}
-function target(e){var s=screenEl(),x=e.target;if(!s||!x.closest||x===s||x===RL||!(s.contains(x)||RL.contains(x)))return null;var v=x.closest('svg');if(v&&v.parentElement!==s)x=v.parentElement;return x}
+function target(e){var s=screenEl(),x=e.target;if(!s||!x.closest||x===s||x===RL||x===HD||!(s.contains(x)||RL.contains(x)||HD.contains(x)))return null;var v=x.closest('svg');if(v&&v.parentElement!==s)x=v.parentElement;return x}
 window.addEventListener('click',function(e){
  if(!picking||root.contains(e.target))return;
  var x=target(e);if(!x){if(e.target.closest&&e.target.closest('.top'))stopPick();return}
  e.preventDefault();e.stopPropagation();
  var r=x.getBoundingClientRect(),f=function(v,a,b){return b?Math.round(Math.min(1,Math.max(0,(v-a)/b))*1000)/1000:0},s=screenEl();
- stopPick();openEdit({screen:s.id,sel:RL.contains(x)?'@rail>'+pathOf(x,RL):pathOf(x,s),txt:squash(x.textContent),rx:f(e.clientX,r.left,r.width),ry:f(e.clientY,r.top,r.height)});
+ stopPick();openEdit({screen:s.id,sel:RL.contains(x)?'@rail>'+pathOf(x,RL):HD.contains(x)?'@head>'+pathOf(x,HD):pathOf(x,s),txt:squash(x.textContent),rx:f(e.clientX,r.left,r.width),ry:f(e.clientY,r.top,r.height)});
 },true);
 window.addEventListener('pointermove',function(e){if(!picking||e.pointerType==='touch')return;var x=target(e);box.hidden=!x;if(x){var r=x.getBoundingClientRect();box.style.cssText='left:'+r.left+'px;top:'+r.top+'px;width:'+r.width+'px;height:'+r.height+'px'}},{passive:true});
 window.addEventListener('keydown',function(e){if(e.key!=='Escape')return;if(picking)stopPick();else if(!edit.hidden)closeEdit();else if(!panel.hidden)closePanel()});
@@ -2794,7 +2852,7 @@ function drawPins(){
  place();
 }
 function num(n){return live().filter(function(x){return x.screen===n.screen}).sort(function(a,b){return a.ct<b.ct?-1:1}).indexOf(n)+1}
-var raf=0;function place(){raf=0;pins.forEach(function(p){var r=p[1].getBoundingClientRect(),l=r.left+p[0].rx*r.width,t=r.top+p[0].ry*r.height;var off=!r.width||t<60||t>innerHeight+28||l<0||l>innerWidth||clipped(p[1],l,t);p[2].hidden=off;p[2].style.left=Math.min(l,innerWidth-30)+'px';p[2].style.top=Math.max(t,86)+'px'})}
+var raf=0;function place(){raf=0;pins.forEach(function(p){var r=p[1].getBoundingClientRect(),l=r.left+p[0].rx*r.width,t=r.top+p[0].ry*r.height;var off=!r.width||t<(p[0].sel.charAt(0)==='@'?60:113)||t>innerHeight+28||l<0||l>innerWidth||clipped(p[1],l,t);p[2].hidden=off;p[2].style.left=Math.min(l,innerWidth-30)+'px';p[2].style.top=Math.max(t,86)+'px'})}
 function queue(){if(!raf)raf=requestAnimationFrame(place)}
 window.addEventListener('scroll',queue,{capture:true,passive:true});window.addEventListener('resize',queue);
 window.addEventListener('hashchange',function(){if(picking)stopPick();setTimeout(render,0)});
