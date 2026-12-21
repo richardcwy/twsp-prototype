@@ -1813,7 +1813,12 @@ body.nt-picking .screen.on{cursor:crosshair}
 <rect x="730.0" y="312" width="30" height="24" rx="6" fill="#2A4FD7"/>
 <text x="745.0" y="328.5" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
 <text x="768.0" y="329" font-size="15" font-weight="700" fill="#14171C" text-anchor="start">開放 API</text>
-<text x="730.0" y="354" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">API 網關、token、scope 校驗、按應用與用戶限流、版本治理</text>
+<rect x="730.0" y="334" width="200.0" height="24" rx="6" fill="#EEF2FF"/>
+<text x="738.0" y="350.5" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">4-1</text>
+<text x="762.5" y="350.5" font-size="12" font-weight="600" fill="#2A4FD7" text-anchor="start">API 閘道與標準：AIP、限流</text>
+<rect x="938.0" y="334" width="230.0" height="24" rx="6" fill="#EEF2FF"/>
+<text x="946.0" y="350.5" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">4-2</text>
+<text x="970.5" y="350.5" font-size="12" font-weight="600" fill="#2A4FD7" text-anchor="start">Hooks：掛載點、worker、自動化</text>
 <rect x="170" y="394" width="1080" height="340" rx="12" fill="#FAFBFC" stroke="#E3E6EB" stroke-width="1"/>
 <text x="186" y="420" font-size="14" font-weight="700" fill="#2A4FD7" text-anchor="start">共用服務</text>
 <text x="252" y="420" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">5-1 到 5-8 為其他服務共用的能力；6、7、10、11 支撐它們</text>
@@ -2031,9 +2036,9 @@ body.nt-picking .screen.on{cursor:crosshair}
 <text x="500" y="1010" font-size="12" font-weight="400" fill="#3F4654" text-anchor="start">已拍板的選擇（GAM、NATS、IAM 分層、公司 IM）</text>
 <rect x="820" y="995" width="40" height="20" rx="5" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-dasharray="5 4"/>
 <text x="870" y="1010" font-size="12" font-weight="400" fill="#3F4654" text-anchor="start">不在目錄內：業務應用與外部既有系統</text>
-<text x="60" y="1042" font-size="12" font-weight="400" fill="#3F4654" text-anchor="start">SP 的 17 項基礎能力全部有對應；SP #1–#3 合併為 1 IAM；5-3、5-7、5-8（SP 列為應用）改列為共用服務，5-6 聊天由公司 IM 提供；1-3、3-2、12、14 為新增。</text>
-<text x="60" y="1062" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">出處：〈TW$P Platform Philosophy〉v0.12（2026-12-21），各項範圍、已定方向、待決定與註腳見該文件。編號：大項 1–14，子項如 1-3、5-3。</text>
-<text x="1560" y="1118" font-size="11" font-weight="400" fill="#5B6270" text-anchor="end">TW$P · Platform Philosophy · 2026-12-20</text>
+<text x="60" y="1042" font-size="12" font-weight="400" fill="#3F4654" text-anchor="start">SP 的 17 項基礎能力全部有對應；SP #1–#3 合併為 1 IAM；5-3、5-7、5-8（SP 列為應用）改列為共用服務，5-6 聊天由公司 IM 提供；1-3、3-2、4-2、12、14 為新增。</text>
+<text x="60" y="1062" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">出處：〈TW$P Platform Philosophy〉v0.13（2026-12-21），各項範圍、已定方向、待決定與註腳見該文件。編號：大項 1–14，子項如 1-3、5-3。</text>
+<text x="1560" y="1118" font-size="11" font-weight="400" fill="#5B6270" text-anchor="end">TW$P · Platform Philosophy · 2026-12-21</text>
 </svg>
 </div>
 </div>
@@ -2538,6 +2543,7 @@ render();})();
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.21-9',t:'2026-12-21 23:30',topic:'capabilities',title:'能力 4 拆成 4-1 API 閘道與標準、4-2 Hooks',added:[],changed:['s-philosophy'],note:'架構圖的「4 開放 API」改成兩個子項：4-1 API 閘道與標準（AIP、限流）、4-2 Hooks（共用服務開出掛載點，各團隊的 worker 掛上來）。Hooks 構想由 J 提出；出處更新為〈TW$P Platform Philosophy〉v0.13。'},
  {v:'2026.12.21-8',t:'2026-12-21 23:17',topic:'sidebar',title:'新增全站共用的平台 header',added:[],changed:['s-main','s-navrules'],note:'原本只有 Dashboard 有搜尋、通知與個人資訊。改成每個畫面共用同一條 header：搜尋、通知鈴鐺、個人選單，固定在上方。個人資訊會依示意畫面的客群切換。其他畫面的主體內容不變。'},
  {v:'2026.12.21-7',t:'2026-12-21 23:12',topic:'ai-agent',title:'AI Agent 參考各家做法改版；新增 AI Agent 參考對照',added:['s-agentref'],changed:['s-agent'],note:'參考 Google、Microsoft、Claude、Grok、Meta 的 agent：AI Agent 頁加上執行過程、交辦中的工作（需要你決定／進行中／已完成／失敗）、最近對話、排程任務、每個 agent 的讀寫範圍，以及依影響範圍分四級的確認規則。新的參考對照頁附 18 筆出處。'},
  {v:'2026.12.21-6',t:'2026-12-21 23:10',topic:'sidebar',title:'左側主選單改為全站固定的共用框架',added:[],changed:['s-navrules','s-itconsole'],note:'原本每個畫面各有一份側欄，有些頁沒有、釘選圖示也不一致。改成全站共用一份：固定在最左邊、不隨頁面捲動，每頁圖示與順序相同（釘選區同時示範「研發」與「人事」）。IT 主控台頁首不再重複標誌。其他畫面的主體內容不變。'},
@@ -2573,9 +2579,9 @@ var TOPICS=[
  {id:'rd-home',name:'RD 首頁：半導體研發情境',status:'設計稿',sum:'RD 是半導體製造的研發人員：首頁集中量測、實驗、論文與研究成果，並把資料分級寫在畫面上。',
   screens:[['s-rd','側欄釘選「研發」（燒瓶圖示）；待辦（量測判讀、DOE 審查、對外發表審查、機台預約）、我的實驗、最新量測表（機密標籤）、論文與研究成果、研發常用、用程式分析量測資料']],
   docs:[['設計更新：RD 首頁半導體研發情境','docs/design/2026-12-20-rd-semiconductor.md']]},
- {id:'capabilities',name:'Platform Philosophy',status:'討論稿 v0.12',sum:'TW$P 平台的高層次設計準則：14 項能力、編號與依賴順序；細節展開在各能力章節。',
+ {id:'capabilities',name:'Platform Philosophy',status:'討論稿 v0.13',sum:'TW$P 平台的高層次設計準則：14 項能力、編號與依賴順序；細節展開在各能力章節。',
   screens:[['s-philosophy','14 項能力的分層（底座 → 開放層 → 共用服務）、橫跨各層的 8、12–14，以及 3-1／3-2 的拆分']],
-  docs:[['TW$P Platform Philosophy','docs/TWSP Platform Philosophy.md'],['能力 2 事件：NATS 導入與混用準則','docs/能力 2 事件 NATS 導入與混用準則.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md']]},
+  docs:[['TW$P Platform Philosophy','docs/TWSP Platform Philosophy.md'],['能力 2 事件：NATS 導入與混用準則','docs/能力 2 事件 NATS 導入與混用準則.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md'],['能力 4 開放 API（4-1）：安全閘道與共同貢獻','docs/能力 4 開放 API 安全閘道與共同貢獻.md'],['能力 4-2 Hooks：可掛載的自動化機制','docs/能力 4-2 Hooks 可掛載的自動化機制.md']]},
  {id:'devtiers',name:'開發者分層（1st／2nd／3rd party）',status:'討論稿',sum:'誰在 TW$P 上開發、產出什麼、審查多嚴。',
   screens:[['s-devtiers','三層定義、審查強度與晉升路徑，下方是四家平台對照'],['s-itconsole','3rd party 服務實際上架的步驟：L1 → L2 的自動檢查與資安審查']],
   docs:[['開發者分層架構','docs/開發者分層架構.md']]},
