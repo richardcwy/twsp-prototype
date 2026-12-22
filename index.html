@@ -2431,16 +2431,16 @@ body.nt-picking .screen.on{cursor:crosshair}
 <section class="screen" id="s-roadmap" aria-label="桌面與 Web 發展路線">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1600px; margin: 0 auto; padding: 32px 32px 48px; box-sizing: border-box">
 <div style="font-size: 13px; color: #2A4FD7; font-weight: 600">Roadmap</div>
-<p style="margin: 8px 0 16px; font-size: 15px; color: #3F4654; line-height: 1.7">現有的公司 IM 是 Windows 桌面軟體，TW$P 則以 Web 為基礎。路線分四個階段：2027 上半年先在桌面推出、下半年推出 Web、2028 起換掉桌面殼層。關鍵規則：2027 年 1 月起新功能一律用 Web 寫，在桌面 IM 裡用 WebView2 承載。窄螢幕可左右捲動圖表。</p>
+<p style="margin: 8px 0 16px; font-size: 15px; color: #3F4654; line-height: 1.7">現有的公司 IM 是 Windows 桌面軟體，TW$P 則以 Web 為基礎。時間軸分四個階段：2027 上半年先在桌面推出、下半年推出 Web、2028 起換掉桌面殼層。權限控管（IAM）是 2027 全年的主線，分四段交付；每個階段的內容刻意抓少，留出餘裕。窄螢幕可左右捲動圖表。</p>
 <div style="overflow-x: auto; border: 1px solid #E3E6EB; border-radius: 12px; background: #F5F6F8">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1014" role="img" aria-labelledby="rm-title" style="display:block;width:100%;min-width:1100px;height:auto" font-family="Inter, 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif">
-<title id="rm-title">桌面與 Web 發展路線：A 準備、B 桌面先行（2027 上半年）、C 推出 Web（2027 下半年）、D 桌面殼層換新（2028 起）；功能內容只寫一份 Web 程式，會更換的只有殼層</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1152" role="img" aria-labelledby="rm-title" style="display:block;width:100%;min-width:1100px;height:auto" font-family="Inter, 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif">
+<title id="rm-title">桌面與 Web 發展路線 v0.2：A 準備（權限控管規劃）、B 桌面先行（公告、行事曆、包裝既有待辦與文件、Dashboard）、C 推出 Web（含 Chat／IM）、D 桌面殼層換新；權限控管為 2027 全年主線，分四段交付</title>
 <defs><marker id="rm-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2A4FD7"/></marker></defs>
-<rect x="0" y="0" width="1600" height="1014" rx="0" fill="#F5F6F8"/>
+<rect x="0" y="0" width="1600" height="1152" rx="0" fill="#F5F6F8"/>
 <rect x="40" y="36" width="40" height="40" rx="10" fill="#2A4FD7"/>
 <text x="60" y="61" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">TW$P</text>
 <text x="96" y="66" font-size="32" font-weight="700" fill="#14171C" text-anchor="start">桌面與 Web 發展路線：先換內容，再換殼</text>
-<text x="40" y="104" font-size="15" font-weight="400" fill="#3F4654" text-anchor="start">依〈桌面與 Web 發展策略〉繪製。功能內容從 2027 年起只寫一份 Web 程式；會更換的只有承載它的殼層。</text>
+<text x="40" y="104" font-size="15" font-weight="400" fill="#3F4654" text-anchor="start">依〈桌面與 Web 發展策略〉v0.2 繪製。權限控管（IAM）是 2027 全年的主線，分四段交付；功能內容只寫一份 Web 程式，會更換的只有殼層。</text>
 <line x1="60" y1="206" x2="1566" y2="206" stroke="#2A4FD7" stroke-width="4" marker-end="url(#rm-arr)"/>
 <text x="239.0" y="172" font-size="14" font-weight="600" fill="#5B6270" text-anchor="middle">2026-12 ～ 2027-01</text>
 <rect x="164.0" y="189" width="150" height="34" rx="17" fill="#2A4FD7"/>
@@ -2462,114 +2462,136 @@ body.nt-picking .screen.on{cursor:crosshair}
 <text x="1174.0" y="244" font-size="12" font-weight="700" fill="#15803D" text-anchor="middle">檢查點 ③</text>
 <path d="M1530,193 L1543,206 L1530,219 L1517,206 z" fill="#FFFFFF" stroke="#15803D" stroke-width="3"/>
 <text x="1530" y="244" font-size="12" font-weight="700" fill="#15803D" text-anchor="middle">檢查點 ④</text>
-<rect x="60" y="262" width="358" height="344" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<rect x="60" y="262" width="358" height="428" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
 <rect x="76" y="278" width="30" height="26" rx="6" fill="#2A4FD7"/>
 <text x="91" y="296" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
 <text x="116" y="297" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">準備</text>
 <rect x="76" y="318" width="326" height="46" rx="8" fill="#EEF2FF"/>
 <text x="88" y="337" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">使用者看到</text>
-<text x="88" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">尚無變化，平台與 IM 團隊先訂介面</text>
-<text x="76" y="392" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">該做什麼</text>
-<circle cx="82" cy="413.5" r="3" fill="#2A4FD7"/>
-<text x="92" y="418" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">殼層技術選型：IM 能否嵌入 WebView2</text>
-<circle cx="82" cy="440.5" r="3" fill="#2A4FD7"/>
-<text x="92" y="445" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">JSAPI 規格：同一份規格，三種實作</text>
-<circle cx="82" cy="467.5" r="3" fill="#2A4FD7"/>
-<text x="92" y="472" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">互動卡片格式：宣告式 JSON</text>
-<circle cx="82" cy="494.5" r="3" fill="#2A4FD7"/>
-<text x="92" y="499" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">深連結格式：每個頁面有穩定網址</text>
-<circle cx="82" cy="521.5" r="3" fill="#2A4FD7"/>
-<text x="92" y="526" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">與 IM 團隊談定容器、橋接、側欄入口</text>
-<line x1="76" y1="544" x2="402" y2="544" stroke="#EEF0F3"/>
-<rect x="76" y="556" width="326" height="34" rx="8" fill="#E8F5EC"/>
-<path d="M92,566 L99,573 L92,580 L85,573 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
-<text x="106" y="578" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ①　IM 團隊協議與 JSAPI 規格定案</text>
-<rect x="434" y="262" width="358" height="344" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="88" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">尚無變化；先把權限控管規劃好</text>
+<rect x="76" y="386" width="326" height="114" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
+<text x="88" y="408" font-size="12" font-weight="700" fill="#A15C00" text-anchor="start">權限控管（IAM）</text>
+<circle cx="92" cy="429.5" r="3" fill="#A15C00"/>
+<text x="102" y="434" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">IAM 整體架構與 2027 分段計畫</text>
+<circle cx="92" cy="455.5" r="3" fill="#A15C00"/>
+<text x="102" y="460" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">權限模型定稿：護欄＋三層＋三個橫切面</text>
+<circle cx="92" cy="481.5" r="3" fill="#A15C00"/>
+<text x="102" y="486" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">與 GAM 團隊釐清群組與組織資料</text>
+<text x="76" y="530" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">其他</text>
+<circle cx="82" cy="551.5" r="3" fill="#2A4FD7"/>
+<text x="92" y="556" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">與 IM 團隊談定 WebView2 容器與側欄入口</text>
+<line x1="76" y1="628" x2="402" y2="628" stroke="#EEF0F3"/>
+<rect x="76" y="640" width="326" height="34" rx="8" fill="#E8F5EC"/>
+<path d="M92,650 L99,657 L92,664 L85,657 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<text x="106" y="662" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ①　IAM 規劃與權限模型定案</text>
+<rect x="434" y="262" width="358" height="428" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
 <rect x="450" y="278" width="30" height="26" rx="6" fill="#2A4FD7"/>
 <text x="465" y="296" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
 <text x="490" y="297" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">桌面先行</text>
 <rect x="450" y="318" width="326" height="46" rx="8" fill="#EEF2FF"/>
 <text x="462" y="337" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">使用者看到</text>
-<text x="462" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">桌面 IM 裡多出 TW$P 的入口與功能</text>
-<text x="450" y="392" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">該做什麼</text>
-<circle cx="456" cy="413.5" r="3" fill="#2A4FD7"/>
-<text x="466" y="418" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">底座：IAM、NATS、應用註冊、API 網關、審計</text>
-<circle cx="456" cy="440.5" r="3" fill="#2A4FD7"/>
-<text x="466" y="445" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">首批功能：5-1 通知卡片、5-7 公告、5-2 待辦</text>
-<circle cx="456" cy="467.5" r="3" fill="#2A4FD7"/>
-<text x="466" y="472" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">側欄放 7 個核心服務入口，未完成先隱藏</text>
-<circle cx="456" cy="494.5" r="3" fill="#2A4FD7"/>
-<text x="466" y="499" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">新功能一律用 Web 寫，以 WebView2 嵌入</text>
-<line x1="450" y1="544" x2="776" y2="544" stroke="#EEF0F3"/>
-<rect x="450" y="556" width="326" height="34" rx="8" fill="#E8F5EC"/>
-<path d="M466,566 L473,573 L466,580 L459,573 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
-<text x="480" y="578" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ②　首批功能在桌面上線</text>
-<rect x="808" y="262" width="358" height="344" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="462" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">桌面 IM 裡多出公告、行事曆、待辦、文件</text>
+<rect x="450" y="386" width="326" height="114" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
+<text x="462" y="408" font-size="12" font-weight="700" fill="#A15C00" text-anchor="start">權限控管（IAM）</text>
+<circle cx="466" cy="429.5" r="3" fill="#A15C00"/>
+<text x="476" y="434" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">SSO 免登 SDK</text>
+<circle cx="466" cy="455.5" r="3" fill="#A15C00"/>
+<text x="476" y="460" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">授權服務基礎版：角色＋物件 ACL</text>
+<text x="450" y="530" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">服務與殼層</text>
+<circle cx="456" cy="551.5" r="3" fill="#2A4FD7"/>
+<text x="466" y="556" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">新做：5-7 公告、5-8 行事曆</text>
+<circle cx="456" cy="577.5" r="3" fill="#2A4FD7"/>
+<text x="466" y="582" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">既有：待辦、文件用 SDK 包裝成 Web app</text>
+<circle cx="456" cy="603.5" r="3" fill="#2A4FD7"/>
+<text x="466" y="608" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">Dashboard：首批服務的 widget</text>
+<line x1="450" y1="628" x2="776" y2="628" stroke="#EEF0F3"/>
+<rect x="450" y="640" width="326" height="34" rx="8" fill="#E8F5EC"/>
+<path d="M466,650 L473,657 L466,664 L459,657 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<text x="480" y="662" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ②　首批服務在桌面上線</text>
+<rect x="808" y="262" width="358" height="428" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
 <rect x="824" y="278" width="30" height="26" rx="6" fill="#2A4FD7"/>
 <text x="839" y="296" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
 <text x="864" y="297" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">推出 Web</text>
 <rect x="824" y="318" width="326" height="46" rx="8" fill="#EEF2FF"/>
 <text x="836" y="337" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">使用者看到</text>
-<text x="836" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">用瀏覽器也能打開 TW$P，功能與桌面一致</text>
-<text x="824" y="392" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">該做什麼</text>
-<circle cx="830" cy="413.5" r="3" fill="#2A4FD7"/>
-<text x="840" y="418" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">推出 Web 殼層：主選單、搜尋、通知、工作台</text>
-<circle cx="830" cy="440.5" r="3" fill="#2A4FD7"/>
-<text x="840" y="445" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">功能沿用 B 的 Web 頁面，只換 JSAPI 實作</text>
-<circle cx="830" cy="467.5" r="3" fill="#2A4FD7"/>
-<text x="840" y="472" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">FO 手機版提早落地</text>
-<circle cx="830" cy="494.5" r="3" fill="#2A4FD7"/>
-<text x="840" y="499" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">聊天：IM 有 Web 版就放，沒有先導回桌面</text>
-<line x1="824" y1="544" x2="1150" y2="544" stroke="#EEF0F3"/>
-<rect x="824" y="556" width="326" height="34" rx="8" fill="#E8F5EC"/>
-<path d="M840,566 L847,573 L840,580 L833,573 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
-<text x="854" y="578" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ③　Web 版上線</text>
-<rect x="1182" y="262" width="358" height="344" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<text x="836" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">用瀏覽器也能打開 TW$P，聊天也在</text>
+<rect x="824" y="386" width="326" height="114" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
+<text x="836" y="408" font-size="12" font-weight="700" fill="#A15C00" text-anchor="start">權限控管（IAM）</text>
+<circle cx="840" cy="429.5" r="3" fill="#A15C00"/>
+<text x="850" y="434" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">接 GAM：依部門與共用群組授權</text>
+<circle cx="840" cy="455.5" r="3" fill="#A15C00"/>
+<text x="850" y="460" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">情境條件：Web 與桌面給不同授權結果</text>
+<text x="824" y="530" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">服務與殼層</text>
+<circle cx="830" cy="551.5" r="3" fill="#2A4FD7"/>
+<text x="840" y="556" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">Web 殼層：主選單、搜尋、通知、Dashboard</text>
+<circle cx="830" cy="577.5" r="3" fill="#2A4FD7"/>
+<text x="840" y="582" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">Web 版 Chat／IM</text>
+<line x1="824" y1="628" x2="1150" y2="628" stroke="#EEF0F3"/>
+<rect x="824" y="640" width="326" height="34" rx="8" fill="#E8F5EC"/>
+<path d="M840,650 L847,657 L840,664 L833,657 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<text x="854" y="662" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ③　Web 版上線，含聊天</text>
+<rect x="1182" y="262" width="358" height="428" rx="12" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
 <rect x="1198" y="278" width="30" height="26" rx="6" fill="#2A4FD7"/>
 <text x="1213" y="296" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">D</text>
 <text x="1238" y="297" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">桌面殼層換新</text>
 <rect x="1198" y="318" width="326" height="46" rx="8" fill="#EEF2FF"/>
 <text x="1210" y="337" font-size="11" font-weight="700" fill="#2A4FD7" text-anchor="start">使用者看到</text>
 <text x="1210" y="355" font-size="13" font-weight="500" fill="#2A4FD7" text-anchor="start">桌面版成為「裝在電腦上的 TW$P Web 版」</text>
-<text x="1198" y="392" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">該做什麼</text>
-<circle cx="1204" cy="413.5" r="3" fill="#2A4FD7"/>
-<text x="1214" y="418" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">新桌面殼層：WebView2 或 Electron（看跨平台）</text>
-<circle cx="1204" cy="440.5" r="3" fill="#2A4FD7"/>
-<text x="1214" y="445" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">保留桌面獨有：截圖防護、受管裝置、系統通知</text>
-<circle cx="1204" cy="467.5" r="3" fill="#2A4FD7"/>
-<text x="1214" y="472" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">原生畫面逐一替換：設定 → 群組 → 聊天最後</text>
-<line x1="1198" y1="544" x2="1524" y2="544" stroke="#EEF0F3"/>
-<rect x="1198" y="556" width="326" height="34" rx="8" fill="#E8F5EC"/>
-<path d="M1214,566 L1221,573 L1214,580 L1207,573 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
-<text x="1228" y="578" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ④　舊原生 IM 下線</text>
-<rect x="60" y="636" width="1480" height="300" rx="12" fill="#FAFBFC" stroke="#E3E6EB" stroke-width="1"/>
-<text x="76" y="666" font-size="15" font-weight="700" fill="#2A4FD7" text-anchor="start">殼層（會換）</text>
-<text x="180" y="666" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">承載功能的外框；每換一次殼，功能不必重寫</text>
-<rect x="76" y="682" width="1448" height="30" rx="8" fill="#E9EBEF"/>
-<text x="88" y="702" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">現有桌面 IM（原生）：聊天仍在這裡，畫面依序被替換</text>
-<rect x="434" y="720" width="748" height="30" rx="8" fill="#DCE4FB"/>
-<text x="446" y="740" font-size="13" font-weight="600" fill="#2A4FD7" text-anchor="start">WebView2 嵌入桌面 IM 的區塊</text>
-<rect x="808" y="758" width="716" height="30" rx="8" fill="#C7D3F7"/>
-<text x="820" y="778" font-size="13" font-weight="600" fill="#2A4FD7" text-anchor="start">瀏覽器的 Web 殼層</text>
-<rect x="1182" y="796" width="342" height="30" rx="8" fill="#2A4FD7"/>
-<text x="1194" y="816" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">新桌面殼層（WebView2 或 Electron）</text>
-<line x1="76" y1="844" x2="1524" y2="844" stroke="#E3E6EB"/>
-<text x="76" y="872" font-size="15" font-weight="700" fill="#15803D" text-anchor="start">內容（不換）</text>
-<text x="180" y="872" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">服務只透過 JSAPI 和殼溝通</text>
-<rect x="434" y="886" width="1090" height="34" rx="8" fill="#15803D"/>
-<text x="446" y="908" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start">同一份 Web 程式：公告、待辦、通知卡片…，之後上架的服務也一樣</text>
-<rect x="76" y="886" width="342" height="34" rx="8" fill="#E8F5EC" stroke="#15803D" stroke-width="1" stroke-dasharray="6 4"/>
-<text x="88" y="908" font-size="13" font-weight="600" fill="#15803D" text-anchor="start">訂介面：JSAPI、卡片格式、深連結</text>
-<rect x="60" y="952" width="1480" height="38" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
-<text x="76" y="977" font-size="13" font-weight="700" fill="#A15C00" text-anchor="start">規則</text>
-<text x="120" y="977" font-size="13" font-weight="500" fill="#7A4500" text-anchor="start">2027 年 1 月起，新功能一律用 Web 技術寫，在桌面 IM 裡用 WebView2 承載；不再新增原生 UI（殼層本身需要的原生能力除外）。</text>
+<rect x="1198" y="386" width="326" height="114" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
+<text x="1210" y="408" font-size="12" font-weight="700" fill="#A15C00" text-anchor="start">權限控管（IAM）</text>
+<circle cx="1214" cy="429.5" r="3" fill="#A15C00"/>
+<text x="1224" y="434" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">身分治理：入職、調動、離職自動回收</text>
+<circle cx="1214" cy="455.5" r="3" fill="#A15C00"/>
+<text x="1224" y="460" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">定期存取覆核</text>
+<text x="1198" y="530" font-size="12" font-weight="700" fill="#5B6270" text-anchor="start">其他</text>
+<circle cx="1204" cy="551.5" r="3" fill="#2A4FD7"/>
+<text x="1214" y="556" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">新桌面殼層：WebView2 或 Electron</text>
+<circle cx="1204" cy="577.5" r="3" fill="#2A4FD7"/>
+<text x="1214" y="582" font-size="13" font-weight="400" fill="#3F4654" text-anchor="start">原生畫面逐一換掉，桌面聊天改用 Web 版</text>
+<line x1="1198" y1="628" x2="1524" y2="628" stroke="#EEF0F3"/>
+<rect x="1198" y="640" width="326" height="34" rx="8" fill="#E8F5EC"/>
+<path d="M1214,650 L1221,657 L1214,664 L1207,657 z" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<text x="1228" y="662" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">檢查點 ④　舊原生 IM 下線</text>
+<rect x="60" y="712" width="1480" height="360" rx="12" fill="#FAFBFC" stroke="#E3E6EB" stroke-width="1"/>
+<text x="76" y="742" font-size="15" font-weight="700" fill="#A15C00" text-anchor="start">權限控管（會一路累積）</text>
+<text x="256" y="742" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">IAM 是 2027 全年的主線，每一段都有交付</text>
+<rect x="76" y="756" width="354" height="30" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
+<text x="88" y="776" font-size="13" font-weight="600" fill="#A15C00" text-anchor="start">規劃：架構、權限模型、GAM 對齊</text>
+<rect x="434" y="756" width="370" height="30" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
+<text x="446" y="776" font-size="13" font-weight="600" fill="#A15C00" text-anchor="start">1-1 SSO 免登＋1-4 授權基礎版</text>
+<rect x="808" y="756" width="370" height="30" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
+<text x="820" y="776" font-size="13" font-weight="600" fill="#A15C00" text-anchor="start">1-2 目錄同步＋1-3 GAM＋情境條件</text>
+<rect x="1182" y="756" width="338" height="30" rx="8" fill="#FFF7E6" stroke="#F0C36D" stroke-width="1"/>
+<text x="1194" y="776" font-size="13" font-weight="600" fill="#A15C00" text-anchor="start">1-5 身分治理：異動回收、存取覆核</text>
+<line x1="76" y1="802" x2="1524" y2="802" stroke="#E3E6EB"/>
+<text x="76" y="820" font-size="15" font-weight="700" fill="#2A4FD7" text-anchor="start">殼層（會換）</text>
+<text x="180" y="820" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">承載功能的外框；每換一次殼，功能不必重寫</text>
+<rect x="76" y="834" width="1444" height="30" rx="8" fill="#E9EBEF"/>
+<text x="88" y="854" font-size="13" font-weight="600" fill="#3F4654" text-anchor="start">現有桌面 IM（原生）：畫面依序被替換</text>
+<rect x="434" y="870" width="744" height="30" rx="8" fill="#DCE4FB"/>
+<text x="446" y="890" font-size="13" font-weight="600" fill="#2A4FD7" text-anchor="start">WebView2 嵌入桌面 IM 的區塊</text>
+<rect x="808" y="906" width="712" height="30" rx="8" fill="#C7D3F7"/>
+<text x="820" y="926" font-size="13" font-weight="600" fill="#2A4FD7" text-anchor="start">瀏覽器的 Web 殼層（含 Chat／IM）</text>
+<rect x="1182" y="942" width="338" height="30" rx="8" fill="#2A4FD7"/>
+<text x="1194" y="962" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">新桌面殼層（WebView2 或 Electron）</text>
+<line x1="76" y1="982" x2="1524" y2="982" stroke="#E3E6EB"/>
+<text x="76" y="1000" font-size="15" font-weight="700" fill="#15803D" text-anchor="start">內容（不換）</text>
+<text x="180" y="1000" font-size="12" font-weight="400" fill="#5B6270" text-anchor="start">服務只透過 JSAPI 和殼溝通</text>
+<rect x="76" y="1014" width="338" height="30" rx="8" fill="#E8F5EC" stroke="#15803D" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="88" y="1034" font-size="13" font-weight="600" fill="#15803D" text-anchor="start">訂介面：JSAPI、卡片格式、深連結</text>
+<rect x="434" y="1014" width="1090" height="30" rx="8" fill="#15803D"/>
+<text x="446" y="1034" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start">同一份 Web 程式：公告、行事曆、Dashboard；既有的待辦、文件以 SDK 包裝接入</text>
+<rect x="60" y="1090" width="1480" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EB" stroke-width="1"/>
+<rect x="60" y="1090" width="6" height="38" rx="3" fill="#2A4FD7"/>
+<text x="80" y="1115" font-size="13" font-weight="700" fill="#2A4FD7" text-anchor="start">規則</text>
+<text x="124" y="1115" font-size="13" font-weight="500" fill="#3F4654" text-anchor="start">2027 年 1 月起，新功能一律用 Web 技術寫，在桌面 IM 裡用 WebView2 承載；不再新增原生 UI（殼層本身需要的原生能力除外）。</text>
 </svg>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:20px">
-<div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">為什麼是「先換內容，再換殼」</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>功能從 2027 年起只寫一份 Web 程式；要遷移的是承載它的殼層，不是功能。</li><li>若上半年先在桌面寫原生 UI，下半年推 Web 時同一個功能要做兩次，開發框架也得重訂。</li><li>Slack、新版 Teams 都是「一份 Web 程式，多個殼」；原生畫面依 Strangler Fig 方式逐一替換，聊天最後換。</li></ul></div><div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">殼層技術：WebView2 或 Electron</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>階段 B 用 WebView2：唯一能嵌進現有桌面 IM、不必換掉整個 IM 的做法。</li><li>階段 D 的新桌面殼層看跨平台需求：幾乎都是 Windows 就續用 WebView2，大量 macOS／Linux 就用 Electron。</li><li>功能只透過 JSAPI 和殼溝通，所以殼層技術可以晚點決定，日後也能再換。</li></ul></div><div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">桌面版不會消失</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>截圖防護與浮水印、受管裝置身分、系統層級通知、本機檔案整合，只有桌面殼層做得到。</li><li>同一份資料在受管桌面與個人裝置的瀏覽器上，可以有不同的授權結果（例如可下載與只能預覽）。</li><li>這直接用 1-4 授權的「情境條件」判斷，不另做一套規則。</li></ul></div>
+<div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">權限控管：2027 全年的主線</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>IAM 預計要做一整年，拆成四段，每段只交付當時服務用得到的部分。</li><li>A 規劃架構與權限模型、與 GAM 對齊 → B SSO 免登與授權基礎版 → C 接 GAM、目錄同步、情境條件 → D 身分治理與存取覆核。</li><li>GAM 未回覆前，公告先做全員發布、行事曆先用個人與指定成員授權。</li></ul></div><div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">首批服務（2027 上半年，桌面）</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>新做：公告、行事曆，以 Web 開發、嵌在桌面 IM 的 WebView2 裡。</li><li>既有的待辦與文件不重寫，用 TW$P SDK 包裝成 Web app：接 SSO、放進殼層、統一深連結。</li><li>第一批就有 Dashboard：首批服務各提供 widget。</li></ul></div><div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">Web 版與殼層</h3><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>2027 下半年推出 Web 版，必須有 Chat／IM；需要 IM 團隊提供 Web 用戶端。</li><li>不考慮 FO 手機版。</li><li>2028 起換新桌面殼層（WebView2 或 Electron），原生畫面逐一換掉，桌面聊天改用 Web 版。</li></ul></div>
 </div>
-<div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px;margin-top:16px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">待決定</h3><ol style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>IM 能否在 2027 下半年前提供 Web 版聊天？不能的話，Web 版的「訊息」先導回桌面。</li><li>公司電腦中 macOS、Linux 的比例（決定階段 D 用 WebView2 或 Electron）。</li><li>現有 IM 的技術能否嵌入 WebView2。</li><li>Web 版是否開放外網與個人裝置存取，哪些分類等級要限制。</li><li>互動卡片格式自訂，或採用 Adaptive Cards 這類現成格式。</li><li>FO 手機版要等 Web 版，還是另外規劃。</li></ol></div>
-<p style="margin:16px 0 0;font-size:12px;color:#5B6270">出處：〈桌面與 Web 發展策略〉討論稿 v0.1（2026-12-20），各項理由與參考來源見該文件的註腳。</p>
+<div style="background:#FFFFFF;border:1px solid #E3E6EB;border-radius:12px;padding:20px 22px;margin-top:16px"><h3 style="margin:0 0 10px;font-size:16px;font-weight:700;color:#14171C">待決定</h3><ol style="margin:0;padding-left:18px;font-size:14px;line-height:1.75;color:#3F4654"><li>IM 團隊能否在 2027 下半年前提供 Web 版聊天（Web 版必須有聊天）。</li><li>公司電腦中 macOS、Linux 的比例（決定階段 D 用 WebView2 或 Electron）。</li><li>現有 IM 的技術能否嵌入 WebView2。</li><li>Web 版是否開放外網與個人裝置存取，哪些分類等級要限制。</li><li>互動卡片格式自訂，或採用 Adaptive Cards 這類現成格式。</li><li>既有的待辦與文件能否用 SDK 包裝；原本的權限邏輯何時改接授權服務。</li><li>GAM 團隊回覆開放問題的時程；IAM 分段計畫依此調整。</li></ol></div>
+<p style="margin:16px 0 0;font-size:12px;color:#5B6270">出處：〈桌面與 Web 發展策略〉討論稿 v0.2（2026-12-23），各項理由與參考來源見該文件的註腳。</p>
 </div>
 </section>
 <section class="screen" id="s-agentref" aria-label="AI Agent 參考對照">
@@ -2755,6 +2777,7 @@ render();})();
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.23-1',t:'2026-12-23 00:17',topic:'roadmap',title:'桌面與 Web 發展路線改為 v0.2',added:[],changed:['s-roadmap'],note:'時間軸不變、各階段內容減少。權限控管（IAM）改為 2027 全年主線、分四段交付；首批服務為公告與行事曆，既有待辦與文件以 SDK 包裝接入，並有 Dashboard；Web 版必須有 Chat／IM；不考慮 FO 手機版。'},
  {v:'2026.12.22-1',t:'2026-12-22 11:30',topic:'reference',title:'參考對照加入 ClickUp',added:[],changed:['s-reference','s-agentref','s-devtiers','s-sharedgroup'],note:'自 2026-12-22 起所有參考對照都納入 ClickUp。參考對照新增 ClickUp 平台與兩個概念（動態頻道、公告），並在側欄、Dashboard、簽核與待辦、AI、服務目錄、授權、MCP 補上 ClickUp 的做法；AI Agent 參考對照加一列 ClickUp（附 4 筆出處）；開發者分層圖改為五家對照；共用群組頁加上 ClickUp 的位置型頻道。'},
  {v:'2026.12.21-10',t:'2026-12-21 23:22',topic:'onboarding',title:'新增 Roadmap 類別：共用服務上架路徑與首批服務',added:['s-onboarding'],changed:['s-roadmap'],note:'一張圖說明新服務上架的先後步驟、首批服務與 2026-12 至 2028 的檢查點；比較公告、Service Desk、行事曆，建議先做公告與最小版 Bug Report。頂部導覽新增 Roadmap 選單，桌面與 Web 路線移到這裡，只改類別標示，內容不變。'},
  {v:'2026.12.21-9',t:'2026-12-21 23:30',topic:'capabilities',title:'能力 4 拆成 4-1 API 閘道與標準、4-2 Hooks',added:[],changed:['s-philosophy'],note:'架構圖的「4 開放 API」改成兩個子項：4-1 API 閘道與標準（AIP、限流）、4-2 Hooks（共用服務開出掛載點，各團隊的 worker 掛上來）。Hooks 構想由 J 提出；出處更新為〈TW$P Platform Philosophy〉v0.13。'},
@@ -2790,8 +2813,8 @@ var TOPICS=[
  {id:'sharedgroup',name:'共用服務與共用群組',status:'討論稿 v0.3',sum:'一個共用群組可以啟用多個服務，並以容器為單位給權限；公告與簽核沒有容器，逐件處理。',
   screens:[['s-sharedgroup','兩型服務、三個相近概念的分工、五家平台的取捨，以及要問 GAM 團隊的四題'],[['s-channel','s-orgchannel'],'頻道只綁定容器型服務，公告改成發送對象'],['s-announce','每則公告標出發布單位與發送對象']],
   docs:[['能力 5 共用服務：管理容器與共用群組','docs/能力 5 共用服務 管理容器與共用群組.md'],['給 GAM 團隊的開放問題','docs/GAM 團隊開放問題.md']]},
- {id:'roadmap',name:'Roadmap：桌面與 Web 發展路線',status:'討論稿 v0.1',sum:'既有 Windows 桌面 IM 與 TW$P Web 版怎麼接軌：先換內容，再換殼。',
-  screens:[['s-roadmap','時間軸上的四個階段與檢查點、殼層與內容兩條軌道，下方是殼層技術比較與待決定']],
+ {id:'roadmap',name:'Roadmap：桌面與 Web 發展路線',status:'討論稿 v0.2',sum:'既有 Windows 桌面 IM 與 TW$P Web 版怎麼接軌：先換內容，再換殼；權限控管是 2027 全年主線。',
+  screens:[['s-roadmap','四個階段與檢查點；下方三條軌道：權限控管（2027 全年分四段）、殼層（會換）、內容（不換）；再往下是首批服務與待決定']],
   docs:[['桌面與 Web 發展策略','docs/桌面與 Web 發展策略.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md']]},
  {id:'rd-home',name:'RD 首頁：半導體研發情境',status:'設計稿',sum:'RD 是半導體製造的研發人員：首頁集中量測、實驗、論文與研究成果，並把資料分級寫在畫面上。',
   screens:[['s-rd','側欄釘選「研發」（燒瓶圖示）；待辦（量測判讀、DOE 審查、對外發表審查、機台預約）、我的實驗、最新量測表（機密標籤）、論文與研究成果、研發常用、用程式分析量測資料']],
