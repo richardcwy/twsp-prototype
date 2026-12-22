@@ -543,11 +543,11 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 .top .ng>button .mt-dot{position:absolute;top:5px;right:4px;width:7px;height:7px;border-radius:4px;background:#5B8CFF}
 .ng-menu{position:fixed;z-index:30;min-width:200px;max-height:calc(100vh - 72px);overflow:auto;background:#1E222A;border:1px solid #333944;border-radius:10px;padding:6px;box-shadow:0 10px 28px rgba(0,0,0,.35);display:none}
 .ng-menu.open{display:block}
-.ng-menu a{display:flex!important;flex-direction:row!important;align-items:baseline;gap:8px;justify-content:space-between!important;padding:8px 10px!important;border-radius:6px;color:#E4E7EC!important;text-decoration:none;font-size:13.5px!important}
+.ng-menu a{position:relative;display:flex!important;flex-direction:row!important;align-items:baseline;gap:8px;justify-content:space-between!important;padding:8px 10px 8px 24px!important;border-radius:6px;color:#E4E7EC!important;text-decoration:none;font-size:13.5px!important}
 .ng-menu a span{order:2;font-size:11px!important;color:#8A92A0!important}
 .ng-menu a:hover,.ng-menu a.on{background:#2B303A!important;color:#fff!important}
 .ng-menu a.on{box-shadow:inset 3px 0 0 #5B8CFF}
-.ng-menu .mt-dot{position:static!important;order:3;flex:0 0 auto;width:7px;height:7px;border-radius:4px;background:#5B8CFF}
+.ng-menu .mt-dot{position:absolute!important;left:10px!important;top:50%!important;right:auto!important;margin-top:-3.5px;width:7px;height:7px;border-radius:4px;background:#5B8CFF}
 
 /* ===== 筆記模式（預設關閉，網址加 ?notes=1 開啟）===== */
 .nt-ui,.nt-ui *{box-sizing:border-box}
@@ -3658,6 +3658,7 @@ root.addEventListener('keydown',function(e){if(e.key==='Escape'&&(app.state.pop|
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.23-10',t:'2026-12-23 07:09',topic:'meta',title:'下拉選單的更新藍點移到左側',added:[],changed:[],note:'頂部下拉選單裡，最近更新的藍點改放在畫面名稱左邊，右側的類別標籤因此上下對齊。'},
  {v:'2026.12.23-9',t:'2026-12-23 07:08',topic:'chat',title:'頻道分頁可以新增，服務直接在頻道裡使用',added:[],changed:['s-chat','s-uiref'],note:'點公告、行事曆、文件、檔案、待辦，內容在分頁下方打開，不離開頻道；可以新增待辦、事件、頁面與檔案，重新整理後還原。分頁旁的「＋」可再加共用服務（文件、檔案、待辦、行事曆），建立新的或使用既有的容器。競品介面對照補上各家新增分頁的做法。'},
  {v:'2026.12.23-8',t:'2026-12-23 07:02',topic:'support',title:'新增 Support 入口方案：四種放法並排',added:['s-support'],changed:['s-uiref'],note:'浮動視窗、頻道 @Support、左側欄服務、併入 AI Agent 四個選項並排，可切換查詢問題、報案、提交反饋三個情境；附逐項比較、共用架構、MCP 與 A2A 的分工、建議順序、六家與 Intercom、Zendesk 的做法與出處。競品介面對照新增「找支援」情境。左側欄本身沒有改動。'},
  {v:'2026.12.23-7',t:'2026-12-23 07:01',topic:'chat',title:'訊息頁可以切換頻道與私訊，也能送出訊息',added:[],changed:['s-chat'],note:'左側每個頻道與私訊都有示意內容，點了就切換，未讀數隨之清除；全公司公告為唯讀。頻道、私訊與討論串的輸入框都能送出訊息，重新整理後還原。輸入 @AI 會收到說明用的回覆，沒有連到真的 AI。'},
