@@ -137,6 +137,75 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-chat .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
 #s-chat .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
 #s-chat .meta{font-size:13px;color:#5B6270}
+#s-chat .fx{font-family:Inter,'Noto Sans TC',sans-serif;color:#14171C;display:flex;height:calc(100vh - 113px);min-height:480px}
+#s-chat .sb{position:relative;flex:0 0 280px;width:280px;background:#fff;border-right:1px solid #E3E6EB;padding:16px 12px;box-sizing:border-box;overflow-y:auto}
+#s-chat .sb summary{display:flex;align-items:center;gap:6px;padding:0 8px;min-height:32px;margin-top:8px;font-size:12px;font-weight:600;color:#5B6270;cursor:pointer;list-style:none;border-radius:8px}
+#s-chat .sb summary::-webkit-details-marker{display:none}
+#s-chat .sb summary::before{content:"";width:5px;height:5px;border-right:1.6px solid;border-bottom:1.6px solid;transform:rotate(-45deg);margin:0 3px}
+#s-chat .sb details[open]>summary::before{transform:rotate(45deg)}
+#s-chat .sb summary:hover{background:#F0F2F5}
+#s-chat .it{font:inherit;font-size:14px;width:100%;box-sizing:border-box;border:0;background:none;text-align:left;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:36px;padding:4px 10px;border-radius:8px;color:#14171C!important}
+#s-chat .it:hover{background:#F0F2F5}
+#s-chat .it[aria-current]{background:#EEF2FF;font-weight:700}
+#s-chat .it.un{font-weight:700}
+#s-chat .it .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#s-chat .it .h{color:#5B6270;font-weight:400;width:12px;text-align:center;flex:none}
+#s-chat .it small{font-size:12px;font-weight:400;color:#5B6270;flex:none}
+#s-chat .bdg{flex:none;min-width:20px;height:20px;box-sizing:border-box;padding:0 6px;border-radius:10px;background:#C2410C;color:#fff;font-size:12px;font-weight:700;line-height:20px;text-align:center}
+#s-chat .av{border-radius:999px;display:flex;align-items:center;justify-content:center;font-weight:600;flex:none}
+#s-chat .av.ai{border-radius:10px;background:#2A4FD7;color:#fff}
+#s-chat .pr{position:relative;flex:none}
+#s-chat .pr i{position:absolute;right:-2px;bottom:-2px;width:9px;height:9px;box-sizing:border-box;border-radius:9px;border:2px solid #fff;outline:0;background:#15803D}
+#s-chat .pr i.off{background:#fff;box-shadow:inset 0 0 0 1.5px #5B6270}
+#s-chat .mn{flex:1 1 0;min-width:0;display:flex;flex-direction:column}
+#s-chat .ms{position:relative;flex:1;min-height:0;overflow-y:auto;padding:16px 12px 8px}
+#s-chat .day{display:flex;align-items:center;gap:12px;margin:0 12px 8px;font-size:12px;font-weight:600;color:#5B6270}
+#s-chat .day::before,#s-chat .day::after{content:"";flex:1;height:1px;background:#E3E6EB}
+#s-chat .m{display:flex;gap:12px;padding:9px 12px;border-radius:10px}
+#s-chat .m.sel{background:#EEF2FF}
+#s-chat .m>div{min-width:0;flex:1;max-width:680px}
+#s-chat .w{font-size:13px;line-height:20px}
+#s-chat .x{font-size:14px;line-height:1.6;margin-top:2px;overflow-wrap:anywhere}
+#s-chat .at{background:#EEF2FF;color:#1D3BA8;font-weight:600;border-radius:4px;padding:1px 4px}
+#s-chat .th{font:inherit;font-size:13px;display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-height:36px;margin:4px 0 0 -7px;padding:3px 10px 3px 6px;border:1px solid transparent;border-radius:8px;background:none;color:#2A4FD7;font-weight:600;cursor:pointer;text-align:left}
+#s-chat .th:hover,#s-chat .th[aria-expanded="true"]{background:#fff;border-color:#D5D9E0}
+#s-chat .th small{font-size:12px;font-weight:400;color:#5B6270}
+#s-chat .stk{display:flex}#s-chat .stk .av{border-radius:7px;margin-right:3px}
+#s-chat .nw{font-size:12px;font-weight:600;background:#FCEDEA;color:#C2410C;border-radius:6px;padding:0 6px;line-height:20px}
+#s-chat .fl{display:inline-flex;align-items:center;gap:10px;margin-top:6px;padding:10px 14px;background:#fff;border:1px solid #E3E6EB;border-radius:10px;color:#14171C!important;font-size:14px;font-weight:600}
+#s-chat .fl svg{color:#2A4FD7}#s-chat .fl small{display:block;font-size:12px;font-weight:400;color:#5B6270}
+#s-chat .an{margin-top:6px;padding:14px 16px;background:#F5F7FF;border:1px solid #DCE3FB;border-radius:12px;font-size:14px;line-height:1.65}
+#s-chat .an ul{margin:6px 0 0;padding-left:20px}#s-chat .an li{margin:4px 0}
+#s-chat .sr{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;font-size:13px}
+#s-chat .sr a{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;background:#fff;border:1px solid #DCE3FB;border-radius:8px}
+#s-chat .bn{margin-top:12px;padding-top:10px;border-top:1px solid #DCE3FB;font-size:12px;line-height:1.6;color:#3F4654}
+#s-chat .cp{display:flex;align-items:center;gap:10px;margin:8px 24px 6px;background:#fff;border:1px solid #D5D9E0;border-radius:10px;padding:0 12px;min-height:48px;flex:none}
+#s-chat .cp:focus-within{border-color:#2A4FD7}
+#s-chat .cp input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:14px;background:transparent;color:#14171C}
+#s-chat .cp input::placeholder{color:#5B6270;opacity:1}
+#s-chat .hp{margin:0 24px 14px;font-size:12px;color:#5B6270;flex:none}
+#s-chat .tp{flex:0 0 380px;width:380px;min-width:0;background:#fff;border-left:1px solid #E3E6EB;display:flex;flex-direction:column}
+#s-chat .tp[hidden]{display:none}
+#s-chat .tp>header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px 10px 20px;border-bottom:1px solid #E3E6EB;min-height:65px;box-sizing:border-box}
+#s-chat .tp h2{margin:0;font-size:17px;line-height:24px}
+#s-chat .xb{width:44px;height:44px;border:0;border-radius:10px;background:none;color:#3F4654;cursor:pointer;display:flex;align-items:center;justify-content:center;flex:none}
+#s-chat .xb:hover{background:#F0F2F5}
+#s-chat .tb{position:relative;flex:1;min-height:0;overflow-y:auto;padding:12px 8px}
+#s-chat .tp .cp{margin:4px 16px 46px}
+#s-chat .al{display:flex;align-items:center;gap:8px;min-height:36px;margin:0 20px;font-size:13px;color:#3F4654}
+#s-chat .al input{width:16px;height:16px;margin:0;accent-color:#2A4FD7}
+#s-chat .li{font:inherit;display:block;width:100%;box-sizing:border-box;text-align:left;border:0;border-bottom:1px solid #EEF0F3;background:none;padding:12px;cursor:pointer;color:#14171C;font-size:14px;line-height:1.6}
+#s-chat .li:hover{background:#F5F6F8}
+#s-chat .li b{display:block}#s-chat .li small{font-size:12px;color:#5B6270}
+#s-chat .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#s-chat .tabs{background:#fff;border-bottom:1px solid #E3E6EB;padding:0 24px;display:flex;gap:22px;font-size:14px;flex:none;overflow-x:auto}
+#s-chat .tabs a{padding:10px 0;color:#5B6270;white-space:nowrap}
+#s-chat .tabs a[aria-current]{border-bottom:2px solid #2A4FD7;color:#14171C;font-weight:600}
+#s-chat .hd{background:#fff;border-bottom:1px solid #E3E6EB;padding:10px 24px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;flex:none}
+#s-chat button:focus-visible,#s-chat a:focus-visible,#s-chat summary:focus-visible{outline:2px solid #2A4FD7;outline-offset:-2px}
+@media (max-width:1180px){#s-chat .tp{flex-basis:340px;width:340px}#s-chat .sb{flex-basis:240px;width:240px}}
+@media (max-width:1000px){#s-chat .tp{position:fixed;right:0;top:113px;bottom:0;z-index:7;box-shadow:0 12px 36px rgba(20,23,28,.18)}}
+@media (max-width:720px){#s-chat .fx{flex-direction:column;height:auto}#s-chat .sb{flex:none;width:auto;max-height:236px;border-right:0;border-bottom:1px solid #E3E6EB}#s-chat .it,#s-chat .sb summary{min-height:44px}#s-chat .mn{flex:none;padding:0!important}#s-chat .hd,#s-chat .tabs{padding-left:16px;padding-right:16px}#s-chat .ms{overflow:visible;padding:16px 4px 8px}#s-chat .cp{margin:8px 16px 6px}#s-chat .hp{margin:0 16px 20px}#s-chat .tp{left:0;width:auto;top:0;z-index:20}}
 #s-km{margin:0;background:#F5F6F8}
 #s-km a{color:#2A4FD7;text-decoration:none}
 #s-km a:hover{color:#1D3BA8}
@@ -941,34 +1010,137 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-chat" aria-label="訊息">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
-<aside aria-label="頻道與私訊" style="flex: 1 1 260px; max-width: 280px; background: #fff; border-right: 1px solid #E3E6EB; padding: 20px 12px; box-sizing: border-box">
-<div style="padding: 0 8px; font-size: 18px; font-weight: 700">訊息 <span style="font-size: 14px; color: #5B6270; font-weight: 500">Chat</span></div>
-<div style="padding: 14px 8px 6px; font-size: 12px; font-weight: 600; color: #5B6270">頻道</div>
-<a href="#s-chat" aria-current="page" style="display: flex; justify-content: space-between; align-items: center; padding: 9px 10px; border-radius: 8px; background: #EEF2FF; color: #14171C; font-size: 14px"><span><b># 財務部 會計課</b><span class="meta" style="display: block; font-size: 12px">組織頻道</span></span><span class="chip" style="background: #C2410C; color: #fff">3</span></a>
-<a href="#" style="display: block; padding: 9px 10px; border-radius: 8px; color: #14171C; font-size: 14px"># 新竹三廠 2027 歲修<span class="meta" style="display: block; font-size: 12px">專案頻道 · 含外部協力</span></a>
-<a href="#" style="display: block; padding: 9px 10px; border-radius: 8px; color: #14171C; font-size: 14px"># 全公司公告<span class="meta" style="display: block; font-size: 12px">唯讀</span></a>
-<div style="padding: 14px 8px 6px; font-size: 12px; font-weight: 600; color: #5B6270">私訊</div>
-<a href="#" style="display: block; padding: 9px 10px; border-radius: 8px; color: #14171C; font-size: 14px">陳怡君</a>
-<a href="#" style="display: block; padding: 9px 10px; border-radius: 8px; color: #14171C; font-size: 14px">吳俊傑</a>
-<div style="margin: 16px 8px 0; padding: 10px; background: #F7F8FA; border-radius: 10px; font-size: 12px; color: #3F4654; line-height: 1.6">訊息由公司 IM 提供。TW$P 負責頻道成員、角色與各服務權限的同步。</div>
+<div class="fx">
+<aside class="sb" aria-label="頻道與私訊">
+<div style="padding: 0 8px 8px; font-size: 18px; font-weight: 700">訊息 <span style="font-size: 14px; color: #5B6270; font-weight: 500">Chat</span></div>
+<button type="button" class="it un" data-th="all" aria-expanded="false"><span class="h" style="width: 16px; display: flex"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span class="n">討論串</span><span class="bdg" aria-label="2 則新回覆">2</span></button>
+<details open="">
+<summary>組織頻道</summary>
+<a class="it un" href="#s-chat" aria-current="page"><span class="h" aria-hidden="true">#</span><span class="n">財務部 會計課</span><span class="bdg" aria-label="3 則未讀">3</span></a>
+<a class="it" href="#"><span class="h" aria-hidden="true">#</span><span class="n">財務部 全體</span></a>
+<a class="it" href="#"><span class="h" aria-hidden="true">#</span><span class="n">新竹辦公室</span><small>靜音</small></a>
+</details>
+<details open="">
+<summary>專案頻道</summary>
+<a class="it un" href="#"><span class="h" aria-hidden="true">#</span><span class="n">2026 年底關帳</span><span class="bdg" aria-label="5 則未讀">5</span></a>
+<a class="it" href="#"><span class="h" aria-hidden="true">#</span><span class="n">新竹三廠 2027 歲修</span><small>含外部</small></a>
+<a class="it un" href="#"><span class="h" aria-hidden="true">#</span><span class="n">月結系統切換</span><span class="bdg" aria-label="1 則未讀">1</span></a>
+<a class="it" href="#"><span class="h" aria-hidden="true">#</span><span class="n">Q4 預算檢討</span></a>
+<a class="it" href="#"><span class="h" aria-hidden="true">#</span><span class="n">費用報帳改版</span></a>
+<a class="it" href="#"><span class="h" aria-hidden="true">#</span><span class="n">供應商主檔清理</span></a>
+</details>
+<details open="">
+<summary>共用群組</summary>
+<a class="it un" href="#"><span class="h" aria-hidden="true">#</span><span class="n">差旅與報帳問答</span><span class="bdg" aria-label="2 則未讀">2</span></a>
+<a class="it" href="#"><span class="h" aria-hidden="true">#</span><span class="n">新進同仁 2027-01</span></a>
+<a class="it" href="#"><span class="h" aria-hidden="true">#</span><span class="n">全公司公告</span><small>唯讀</small></a>
+</details>
+<details open="">
+<summary>私訊</summary>
+<a class="it un" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#E8F5EC;color:#15803D;font-size:12px">雅</span><i></i></span><span class="n">張雅婷<span class="vh">（在線）</span></span><span class="bdg" aria-label="2 則未讀">2</span></a>
+<a class="it un" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#E6F4F6;color:#0E7490;font-size:12px">怡</span><i></i></span><span class="n">陳怡君<span class="vh">（在線）</span></span><span class="bdg" aria-label="1 則未讀">1</span></a>
+<a class="it" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#EEF2FF;color:#2A4FD7;font-size:12px">俊</span><i></i></span><span class="n">吳俊傑<span class="vh">（在線）</span></span></a>
+<a class="it" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#E6F4F6;color:#0E7490;font-size:12px">宗</span><i></i></span><span class="n">李宗翰<span class="vh">（在線）</span></span></a>
+<a class="it" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#F0F2F5;color:#3F4654;font-size:12px">美</span><i></i></span><span class="n">許美玲<span class="vh">（在線）</span></span></a>
+<a class="it" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#FEF3E2;color:#B45309;font-size:12px">志</span><i class="off"></i></span><span class="n">林志豪<span class="vh">（離線）</span></span><small>請假</small></a>
+<a class="it" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#FEF3E2;color:#B45309;font-size:12px">佳</span><i class="off"></i></span><span class="n">林佳蓉<span class="vh">（離線）</span></span></a>
+<a class="it" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#E8F5EC;color:#15803D;font-size:12px">宏</span><i></i></span><span class="n">周建宏<span class="vh">（在線）</span></span></a>
+<a class="it" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#F0F2F5;color:#3F4654;font-size:12px">翰</span><i class="off"></i></span><span class="n">柏翰<span class="vh">（離線）</span></span></a>
+<a class="it" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#FEF3E2;color:#B45309;font-size:12px">郁</span><i></i></span><span class="n">黃郁雯<span class="vh">（在線）</span></span></a>
+<a class="it" href="#"><span class="pr"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#E6F4F6;color:#0E7490;font-size:12px">承</span><i class="off"></i></span><span class="n">蔡承恩<span class="vh">（離線）</span></span><small>公出</small></a>
+</details>
+<div style="margin: 16px 8px 0; padding: 10px; background: #F7F8FA; border-radius: 10px; font-size: 12px; color: #3F4654; line-height: 1.6">訊息由公司 IM 提供。TW$P 負責頻道成員、角色與各服務權限的同步。畫面中的人名與數字皆為示意。</div>
 </aside>
-<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; box-sizing: border-box">
-<header style="background: #fff; border-bottom: 1px solid #E3E6EB; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
-<div><div style="font-weight: 700; font-size: 17px"># 財務部 會計課</div><div class="meta">12 位成員 · 擁有者 王小明（課長）</div></div>
+<main class="mn">
+<header class="hd">
+<div><div style="font-weight: 700; font-size: 17px; line-height: 24px"># 財務部 會計課</div><div class="meta">14 位成員 · 擁有者 吳俊傑（課長）</div></div>
 <a class="btn" href="#s-orgchannel" style="display: inline-flex; align-items: center">頻道設定與成員</a>
 </header>
-<nav aria-label="頻道綁定的服務" style="background: #fff; border-bottom: 1px solid #E3E6EB; padding: 0 24px; display: flex; gap: 22px; font-size: 14px">
-<a href="#s-chat" aria-current="page" style="padding: 10px 0; border-bottom: 2px solid #2A4FD7; color: #14171C; font-weight: 600">訊息</a><a href="#s-announce" style="padding: 10px 0; color: #5B6270">公告</a><a href="#s-calendar" style="padding: 10px 0; color: #5B6270">行事曆</a><a href="#s-km" style="padding: 10px 0; color: #5B6270">文件</a><a href="#s-drive" style="padding: 10px 0; color: #5B6270">檔案</a><a href="#s-task" style="padding: 10px 0; color: #5B6270">待辦</a>
+<nav class="tabs" aria-label="頻道綁定的服務">
+<a href="#s-chat" aria-current="page">訊息</a><a href="#s-announce">公告</a><a href="#s-calendar">行事曆</a><a href="#s-km">文件</a><a href="#s-drive">檔案</a><a href="#s-task">待辦</a>
 </nav>
-<div style="flex: 1; padding: 20px 24px; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; gap: 12px"><span style="width: 36px; height: 36px; border-radius: 18px; background: #E8F5EC; color: #15803D; display: flex; align-items: center; justify-content: center; font-weight: 600; flex: none">雅</span><div><div style="font-size: 13px"><b>張雅婷</b> <span class="meta">09:42</span></div><div style="font-size: 14px; line-height: 1.6; margin-top: 2px">年底關帳的報帳截止是 12/27，大家手上的單據記得這週送。</div></div></div>
-<div style="display: flex; gap: 12px"><span style="width: 36px; height: 36px; border-radius: 10px; background: #EEF2FF; color: #2A4FD7; display: flex; align-items: center; justify-content: center; font-weight: 700; flex: none">購</span><div style="min-width: 0; flex: 1; max-width: 620px"><div style="font-size: 13px"><b>採購申請</b> <span class="chip">服務通知</span> <span class="meta">10:05</span></div>
-<div class="card" style="margin-top: 6px; padding: 14px"><div class="meta" style="font-size: 12px"><span class="chip" style="background: #FEF3E2; color: #B45309">今天到期</span> 待你簽核</div><div style="font-weight: 600; font-size: 15px; margin-top: 6px">採購單 PO-2026-1184：筆電 12 台，NT$ 486,000</div><div style="margin-top: 10px; display: flex; gap: 8px"><a class="btn" href="#s-approval" style="display: inline-flex; align-items: center; height: 36px">查看</a><button class="btn p" style="height: 36px">同意</button></div></div></div></div>
-<div style="display: flex; gap: 12px"><span style="width: 36px; height: 36px; border-radius: 18px; background: #FEF3E2; color: #B45309; display: flex; align-items: center; justify-content: center; font-weight: 600; flex: none">志</span><div><div style="font-size: 13px"><b>林志豪</b> <span class="meta">10:12</span></div><div style="font-size: 14px; line-height: 1.6; margin-top: 2px">我 12/23–24 請特休，代理人是美玲，有事找她。</div></div></div>
+<div class="ms" role="log" aria-label="# 財務部 會計課 的訊息" tabindex="0">
+<div class="day">今天</div>
+<div class="m" data-root="t1"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#E8F5EC;color:#15803D;font-size:14px">雅</span><div><div class="w"><b>張雅婷</b> <span class="meta">09:42</span></div><div class="x">年底關帳的報帳截止是 12/27，大家手上的單據記得這週送。</div>
+<button type="button" class="th" data-th="t1" aria-expanded="false"><span class="stk"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#E6F4F6;color:#0E7490;font-size:12px">宗</span><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#F0F2F5;color:#3F4654;font-size:12px">美</span><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#EEF2FF;color:#2A4FD7;font-size:12px">明</span></span>4 則回覆<small>最後回覆 11:02</small></button></div></div>
+<div class="m"><span class="av" aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: #EEF2FF; color: #2A4FD7; font-weight: 700">購</span><div><div class="w"><b>採購申請</b> <span class="chip">服務通知</span> <span class="meta">10:05</span></div>
+<div class="card" style="margin-top: 6px; padding: 14px"><div class="meta" style="font-size: 12px"><span class="chip" style="background: #FEF3E2; color: #B45309">今天到期</span> 待你簽核</div><div style="font-weight: 600; font-size: 15px; margin-top: 6px">採購單 PO-2026-1184：筆電 12 台，NT$ 486,000</div><div style="margin-top: 10px; display: flex; gap: 8px"><a class="btn" href="#s-approval" style="display: inline-flex; align-items: center; height: 36px; box-sizing: border-box">查看</a><button type="button" class="btn p" style="height: 36px">同意</button></div></div></div></div>
+<div class="m" data-root="t2"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#FEF3E2;color:#B45309;font-size:14px">志</span><div><div class="w"><b>林志豪</b> <span class="meta">10:12</span></div><div class="x">我 12/23–24 請特休，代理人是美玲，有事找她。</div>
+<button type="button" class="th" data-th="t2" aria-expanded="false"><span class="stk"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#EEF2FF;color:#2A4FD7;font-size:12px">明</span><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#F0F2F5;color:#3F4654;font-size:12px">美</span></span>2 則回覆<small>最後回覆 10:31</small></button></div></div>
+<div class="m" data-root="t3"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#E6F4F6;color:#0E7490;font-size:14px">宗</span><div><div class="w"><b>李宗翰</b> <span class="meta">11:20</span></div><div class="x">年底關帳 checklist 更新了，第 4 步改成先對匯率再認列，請大家看一下。</div><a class="fl" href="#s-km"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><span>年底關帳 checklist<small>文件 · 財務部 會計課</small></span></a><br>
+<button type="button" class="th" data-th="t3" aria-expanded="false"><span class="stk"><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#E8F5EC;color:#15803D;font-size:12px">雅</span><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#F0F2F5;color:#3F4654;font-size:12px">美</span><span class="av" aria-hidden="true" style="width:24px;height:24px;background:#E6F4F6;color:#0E7490;font-size:12px">宗</span></span>3 則回覆<span class="nw">2 則新回覆</span><small>最後回覆 13:05</small></button></div></div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#F0F2F5;color:#3F4654;font-size:14px">美</span><div><div class="w"><b>許美玲</b> <span class="meta">13:26</span></div><div class="x"><span class="at">@AI</span> 我 12/18 從大阪出差回來，住宿費要用哪一天的匯率？要附什麼單據？最晚什麼時候送？</div></div></div>
+<div class="m" data-root="t4"><span class="av ai" aria-hidden="true" style="width:36px;height:36px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></span><div><div class="w"><b>TW$P 助理</b> <span class="chip" style="background: #EEF2FF; color: #1D3BA8">AI</span> <span class="meta">13:26 · 回覆 許美玲</span></div>
+<div class="an">
+<ul style="margin-top: 0"><li><b>匯率</b>：用出差首日的台灣銀行牌告匯率。</li><li><b>單據</b>：住宿附發票，抬頭要是公司全名；交通附票根或電子票證。</li><li><b>期限</b>：規範是返回後 15 日內，也就是 2027/01/02 前。但本課年底關帳的截止是 <b>12/27</b>，請在這之前送出。</li></ul>
+<div class="sr"><span class="meta">依據</span><a href="#s-km">文件：差旅報帳作業規範 v3</a><button type="button" class="th" style="margin: 0; min-height: 32px; background: #fff; border-color: #DCE3FB; font-weight: 400" data-th="t1" aria-expanded="false">訊息：張雅婷 09:42</button></div>
+<div class="bn">以許美玲的身分查詢。回覆會貼在頻道，所以只用頻道成員都看得到的資料；其他資料只會私下回覆提問的人。</div>
 </div>
-<label style="margin: 0 24px 24px; display: flex; gap: 10px; align-items: center; background: #fff; border: 1px solid #D5D9E0; border-radius: 10px; padding: 0 12px; height: 48px"><span style="position: absolute; left: -9999px">輸入訊息</span><input type="text" placeholder="傳訊息到 # 財務部 會計課" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent"></label>
+<button type="button" class="th" data-th="t4" aria-expanded="false">在討論串追問</button></div></div>
+</div>
+<label class="cp"><span class="vh">輸入訊息</span><input type="text" placeholder="傳訊息到 # 財務部 會計課"></label>
+<div class="hp">輸入 <span class="at">@AI</span> 可以直接問 TW$P 助理，頻道裡的人都看得到問題與回覆。</div>
 </main>
+<aside class="tp" aria-label="討論串" data-panel="t1" hidden>
+<header><div><h2>討論串</h2><div class="meta"># 財務部 會計課</div></div><button type="button" class="xb" aria-label="關閉討論串" data-th=""><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="tb">
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#E8F5EC;color:#15803D;font-size:14px">雅</span><div><div class="w"><b>張雅婷</b> <span class="meta">09:42</span></div><div class="x">年底關帳的報帳截止是 12/27，大家手上的單據記得這週送。</div></div></div>
+<div class="day" style="margin-top: 8px">4 則回覆</div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#E6F4F6;color:#0E7490;font-size:14px">宗</span><div><div class="w"><b>李宗翰</b> <span class="meta">09:50</span></div><div class="x">11 月發生、還沒報的也算嗎？</div></div></div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#E8F5EC;color:#15803D;font-size:14px">雅</span><div><div class="w"><b>張雅婷</b> <span class="meta">09:53</span></div><div class="x">算，請一起在 12/27 前送。</div></div></div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#F0F2F5;color:#3F4654;font-size:14px">美</span><div><div class="w"><b>許美玲</b> <span class="meta">10:40</span></div><div class="x">國外出差的單據還在整理，我這週會送。</div></div></div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#EEF2FF;color:#2A4FD7;font-size:14px">明</span><div><div class="w"><b>王小明</b> <span class="meta">11:02</span></div><div class="x">收到，我的今天送。</div></div></div>
+</div>
+<label class="al"><input type="checkbox">同時傳到 # 財務部 會計課</label>
+<label class="cp"><span class="vh">在討論串回覆</span><input type="text" placeholder="回覆，或輸入 @AI 提問"></label>
+</aside>
+<aside class="tp" aria-label="討論串" data-panel="t2" hidden>
+<header><div><h2>討論串</h2><div class="meta"># 財務部 會計課</div></div><button type="button" class="xb" aria-label="關閉討論串" data-th=""><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="tb">
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#FEF3E2;color:#B45309;font-size:14px">志</span><div><div class="w"><b>林志豪</b> <span class="meta">10:12</span></div><div class="x">我 12/23–24 請特休，代理人是美玲，有事找她。</div></div></div>
+<div class="day" style="margin-top: 8px">2 則回覆</div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#EEF2FF;color:#2A4FD7;font-size:14px">明</span><div><div class="w"><b>王小明</b> <span class="meta">10:20</span></div><div class="x">24 日的付款審核也找美玲嗎？</div></div></div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#F0F2F5;color:#3F4654;font-size:14px">美</span><div><div class="w"><b>許美玲</b> <span class="meta">10:31</span></div><div class="x">對，已經交接好了，直接找我。</div></div></div>
+</div>
+<label class="al"><input type="checkbox">同時傳到 # 財務部 會計課</label>
+<label class="cp"><span class="vh">在討論串回覆</span><input type="text" placeholder="回覆，或輸入 @AI 提問"></label>
+</aside>
+<aside class="tp" aria-label="討論串" data-panel="t3" hidden>
+<header><div><h2>討論串</h2><div class="meta"># 財務部 會計課</div></div><button type="button" class="xb" aria-label="關閉討論串" data-th=""><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="tb">
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#E6F4F6;color:#0E7490;font-size:14px">宗</span><div><div class="w"><b>李宗翰</b> <span class="meta">11:20</span></div><div class="x">年底關帳 checklist 更新了，第 4 步改成先對匯率再認列，請大家看一下。</div><a class="fl" href="#s-km"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><span>年底關帳 checklist<small>文件 · 財務部 會計課</small></span></a></div></div>
+<div class="day" style="margin-top: 8px">3 則回覆</div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#F0F2F5;color:#3F4654;font-size:14px">美</span><div><div class="w"><b>許美玲</b> <span class="meta">11:48</span></div><div class="x">第 4 步的匯率是用月底的，還是交易日的？</div></div></div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#E6F4F6;color:#0E7490;font-size:14px">宗</span><div><div class="w"><b>李宗翰</b> <span class="meta">12:58</span></div><div class="x">月底評價用月底匯率，差旅報帳照原本的作業規範。</div></div></div>
+<div class="m"><span class="av" aria-hidden="true" style="width:36px;height:36px;background:#E8F5EC;color:#15803D;font-size:14px">雅</span><div><div class="w"><b>張雅婷</b> <span class="meta">13:05</span></div><div class="x">了解，我這邊的底稿會照新順序做。</div></div></div>
+</div>
+<label class="al"><input type="checkbox">同時傳到 # 財務部 會計課</label>
+<label class="cp"><span class="vh">在討論串回覆</span><input type="text" placeholder="回覆，或輸入 @AI 提問"></label>
+</aside>
+<aside class="tp" aria-label="討論串" data-panel="t4" hidden>
+<header><div><h2>討論串</h2><div class="meta"># 財務部 會計課</div></div><button type="button" class="xb" aria-label="關閉討論串" data-th=""><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="tb">
+<div class="m"><span class="av ai" aria-hidden="true" style="width:36px;height:36px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></span><div><div class="w"><b>TW$P 助理</b> <span class="chip" style="background: #EEF2FF; color: #1D3BA8">AI</span> <span class="meta">13:26 · 回覆 許美玲</span></div>
+<div class="an">
+<ul style="margin-top: 0"><li><b>匯率</b>：用出差首日的台灣銀行牌告匯率。</li><li><b>單據</b>：住宿附發票，抬頭要是公司全名；交通附票根或電子票證。</li><li><b>期限</b>：規範是返回後 15 日內，也就是 2027/01/02 前。但本課年底關帳的截止是 <b>12/27</b>，請在這之前送出。</li></ul>
+<div class="sr"><span class="meta">依據</span><a href="#s-km">文件：差旅報帳作業規範 v3</a><span class="meta">訊息：張雅婷 09:42</span></div>
+<div class="bn">以許美玲的身分查詢。回覆會貼在頻道，所以只用頻道成員都看得到的資料；其他資料只會私下回覆提問的人。</div>
+</div></div></div>
+<div class="day" style="margin-top: 8px">還沒有回覆</div>
+<div class="meta" style="padding: 0 12px; line-height: 1.6">在這裡追問要再 <span class="at">@AI</span> 一次，助理會接著上面的內容回答。</div>
+</div>
+<label class="al"><input type="checkbox">同時傳到 # 財務部 會計課</label>
+<label class="cp"><span class="vh">在討論串回覆</span><input type="text" placeholder="回覆，或輸入 @AI 提問"></label>
+</aside>
+<aside class="tp" aria-label="討論串" data-panel="all" hidden>
+<header><div><h2>討論串</h2><div class="meta">你發起、回覆過或被提及的</div></div><button type="button" class="xb" aria-label="關閉討論串" data-th=""><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="tb">
+<button type="button" class="li" data-th="t3"><b>李宗翰</b>年底關帳 checklist 更新了，第 4 步改成先對匯率…<br><small># 財務部 會計課 · 3 則回覆 · 13:05 </small> <span class="nw">2 則新回覆</span></button>
+<button type="button" class="li" data-th="t1"><b>張雅婷</b>年底關帳的報帳截止是 12/27，大家手上的單據…<br><small># 財務部 會計課 · 4 則回覆 · 11:02</small></button>
+<button type="button" class="li" data-th="t2"><b>林志豪</b>我 12/23–24 請特休，代理人是美玲…<br><small># 財務部 會計課 · 2 則回覆 · 10:31</small></button>
+</div>
+
+</aside>
 </div>
 </section>
 <section class="screen" id="s-km" aria-label="文件">
@@ -3256,6 +3428,7 @@ root.addEventListener('keydown',function(e){if(e.key==='Escape'&&(app.state.pop|
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.23-5',t:'2026-12-23 06:57',topic:'chat',title:'訊息頁加入討論串與 @AI，頻道與私訊增加',added:[],changed:['s-chat'],note:'左側改為 12 個頻道（組織、專案、共用群組三組）與 11 位私訊，可收合。三則訊息有討論串，點開在右側側板閱讀，參照 Slack。最底示範同事 @AI 查詢差旅報帳規定，AI 附依據回覆在頻道裡。頻道擁有者與成員數改為和組織頻道頁一致。'},
  {v:'2026.12.23-4',t:'2026-12-23 06:48',topic:'calendar',title:'行事曆改版：訂閱同事、差勤與公司官方行事曆',added:[],changed:['s-calendar','s-reference'],note:'版面參考 Google Calendar，可以實際操作：左側勾選來源，切換團隊並排、週、月檢視，訂閱更多行事曆，新增會議。差勤顯示請假、公出、遠端，不顯示假別；放假日與公司活動預設訂閱，不能退訂。參考對照新增行事曆一項。'},
  {v:'2026.12.23-3',t:'2026-12-23 06:45',topic:'meta',title:'左上角標題與主選單圖示改為 W$',added:[],changed:[],note:'頂部左上角的標題改為「W$ 介面設計方案」，左側主選單最上方的圖示改顯示「W$」。其他地方的名稱不變。'},
  {v:'2026.12.23-1',t:'2026-12-23 00:30',topic:'sidebar',title:'側欄規則補上 ClickUp 的參考',added:[],changed:['s-navrules'],note:'補漏：側欄規則的參考說明加上 ClickUp 4.0 的固定左側導覽與「More」釘選，以及改版後側欄收合時導覽列會移動的使用者回饋。'},
@@ -3287,6 +3460,9 @@ var LOG=[
  {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
 ];
 var TOPICS=[
+ {id:'chat',name:'訊息：討論串與 @AI',status:'設計稿',sum:'討論收在討論串裡，頻道主畫面保持簡短；任何成員都能在頻道 @AI 查資料，回覆附依據，且只用全體成員都看得到的資料。',
+  screens:[['s-chat','左側頻道與私訊清單；點「則回覆」打開右側討論串；最底是 @AI 的提問與回覆，留意依據與回覆下方的資料範圍說明'],['s-orgchannel','同一個頻道的成員與服務存取，決定 @AI 在頻道裡能引用什麼']],
+  docs:[['設計更新：訊息的討論串與 @AI','docs/design/2026-12-23-chat-threads-ai.md'],['設計更新：動態頻道','docs/design/2026-12-20-dynamic-channel.md'],['設計更新：AI Agent 參考各家改版','docs/design/2026-12-21-ai-agent.md']]},
  {id:'calendar',name:'行事曆：訂閱與團隊檢視',status:'設計稿',sum:'把自己、團隊、差勤與公司官方的行事曆疊在一起看；訂閱只決定要不要看，能看到多少由來源決定。',
   screens:[['s-calendar','左側勾選來源、團隊並排、月檢視看尾牙與運動會；按「訂閱更多行事曆」看各來源能看到什麼'],['s-reference','行事曆借用了 Google Calendar、Teams、釘釘、飛書、ClickUp 的哪些做法']],
   docs:[['設計更新：行事曆','docs/design/2026-12-23-calendar.md'],['行事曆服務權限情境','docs/行事曆服務權限情境.md']]},
@@ -3403,6 +3579,23 @@ setTimeout(function(){window.scrollTo(0,0)},0);}
 window.addEventListener('hashchange',show);show();
 document.addEventListener('click',function(e){var a=e.target.closest('a[href="#"]');if(a)e.preventDefault();});
 window.addEventListener('load',function(){setTimeout(function(){window.scrollTo(0,0)},0)});
+</script>
+<script>
+(function(){
+/* ===== 訊息：討論串側板 ===== */
+var r=document.getElementById('s-chat'),ms=r.querySelector('.ms'),from=null,used=false;
+function open(t,focus){
+ r.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==t});
+ r.querySelectorAll('[data-root]').forEach(function(m){m.classList.toggle('sel',m.dataset.root===t)});
+ r.querySelectorAll('[aria-expanded][data-th]').forEach(function(b){b.setAttribute('aria-expanded',b.dataset.th===t)});
+ if(focus){var p=t&&r.querySelector('[data-panel="'+t+'"] .xb');if(p)p.focus();else if(from)from.focus()}
+}
+r.addEventListener('click',function(e){var b=e.target.closest('[data-th]');if(!b)return;var t=b.dataset.th;if(t&&!b.closest('.tp'))from=b;if(b.getAttribute('aria-expanded')==='true')t='';open(t,true)});
+r.addEventListener('keydown',function(e){if(e.key==='Escape'&&r.querySelector('.tp:not([hidden])'))open('',true)});
+/* 第一次進入：桌機先打開一則討論串，訊息捲到最新 */
+function enter(){if(used||location.hash!=='#s-chat')return;used=true;if(innerWidth>1180)open('t3');requestAnimationFrame(function(){ms.scrollTop=ms.scrollHeight})}
+window.addEventListener('hashchange',enter);enter();
+})();
 </script>
 <script>
 (function(){
