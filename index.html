@@ -173,6 +173,15 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-calendar .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
 #s-calendar .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
 #s-calendar .meta{font-size:13px;color:#5B6270}
+#s-calendar .cb{font:inherit;background:none;border:0;padding:0;color:inherit;text-align:left;cursor:pointer}
+#s-calendar .cal-b{font:inherit;font-size:14px;height:40px;border-radius:8px;border:1px solid #D5D9E0;background:#fff;color:#14171C;padding:0 14px;cursor:pointer}
+#s-calendar .cal-b:hover{background:#F7F8FA}
+#s-calendar .cal-i{font:inherit;font-size:14px;height:40px;box-sizing:border-box;border:1px solid #D5D9E0;border-radius:8px;padding:0 12px;background:#fff;color:#14171C;width:100%}
+#s-calendar .cal-r{display:flex;align-items:center;gap:8px;min-height:32px;font-size:14px;cursor:pointer}
+#s-calendar .cal-r input{width:16px;height:16px;margin:0;flex:none}
+#s-calendar .cal-e{font:inherit;display:block;box-sizing:border-box;text-align:left;cursor:pointer;overflow:hidden;border-radius:6px;padding:3px 6px;font-size:12px;line-height:1.35}
+#s-calendar .cal-e:hover{filter:brightness(.97)}
+#s-calendar button:focus-visible,#s-calendar input:focus-visible,#s-calendar select:focus-visible{outline:2px solid #2A4FD7;outline-offset:1px}
 #s-catalog{margin:0;background:#F5F6F8}
 #s-catalog a{color:#2A4FD7;text-decoration:none}
 #s-catalog a:hover{color:#1D3BA8}
@@ -1037,28 +1046,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <section class="screen" id="s-calendar" aria-label="行事曆">
-<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
-<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
-<div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">行事曆 <span style="font-size: 18px; color: #5B6270; font-weight: 500">Calendar</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">個人、頻道與會議室的行事曆疊在一起看。別人的私人事件只顯示「忙碌」。</p></div>
-<div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">今天</button><button class="btn p">新增會議</button></div>
-</header>
-<div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<aside class="card" style="flex: 1 1 220px; max-width: 240px; padding: 16px; font-size: 14px" aria-label="行事曆清單">
-<div style="font-weight: 600; font-size: 13px; color: #3F4654">我的行事曆</div>
-<label style="display: flex; gap: 8px; align-items: center; padding: 6px 0"><input type="checkbox" checked> 王小明</label>
-<div style="font-weight: 600; font-size: 13px; color: #3F4654; margin-top: 10px">頻道行事曆</div>
-<label style="display: flex; gap: 8px; align-items: center; padding: 6px 0"><input type="checkbox" checked> 財務部 會計課</label>
-<label style="display: flex; gap: 8px; align-items: center; padding: 6px 0"><input type="checkbox"> 新竹三廠 2027 歲修</label>
-<div style="font-weight: 600; font-size: 13px; color: #3F4654; margin-top: 10px">會議室</div>
-<label style="display: flex; gap: 8px; align-items: center; padding: 6px 0"><input type="checkbox"> 新竹 A3 樓層</label>
-<a href="#s-agent" style="display: block; margin-top: 12px; font-size: 13px">請 TW$P 助理找時間 →</a>
-</aside>
-<div class="card" style="flex: 999 1 560px; min-width: 0; overflow-x: auto">
-<div style="display: grid; grid-template-columns: 64px repeat(5, minmax(min(110px, 100%), 1fr)); grid-template-rows: 40px repeat(9, 56px); min-width: 620px"><div style="grid-column: 2; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週一 12/28</div><div style="grid-column: 3; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週二 12/29</div><div style="grid-column: 4; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週三 12/30</div><div style="grid-column: 5; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週四 12/31</div><div style="grid-column: 6; grid-row: 1; padding: 10px; font-size: 13px; font-weight: 600; border-bottom: 1px solid #E3E6EB; border-left: 1px solid #EEF0F3">週五 1/1 <span style="font-weight: 400; color: #5B6270">開國紀念日</span></div><div style="grid-column: 1; grid-row: 2; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">9:00</div><div style="grid-column: 2; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 2; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 3; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">10:00</div><div style="grid-column: 2; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 3; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 4; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">11:00</div><div style="grid-column: 2; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 4; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 5; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">12:00</div><div style="grid-column: 2; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 5; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 6; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">13:00</div><div style="grid-column: 2; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 6; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 7; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">14:00</div><div style="grid-column: 2; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 7; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 8; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">15:00</div><div style="grid-column: 2; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 8; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 9; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">16:00</div><div style="grid-column: 2; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 9; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 1; grid-row: 10; font-size: 12px; color: #5B6270; padding: 4px 8px; border-top: 1px solid #EEF0F3">17:00</div><div style="grid-column: 2; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 3; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 4; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 5; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 6; grid-row: 10; border-top: 1px solid #EEF0F3; border-left: 1px solid #EEF0F3"></div><div style="grid-column: 2; grid-row: 2 / 4; margin: 3px 4px; background: #EEF2FF; border-left: 0; border-radius: 8px; padding: 8px; font-size: 13px; color: #14171C; z-index: 1"><b style="color: #2A4FD7">部門週會</b><div class="meta" style="font-size: 12px">會計課 行事曆</div></div><div style="grid-column: 3; grid-row: 7 / 8; margin: 3px 4px; background: #EEF2FF; border-left: 0; border-radius: 8px; padding: 8px; font-size: 13px; color: #14171C; z-index: 1"><b style="color: #2A4FD7">Q4 預算檢討</b><div class="meta" style="font-size: 12px">新竹 A3-12</div></div><div style="grid-column: 4; grid-row: 3 / 5; margin: 3px 4px; background: #F0F2F5; border-left: 0; border-radius: 8px; padding: 8px; font-size: 13px; color: #14171C; z-index: 1"><b style="color: #5B6270">忙碌</b><div class="meta" style="font-size: 12px">私人事件，只顯示忙碌</div></div><div style="grid-column: 5; grid-row: 7 / 8; margin: 3px 4px; background: #E8F5EC; border-left: 0; border-radius: 8px; padding: 8px; font-size: 13px; color: #14171C; z-index: 1"><b style="color: #15803D">供應商會議</b><div class="meta" style="font-size: 12px">視訊</div></div></div>
-</div>
-</div>
-</main>
-</div>
+<div id="cal-root" style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap"></div>
 </section>
 <section class="screen" id="s-widgets" aria-label="新增 widget">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
@@ -2779,7 +2767,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </section>
 <script>
-(function(){var D={"P": [["t", "Teams"], ["s", "Slack"], ["d", "釘釘"], ["f", "飛書"], ["c", "ClickUp"], ["o", "其他平台"]], "C": [{"id": "rail", "cat": "ui", "name": "左側主選單：AI Agent、Dashboard＋7 個核心服務＋更多服務", "screen": "NavRules", "p": "tsdfco", "b": [["t", "Teams 左側 app 列：管理員用 app setup policy 為不同使用者釘選 app、決定順序，也能決定使用者可否自行釘選；同一組釘選在手機版顯示在底部"], ["s", "Slack 導覽列：首頁、私訊、動態等分頁；沒勾選的項目收進「更多」，使用者可自行調整順序"], ["d", "釘釘工作台：核心功能以外的應用集中在工作台，以圖示格瀏覽"], ["f", "飛書側欄：訊息、日曆、雲文檔等核心功能各占一格；飛書專案可把工作項「pin 到導航欄」"], ["o", "Material Design 3：直式側欄放 3–7 個目的地，手機寬度改用底部導覽列；目的地多時改用可展開的側欄"], ["c", "ClickUp 4.0：左側固定的 Global Navigation；Chat、AI Hub、Planner、App Center 可從「More」釘選或取消，旁邊的 Home Sidebar 可自訂。改版後使用者反映常用項目要另外找、收合側欄時導覽列會移動"]], "adj": "側欄由上而下：AI Agent、Dashboard，接著簽核、待辦、訊息、文件、檔案、公告、行事曆；分隔線下放依客群或使用者釘選的服務（最多 3 個），最後是「更多服務」。TW$P 標誌只是品牌，點了也回 Dashboard。視窗變矮或變窄時，從下往上把項目收進「更多」，未處理數字加總到「更多」；平板只留前 5 個，手機改成底部 5 格。", "why": "核心服務每個人每天都用，位置固定才記得住；但服務只會越來越多，所以把「收」的規則定清楚，而不是讓側欄無限變長或出現捲軸。", "src": [["Microsoft Learn：Teams app setup policies", "https://learn.microsoft.com/microsoftteams/teams-app-setup-policies"], ["Slack：Adjust your sidebar preferences", "https://slack.com/help/articles/212596808"], ["飛書：飛書項目導航欄介紹", "https://www.feishu.cn/content/1zwvmup9"], ["飛書：飛書項目之任務配置（pin 到導航欄）", "https://www.feishu.cn/content/2cmczdvr"], ["Android Developers：Build responsive navigation", "https://developer.android.com/develop/ui/views/layout/build-responsive-navigation"], ["SAP Fiori for Android：Navigation Rail（M3）", "https://www.sap.com/design-system/fiori-design-android/v26-4/components/m3-standard-components/navigation-rail/usage"], ["ClickUp Help：Intro to ClickUp 4.0", "https://help.clickup.com/hc/en-us/articles/12157360089495"], ["ClickUp Feedback：Change 4.0 Sidebar Navigation Back!（使用者回饋）", "https://feedback.clickup.com/feature-requests/p/change-sidebar-navigation-back"]]}, {"id": "home", "cat": "ui", "name": "Dashboard：側欄的一格，由各服務提供 widget", "screen": "Main", "p": "dfco", "b": [["o", "Microsoft Viva Connections：Dashboard 由卡片（Adaptive Card Extensions）組成，可來自 Teams app、合作夥伴或自建；卡片可直接互動或打開 Quick View，同一張卡在桌機與手機都能顯示"], ["d", "釘釘工作台：分角色、行業、自訂工作台；自訂工作台的組件分官方、三方、自建，組件有專屬 SDK 可發請求、開應用"], ["f", "飛書工作台：網頁應用可嵌入工作台，並可開發工作台小組件"], ["c", "ClickUp Dashboard：由卡片組成，有 AI StandUp、AI Executive Summary、AI Project Update 等 AI 卡片；卡片全部由 ClickUp 提供，第三方不能做卡片"]], "adj": "Dashboard 只是一個容器：每個 widget 由服務在上架資料裡宣告，平台負責外框、排版與 RWD，服務只回傳內容。widget 以使用者身分讀取資料，動作呼叫服務自己的 API；平台依客群內建建議的預設 widget，使用者可自行增減、排列並隨時恢復預設。外框標示「由誰提供」與「平台核心／第二方」。", "why": "首頁若由平台寫死，每多一個服務就要改平台；改成 widget 後，服務團隊自己決定要露出什麼，平台只管規則與一致性。標示提供者，出問題時使用者知道找誰。", "src": [["Microsoft Learn：Overview of Viva Connections Extensibility", "https://learn.microsoft.com/sharepoint/dev/spfx/viva/overview-viva-connections"], ["Microsoft Learn：Design guidance for Viva Connections cards", "https://learn.microsoft.com/sharepoint/dev/spfx/viva/design/design-intro"], ["阿里雲開發者社區：釘釘工作台的能力開放", "https://developer.aliyun.com/article/989013"], ["阿里雲開發者社區：從0到1教你自定義工作台組件開發", "https://developer.aliyun.com/article/1036931"], ["飛書開放平台：體驗小組件", "https://open.feishu.cn/document/client-docs/block/experience-block.md"], ["ClickUp Help：AI Cards", "https://help.clickup.com/hc/en-us/articles/30554022309655-AI-Cards"]]}, {"id": "todo", "cat": "ui", "name": "簽核與待辦分成兩個服務", "screen": "Task", "p": "tdfc", "b": [["t", "Teams：Approvals 與 Planner／To Do 是不同的 app"], ["d", "釘釘：OA 審批與待辦是兩個應用；三方系統的審批節點可同步生成釘釘待辦"], ["f", "飛書：審批與任務是兩個應用；三方審批中，審批中心只負責展示、操作與通知，流程由業務系統自己跑"], ["c", "ClickUp：沒有獨立的簽核服務，簽核用自訂狀態與 task 串接；使用者要求能強制「未核准不能往下走」"]], "adj": "簽核（做決定：同意、退回、轉交）與待辦（做事情：指派、進度、SLA、工單）各有自己的資料模型與權限。簽核結束後要執行的事，由簽核服務自動建立待辦並連回簽核單；兩邊在 Dashboard 各有一個 widget。", "why": "簽核背後是流程引擎與核決權限，稽核要求高；待辦背後是指派與狀態流轉。混在一起，兩種狀態模型會互相牽制，使用者也分不清「要我決定」還是「要我做」。", "src": [["SP 平台架構文件（專案內）：第 8 項統一待辦中心、第 10 項流程與審批中心", ""], ["飛書開放平台：三方審批定義概述", "https://open.feishu.cn/document/server-docs/approval-v4/external_approval/overview?lang=zh-CN"], ["ClickUp Blog：How Agencies Can Optimize Approval Workflows", "https://clickup.com/blog/how-agencies-can-optimize-approval-workflows/"], ["ClickUp Feedback：Enforced Approvals and Dependencies（使用者回饋）", "https://feedback.clickup.com/feature-requests/p/enforced-approvals-and-dependencies-for-projects"]]}, {"id": "channel", "cat": "ui", "name": "動態頻道：一個頻道綁定各服務的容器", "screen": "Channel", "p": "dfc", "b": [["d", "釘釘：群內知識庫預設繼承群成員，可另行設定；群釘盤隨群解散而消失（較早期說明）"], ["f", "飛書：文件、日曆、雲盤各自獨立，群組以會話標籤頁引用，新增標籤頁的人須有該文件權限"], ["c", "ClickUp 位置型頻道：每個 Space、Folder、List 最多一個頻道，可見範圍跟著位置、不能設私人；頻道固定在原位置，使用者要求能搬移或解綁"]], "adj": "動態頻道就是啟用了聊天的共用群組：平台管成員與角色，頻道綁定行事曆、文件空間、雲端硬碟與待辦專案；各服務把管理、編輯、檢視三個通用角色翻成自己的細部權限。頻道與容器可以解綁、換綁；結束時封存並移交，不連帶刪除。", "why": "成員只設定一次，稽核也只看一處；同時避開 ClickUp「頻道卡在原位置」與釘釘「群解散資料跟著消失」兩個坑。", "src": [["ClickUp Help：What are Channels?", "https://help.clickup.com/hc/en-us/articles/30090074843415-What-are-Channels"], ["ClickUp Feedback：Move Chat Channels Between Spaces, Folders or Lists（使用者回饋）", "https://feedback.clickup.com/chat-feedback/p/possibility-to-attach-and-detach-channels-from-lists-folders-workspaces"], ["DingTalk Help：Manage members and permissions", "https://help.dingtalk.io/docs/knowledge-group/manage-members-permissions.md"], ["飛書開放平台：添加會話標籤頁", "https://open.larkoffice.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/chat-tab/create.md"]]}, {"id": "announce", "cat": "ui", "name": "公告是獨立服務，不是聊天裡的一種訊息", "screen": "Announce", "p": "dc", "b": [["d", "釘釘公告：有保密等級，保密公告只有管理員與接收人看得到"], ["c", "ClickUp：公告是頻道裡的 Post（可標為 Announcement），誰看得到完全由頻道決定；4.0 把聊天與 Posts 合成同一分頁後，使用者反映重要公告被淹沒"]], "adj": "公告有自己的發布單位、發布範圍（落在發布者的管理範圍內）、保密等級、確認已讀與轉傳規則；頻道只是發送對象之一，公告分頁列出發給這個頻道的公告。", "why": "10 萬人的公告要能追已讀、限轉傳、發布者離職後由單位接手；這些都做不進一則聊天訊息。", "src": [["SP 平台架構文件（專案內）：#3 釘釘公告保密等級", ""], ["ClickUp Help：View Posts", "https://help.clickup.com/hc/en-us/articles/30098287261975-View-Posts"], ["ClickUp Feedback：Bring Back Separate Posts Tab in Channels", "https://feedback.clickup.com/feature-requests/p/bring-back-separate-posts-tab-in-channels"]]}, {"id": "activity", "cat": "ui", "name": "動態", "screen": "Main", "p": "t", "b": [["t", "Teams 活動摘要：被提及、回覆、應用通知集中一處"]], "adj": "只收服務事件（結案、被提及、預約成功），不收聊天訊息，聊天留在公司 IM。", "why": "TW$P 不重做 IM；動態只回答「我的服務有什麼變化」。", "src": [["Microsoft Teams 產品頁", "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software"]]}, {"id": "ai", "cat": "ui", "name": "TW$P 助理", "screen": "Agent", "p": "tsfc", "b": [["t", "Copilot in Teams 與 Facilitator：會議與聊天摘要"], ["s", "Slack AI：頻道摘要；管理員可限制 AI 存取特定頻道"], ["f", "飛書智能夥伴：企業內的 AI 助理"], ["c", "ClickUp Brain 與 Super Agents：管理員控制每個 agent 能用哪些工具與資料、誰能觸發；每個動作都記錄。AI StandUp 只用公開的 task，私人 task 不納入"]], "adj": "畫面直接寫出邊界：只看得到你本來看得到的資料、動作留紀錄、決定仍由人做；摘要寫依據。", "why": "Security first：AI 不能成為繞過權限的捷徑，使用者也要知道摘要從哪裡來。", "src": [["Slack 企業設定與權限", "https://slack.com/help/categories/200122103"], ["ClickUp Help：What are Super Agents?", "https://help.clickup.com/hc/en-us/articles/31010910371991-What-are-Super-Agents"], ["ClickUp Help：Automate StandUps with Brain AI", "https://help.clickup.com/hc/en-us/articles/20011540694551"]]}, {"id": "catalog", "cat": "ui", "name": "服務目錄與整合等級", "screen": "Catalog", "p": "tsfc", "b": [["t", "Teams 應用商店：應用上架審查後供全組織安裝"], ["s", "Slack Marketplace：應用審核與管理員核准"], ["f", "飛書應用目錄：企業自建與商店應用並列"], ["c", "ClickUp App Center：集中連接整合，原生整合由 ClickUp 自己維護；沒有讓外部開發者嵌入介面的應用市集"]], "adj": "用 L1–L3 整合等級與資料分級取代評分與下載數；L1 服務明講「需另外登入、不進統一待辦」。", "why": "內部服務沒有競爭市場，評分沒有意義；使用者真正需要知道的是「能不能放心用、資料多敏感」。", "src": [["Slack：應用管理與核准", "https://api.slack.com/resources/slack-for-admins/app-management"], ["ClickUp Help：Intro to the App Center", "https://help.clickup.com/hc/en-us/articles/12580135233559"], ["ClickUp Feedback：App Marketplace for Community-Built ClickApps（使用者提案）", "https://feedback.clickup.com/feature-requests/p/clickup-app-marketplace-for-community-built-clickapps"]]}, {"id": "consent", "cat": "iam", "name": "三層授權同意", "screen": "ServiceDetail", "p": "tsdfc", "b": [["t", "Entra ID 委派與應用程式權限；Teams 的資源特定同意（RSC），只授權單一團隊或聊天"], ["s", "Slack 細分權限的 bot token 與 user token"], ["d", "釘釘權限點加「權限範圍」限定部門"], ["f", "飛書「可用範圍」與「通訊錄權限範圍」分開設定"], ["c", "ClickUp：給別人用的整合走 OAuth，由使用者授權工作區；另可用個人 API token"]], "adj": "三層權限（代表你、服務自己、只限某範圍）和兩種範圍（誰能用、能讀誰）放在同一頁；顯示誰、何時核准。", "why": "使用者只需要同意與自己有關的那一層；另外兩層由管理員或範圍負責人負責，責任清楚。", "src": [["Microsoft Learn：Resource-specific consent", "https://learn.microsoft.com/en-us/microsoftteams/resource-specific-consent"], ["Slack：Token types", "https://docs.slack.dev/authentication/tokens"], ["飛書開放平台：access token", "https://open.feishu.cn/llms.txt"], ["ClickUp Developer：Getting Started", "https://developer.clickup.com/docs/Getting%20Started"]]}, {"id": "approval", "cat": "ui", "name": "簽核 Approval：待我審、我發起、已審", "screen": "Approval", "p": "df", "b": [["d", "釘釘 OA 審批：依部門主管自動決定審批人"], ["f", "飛書審批：原生與三方審批共用流程"]], "adj": "加上 AI 摘要與核決權限提示；關卡由組織主資料自動算出，主管異動時自動改派。全部核准後自動建立下一步的待辦給執行者。", "why": "審批的難點不是畫面，是「誰該簽」；把它交給組織主資料，各服務就不必各自維護主管關係。", "src": [["SP 平台架構文件（專案內）", ""]]}, {"id": "fo", "cat": "ui", "name": "FO 手機版", "screen": "FO", "p": "df", "b": [["d", "釘釘行動版工作台"], ["f", "飛書行動版工作台"]], "adj": "四個大按鈕、公告朗讀、多語切換、一鍵確認已讀；不放搜尋與服務目錄。", "why": "現場人員時間短、多語、常戴手套；介面要能在幾秒內完成一件事。", "src": []}, {"id": "hr", "cat": "iam", "name": "人事異動預覽", "screen": "HR", "p": "odf", "b": [["o", "Microsoft Entra ID 帳號生命週期與存取覆核"], ["d", "釘釘通訊錄變更事件"], ["f", "飛書通訊錄事件（員工入職、離職、異動）"]], "adj": "以生效日為準，生效前先預覽各服務會做什麼；沒接異動事件的 L1 服務標成「需人工」。", "why": "離職與調職是最常見的權限破口；預覽讓 HR 在生效前就看到遺漏。", "src": [["Microsoft Learn：Entra access reviews", "https://learn.microsoft.com/en-us/entra/id-governance/deploy-access-reviews"]]}, {"id": "console", "cat": "dev", "name": "開發者主控台與上架等級", "screen": "ITConsole", "p": "tsf", "b": [["t", "Teams Developer Portal：manifest、bot 註冊、送審"], ["s", "Slack 應用設定頁：權限、事件、安裝"], ["f", "飛書開發者後台：權限申請與版本發布"]], "adj": "上架步驟直接對應 L2 檢查項目；自動檢查沒過的地方附範例程式。", "why": "好走的路就是標準的路：讓遵循標準比繞過標準更省事。", "src": [["Microsoft Learn：Teams platform", "https://learn.microsoft.com/microsoftteams/platform/"]]}, {"id": "cli", "cat": "dev", "name": "命令列工具", "screen": "RD", "p": "ts", "b": [["t", "Teams developer CLI"], ["s", "Slack CLI"]], "adj": "與網頁同一套身分與權限；可以直接檢查服務是否符合 L2。", "why": "RD 習慣在終端機工作；CLI 讓上架檢查能放進他們既有的流程。", "src": [["Slack：Token types（service token）", "https://docs.slack.dev/authentication/tokens"]]}, {"id": "mcp", "cat": "dev", "name": "一個後端，多個入口（MCP）", "screen": "RD", "p": "tsfc", "b": [["t", "Teams agent 在同一程式同時提供 /api/messages 與 /mcp"], ["s", "Slack 提供 MCP server"], ["f", "飛書開放平台 MCP 工具"], ["c", "ClickUp 官方 MCP server：所有方案可用，只接受 OAuth"]], "adj": "服務的商業邏輯寫一次，透過 MCP 工具目錄讓任何 AI 客戶端使用，權限沿用同一套。", "why": "未來接 IM、Slack 或內部 AI 助理時，只需要換最外層的轉接器。", "src": [["飛書開放平台：MCP 進階設定", "https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/advanced-configuration.md"], ["ClickUp Help：What is ClickUp MCP?", "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP"]]}, {"id": "guard", "cat": "iam", "name": "護欄層與資訊屏障", "screen": "", "p": "tso", "b": [["t", "Microsoft Purview 資訊屏障：阻止特定人員在 Teams 互相聊天、開會"], ["s", "Slack 組織層強制設定，工作區管理員不能覆蓋"], ["o", "Google Cloud 先評估 deny；AWS 以 SCP 設組織護欄"]], "adj": "在三層授權之前加一層不可覆蓋的規則：組織 Deny、人與人的資訊屏障、主體類型上限。", "why": "平台建在 IM 上，「誰能看見誰」是日常操作；這一層目前還在討論中，尚未畫成畫面。", "src": [["Microsoft Learn：Information barriers in Teams", "https://learn.microsoft.com/purview/information-barriers-teams"], ["Google Cloud：Deny policies", "https://cloud.google.com/iam/docs/deny-overview"]]}, {"id": "lifecycle", "cat": "iam", "name": "權限生命週期（JIT、覆核）", "screen": "", "p": "o", "b": [["o", "Microsoft Entra PIM：特權角色需要時才啟用；存取覆核定期檢查"]], "adj": "管理員類權限改為需要時申請、到期收回，並每季覆核。", "why": "常駐的管理員權限是最大的風險；尚未畫成畫面，列在權限模型的待決定事項。", "src": [["Microsoft Learn：Privileged Identity Management", "https://learn.microsoft.com/en-us/training/modules/examine-privileged-identity-management/2-explore-privileged-identity-management"]]}], "CAT": {"ui": "介面", "iam": "身分與權限", "dev": "開發者"}, "SCREEN": {"Main": "Dashboard", "Catalog": "服務目錄", "ServiceDetail": "服務詳情與授權", "Approval": "簽核", "FO": "FO 現場版", "HR": "人事異動", "ITConsole": "服務上架主控台", "RD": "RD 首頁", "Agent": "AI Agent", "Chat": "訊息", "KM": "文件", "Drive": "檔案", "Announce": "公告", "Calendar": "行事曆", "Task": "待辦", "Widgets": "新增 widget", "NavRules": "側欄規則", "Channel": "專案頻道"}, "SCREEN_ID": {"Main": "#s-main", "Catalog": "#s-catalog", "ServiceDetail": "#s-servicedetail", "Approval": "#s-approval", "FO": "#s-fo", "HR": "#s-hr", "ITConsole": "#s-itconsole", "RD": "#s-rd", "Agent": "#s-agent", "Chat": "#s-chat", "KM": "#s-km", "Drive": "#s-drive", "Announce": "#s-announce", "Calendar": "#s-calendar", "Task": "#s-task", "Widgets": "#s-widgets", "NavRules": "#s-navrules", "Channel": "#s-channel"}};
+(function(){var D={"P": [["t", "Teams"], ["s", "Slack"], ["d", "釘釘"], ["f", "飛書"], ["c", "ClickUp"], ["o", "其他平台"]], "C": [{"id": "rail", "cat": "ui", "name": "左側主選單：AI Agent、Dashboard＋7 個核心服務＋更多服務", "screen": "NavRules", "p": "tsdfco", "b": [["t", "Teams 左側 app 列：管理員用 app setup policy 為不同使用者釘選 app、決定順序，也能決定使用者可否自行釘選；同一組釘選在手機版顯示在底部"], ["s", "Slack 導覽列：首頁、私訊、動態等分頁；沒勾選的項目收進「更多」，使用者可自行調整順序"], ["d", "釘釘工作台：核心功能以外的應用集中在工作台，以圖示格瀏覽"], ["f", "飛書側欄：訊息、日曆、雲文檔等核心功能各占一格；飛書專案可把工作項「pin 到導航欄」"], ["o", "Material Design 3：直式側欄放 3–7 個目的地，手機寬度改用底部導覽列；目的地多時改用可展開的側欄"], ["c", "ClickUp 4.0：左側固定的 Global Navigation；Chat、AI Hub、Planner、App Center 可從「More」釘選或取消，旁邊的 Home Sidebar 可自訂。改版後使用者反映常用項目要另外找、收合側欄時導覽列會移動"]], "adj": "側欄由上而下：AI Agent、Dashboard，接著簽核、待辦、訊息、文件、檔案、公告、行事曆；分隔線下放依客群或使用者釘選的服務（最多 3 個），最後是「更多服務」。TW$P 標誌只是品牌，點了也回 Dashboard。視窗變矮或變窄時，從下往上把項目收進「更多」，未處理數字加總到「更多」；平板只留前 5 個，手機改成底部 5 格。", "why": "核心服務每個人每天都用，位置固定才記得住；但服務只會越來越多，所以把「收」的規則定清楚，而不是讓側欄無限變長或出現捲軸。", "src": [["Microsoft Learn：Teams app setup policies", "https://learn.microsoft.com/microsoftteams/teams-app-setup-policies"], ["Slack：Adjust your sidebar preferences", "https://slack.com/help/articles/212596808"], ["飛書：飛書項目導航欄介紹", "https://www.feishu.cn/content/1zwvmup9"], ["飛書：飛書項目之任務配置（pin 到導航欄）", "https://www.feishu.cn/content/2cmczdvr"], ["Android Developers：Build responsive navigation", "https://developer.android.com/develop/ui/views/layout/build-responsive-navigation"], ["SAP Fiori for Android：Navigation Rail（M3）", "https://www.sap.com/design-system/fiori-design-android/v26-4/components/m3-standard-components/navigation-rail/usage"], ["ClickUp Help：Intro to ClickUp 4.0", "https://help.clickup.com/hc/en-us/articles/12157360089495"], ["ClickUp Feedback：Change 4.0 Sidebar Navigation Back!（使用者回饋）", "https://feedback.clickup.com/feature-requests/p/change-sidebar-navigation-back"]]}, {"id": "home", "cat": "ui", "name": "Dashboard：側欄的一格，由各服務提供 widget", "screen": "Main", "p": "dfco", "b": [["o", "Microsoft Viva Connections：Dashboard 由卡片（Adaptive Card Extensions）組成，可來自 Teams app、合作夥伴或自建；卡片可直接互動或打開 Quick View，同一張卡在桌機與手機都能顯示"], ["d", "釘釘工作台：分角色、行業、自訂工作台；自訂工作台的組件分官方、三方、自建，組件有專屬 SDK 可發請求、開應用"], ["f", "飛書工作台：網頁應用可嵌入工作台，並可開發工作台小組件"], ["c", "ClickUp Dashboard：由卡片組成，有 AI StandUp、AI Executive Summary、AI Project Update 等 AI 卡片；卡片全部由 ClickUp 提供，第三方不能做卡片"]], "adj": "Dashboard 只是一個容器：每個 widget 由服務在上架資料裡宣告，平台負責外框、排版與 RWD，服務只回傳內容。widget 以使用者身分讀取資料，動作呼叫服務自己的 API；平台依客群內建建議的預設 widget，使用者可自行增減、排列並隨時恢復預設。外框標示「由誰提供」與「平台核心／第二方」。", "why": "首頁若由平台寫死，每多一個服務就要改平台；改成 widget 後，服務團隊自己決定要露出什麼，平台只管規則與一致性。標示提供者，出問題時使用者知道找誰。", "src": [["Microsoft Learn：Overview of Viva Connections Extensibility", "https://learn.microsoft.com/sharepoint/dev/spfx/viva/overview-viva-connections"], ["Microsoft Learn：Design guidance for Viva Connections cards", "https://learn.microsoft.com/sharepoint/dev/spfx/viva/design/design-intro"], ["阿里雲開發者社區：釘釘工作台的能力開放", "https://developer.aliyun.com/article/989013"], ["阿里雲開發者社區：從0到1教你自定義工作台組件開發", "https://developer.aliyun.com/article/1036931"], ["飛書開放平台：體驗小組件", "https://open.feishu.cn/document/client-docs/block/experience-block.md"], ["ClickUp Help：AI Cards", "https://help.clickup.com/hc/en-us/articles/30554022309655-AI-Cards"]]}, {"id": "todo", "cat": "ui", "name": "簽核與待辦分成兩個服務", "screen": "Task", "p": "tdfc", "b": [["t", "Teams：Approvals 與 Planner／To Do 是不同的 app"], ["d", "釘釘：OA 審批與待辦是兩個應用；三方系統的審批節點可同步生成釘釘待辦"], ["f", "飛書：審批與任務是兩個應用；三方審批中，審批中心只負責展示、操作與通知，流程由業務系統自己跑"], ["c", "ClickUp：沒有獨立的簽核服務，簽核用自訂狀態與 task 串接；使用者要求能強制「未核准不能往下走」"]], "adj": "簽核（做決定：同意、退回、轉交）與待辦（做事情：指派、進度、SLA、工單）各有自己的資料模型與權限。簽核結束後要執行的事，由簽核服務自動建立待辦並連回簽核單；兩邊在 Dashboard 各有一個 widget。", "why": "簽核背後是流程引擎與核決權限，稽核要求高；待辦背後是指派與狀態流轉。混在一起，兩種狀態模型會互相牽制，使用者也分不清「要我決定」還是「要我做」。", "src": [["SP 平台架構文件（專案內）：第 8 項統一待辦中心、第 10 項流程與審批中心", ""], ["飛書開放平台：三方審批定義概述", "https://open.feishu.cn/document/server-docs/approval-v4/external_approval/overview?lang=zh-CN"], ["ClickUp Blog：How Agencies Can Optimize Approval Workflows", "https://clickup.com/blog/how-agencies-can-optimize-approval-workflows/"], ["ClickUp Feedback：Enforced Approvals and Dependencies（使用者回饋）", "https://feedback.clickup.com/feature-requests/p/enforced-approvals-and-dependencies-for-projects"]]}, {"id": "channel", "cat": "ui", "name": "動態頻道：一個頻道綁定各服務的容器", "screen": "Channel", "p": "dfc", "b": [["d", "釘釘：群內知識庫預設繼承群成員，可另行設定；群釘盤隨群解散而消失（較早期說明）"], ["f", "飛書：文件、日曆、雲盤各自獨立，群組以會話標籤頁引用，新增標籤頁的人須有該文件權限"], ["c", "ClickUp 位置型頻道：每個 Space、Folder、List 最多一個頻道，可見範圍跟著位置、不能設私人；頻道固定在原位置，使用者要求能搬移或解綁"]], "adj": "動態頻道就是啟用了聊天的共用群組：平台管成員與角色，頻道綁定行事曆、文件空間、雲端硬碟與待辦專案；各服務把管理、編輯、檢視三個通用角色翻成自己的細部權限。頻道與容器可以解綁、換綁；結束時封存並移交，不連帶刪除。", "why": "成員只設定一次，稽核也只看一處；同時避開 ClickUp「頻道卡在原位置」與釘釘「群解散資料跟著消失」兩個坑。", "src": [["ClickUp Help：What are Channels?", "https://help.clickup.com/hc/en-us/articles/30090074843415-What-are-Channels"], ["ClickUp Feedback：Move Chat Channels Between Spaces, Folders or Lists（使用者回饋）", "https://feedback.clickup.com/chat-feedback/p/possibility-to-attach-and-detach-channels-from-lists-folders-workspaces"], ["DingTalk Help：Manage members and permissions", "https://help.dingtalk.io/docs/knowledge-group/manage-members-permissions.md"], ["飛書開放平台：添加會話標籤頁", "https://open.larkoffice.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/chat-tab/create.md"]]}, {"id": "announce", "cat": "ui", "name": "公告是獨立服務，不是聊天裡的一種訊息", "screen": "Announce", "p": "dc", "b": [["d", "釘釘公告：有保密等級，保密公告只有管理員與接收人看得到"], ["c", "ClickUp：公告是頻道裡的 Post（可標為 Announcement），誰看得到完全由頻道決定；4.0 把聊天與 Posts 合成同一分頁後，使用者反映重要公告被淹沒"]], "adj": "公告有自己的發布單位、發布範圍（落在發布者的管理範圍內）、保密等級、確認已讀與轉傳規則；頻道只是發送對象之一，公告分頁列出發給這個頻道的公告。", "why": "10 萬人的公告要能追已讀、限轉傳、發布者離職後由單位接手；這些都做不進一則聊天訊息。", "src": [["SP 平台架構文件（專案內）：#3 釘釘公告保密等級", ""], ["ClickUp Help：View Posts", "https://help.clickup.com/hc/en-us/articles/30098287261975-View-Posts"], ["ClickUp Feedback：Bring Back Separate Posts Tab in Channels", "https://feedback.clickup.com/feature-requests/p/bring-back-separate-posts-tab-in-channels"]]}, {"id": "activity", "cat": "ui", "name": "動態", "screen": "Main", "p": "t", "b": [["t", "Teams 活動摘要：被提及、回覆、應用通知集中一處"]], "adj": "只收服務事件（結案、被提及、預約成功），不收聊天訊息，聊天留在公司 IM。", "why": "TW$P 不重做 IM；動態只回答「我的服務有什麼變化」。", "src": [["Microsoft Teams 產品頁", "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software"]]}, {"id": "ai", "cat": "ui", "name": "TW$P 助理", "screen": "Agent", "p": "tsfc", "b": [["t", "Copilot in Teams 與 Facilitator：會議與聊天摘要"], ["s", "Slack AI：頻道摘要；管理員可限制 AI 存取特定頻道"], ["f", "飛書智能夥伴：企業內的 AI 助理"], ["c", "ClickUp Brain 與 Super Agents：管理員控制每個 agent 能用哪些工具與資料、誰能觸發；每個動作都記錄。AI StandUp 只用公開的 task，私人 task 不納入"]], "adj": "畫面直接寫出邊界：只看得到你本來看得到的資料、動作留紀錄、決定仍由人做；摘要寫依據。", "why": "Security first：AI 不能成為繞過權限的捷徑，使用者也要知道摘要從哪裡來。", "src": [["Slack 企業設定與權限", "https://slack.com/help/categories/200122103"], ["ClickUp Help：What are Super Agents?", "https://help.clickup.com/hc/en-us/articles/31010910371991-What-are-Super-Agents"], ["ClickUp Help：Automate StandUps with Brain AI", "https://help.clickup.com/hc/en-us/articles/20011540694551"]]}, {"id": "catalog", "cat": "ui", "name": "服務目錄與整合等級", "screen": "Catalog", "p": "tsfc", "b": [["t", "Teams 應用商店：應用上架審查後供全組織安裝"], ["s", "Slack Marketplace：應用審核與管理員核准"], ["f", "飛書應用目錄：企業自建與商店應用並列"], ["c", "ClickUp App Center：集中連接整合，原生整合由 ClickUp 自己維護；沒有讓外部開發者嵌入介面的應用市集"]], "adj": "用 L1–L3 整合等級與資料分級取代評分與下載數；L1 服務明講「需另外登入、不進統一待辦」。", "why": "內部服務沒有競爭市場，評分沒有意義；使用者真正需要知道的是「能不能放心用、資料多敏感」。", "src": [["Slack：應用管理與核准", "https://api.slack.com/resources/slack-for-admins/app-management"], ["ClickUp Help：Intro to the App Center", "https://help.clickup.com/hc/en-us/articles/12580135233559"], ["ClickUp Feedback：App Marketplace for Community-Built ClickApps（使用者提案）", "https://feedback.clickup.com/feature-requests/p/clickup-app-marketplace-for-community-built-clickapps"]]}, {"id": "consent", "cat": "iam", "name": "三層授權同意", "screen": "ServiceDetail", "p": "tsdfc", "b": [["t", "Entra ID 委派與應用程式權限；Teams 的資源特定同意（RSC），只授權單一團隊或聊天"], ["s", "Slack 細分權限的 bot token 與 user token"], ["d", "釘釘權限點加「權限範圍」限定部門"], ["f", "飛書「可用範圍」與「通訊錄權限範圍」分開設定"], ["c", "ClickUp：給別人用的整合走 OAuth，由使用者授權工作區；另可用個人 API token"]], "adj": "三層權限（代表你、服務自己、只限某範圍）和兩種範圍（誰能用、能讀誰）放在同一頁；顯示誰、何時核准。", "why": "使用者只需要同意與自己有關的那一層；另外兩層由管理員或範圍負責人負責，責任清楚。", "src": [["Microsoft Learn：Resource-specific consent", "https://learn.microsoft.com/en-us/microsoftteams/resource-specific-consent"], ["Slack：Token types", "https://docs.slack.dev/authentication/tokens"], ["飛書開放平台：access token", "https://open.feishu.cn/llms.txt"], ["ClickUp Developer：Getting Started", "https://developer.clickup.com/docs/Getting%20Started"]]}, {"id": "approval", "cat": "ui", "name": "簽核 Approval：待我審、我發起、已審", "screen": "Approval", "p": "df", "b": [["d", "釘釘 OA 審批：依部門主管自動決定審批人"], ["f", "飛書審批：原生與三方審批共用流程"]], "adj": "加上 AI 摘要與核決權限提示；關卡由組織主資料自動算出，主管異動時自動改派。全部核准後自動建立下一步的待辦給執行者。", "why": "審批的難點不是畫面，是「誰該簽」；把它交給組織主資料，各服務就不必各自維護主管關係。", "src": [["SP 平台架構文件（專案內）", ""]]}, {"id": "calendar", "cat": "ui", "name": "行事曆：訂閱同事、差勤與公司官方來源", "screen": "Calendar", "p": "tdfco", "b": [["o", "Google Calendar：左側清單勾選要疊在一起看的行事曆；從「其他日曆」訂閱同事，對方沒分享就送出申請；日檢視可讓每個人各占一欄"], ["t", "Outlook／Teams：從通訊錄加入同事的行事曆，可切換並排或重疊"], ["d", "釘釘日曆：共享分五級，從只看忙閒、只看標題到可編輯"], ["f", "飛書日曆：公共日曆由成員搜尋後訂閱；全員日曆由管理員建立、自動訂閱，用來放公司放假安排；請假核准後，同事會在日曆上看到「請假」標示"], ["c", "ClickUp Planner：個人行事曆，與 Google、Outlook 同步；任務排入後一律算忙碌，使用者反映無法改成空閒"]], "adj": "來源分成團隊與同事、差勤、公司官方、會議室與專案四類，訂閱前先寫明「你會看到什麼」。放假日與公司活動預設訂閱，可以隱藏、不能退訂。差勤一天只占一格，只顯示請假、公出、遠端，不顯示假別。", "why": "訂閱只決定要不要看，不會放寬權限；能看到多少仍由來源決定。差勤是大家排會議最需要的資訊，但假別屬於人資資料。", "src": [["Google Calendar Help：Subscribe to someone else's calendar", "https://support.google.com/calendar/answer/37100"], ["Google Calendar Help：Find times to meet", "https://support.google.com/calendar/answer/6294878"], ["Microsoft Support：Share an Outlook calendar as view-only", "https://support.microsoft.com/en-us/outlook/sharing/share-an-outlook-calendar-as-view-only-with-others"], ["SP 平台架構文件（釘釘日曆五級權限）", ""], ["飛書幫助中心：快速上手日曆", "https://www.feishu.cn/hc/zh-CN/articles/999668808297"], ["飛書開放平台：休假狀態即時同步", "https://open.feishu.cn/solutions/detail/leave?lang=zh-CN"], ["ClickUp Help：ClickUp Planner", "https://help.clickup.com/hc/en-us/sections/29051476964759-ClickUp-Planner"], ["ClickUp Feedback：Change Tasks from Busy to Free（使用者回饋）", "https://feedback.clickup.com/feature-requests/p/change-tasks-from-busy-to-free-in-planner"]]}, {"id": "fo", "cat": "ui", "name": "FO 手機版", "screen": "FO", "p": "df", "b": [["d", "釘釘行動版工作台"], ["f", "飛書行動版工作台"]], "adj": "四個大按鈕、公告朗讀、多語切換、一鍵確認已讀；不放搜尋與服務目錄。", "why": "現場人員時間短、多語、常戴手套；介面要能在幾秒內完成一件事。", "src": []}, {"id": "hr", "cat": "iam", "name": "人事異動預覽", "screen": "HR", "p": "odf", "b": [["o", "Microsoft Entra ID 帳號生命週期與存取覆核"], ["d", "釘釘通訊錄變更事件"], ["f", "飛書通訊錄事件（員工入職、離職、異動）"]], "adj": "以生效日為準，生效前先預覽各服務會做什麼；沒接異動事件的 L1 服務標成「需人工」。", "why": "離職與調職是最常見的權限破口；預覽讓 HR 在生效前就看到遺漏。", "src": [["Microsoft Learn：Entra access reviews", "https://learn.microsoft.com/en-us/entra/id-governance/deploy-access-reviews"]]}, {"id": "console", "cat": "dev", "name": "開發者主控台與上架等級", "screen": "ITConsole", "p": "tsf", "b": [["t", "Teams Developer Portal：manifest、bot 註冊、送審"], ["s", "Slack 應用設定頁：權限、事件、安裝"], ["f", "飛書開發者後台：權限申請與版本發布"]], "adj": "上架步驟直接對應 L2 檢查項目；自動檢查沒過的地方附範例程式。", "why": "好走的路就是標準的路：讓遵循標準比繞過標準更省事。", "src": [["Microsoft Learn：Teams platform", "https://learn.microsoft.com/microsoftteams/platform/"]]}, {"id": "cli", "cat": "dev", "name": "命令列工具", "screen": "RD", "p": "ts", "b": [["t", "Teams developer CLI"], ["s", "Slack CLI"]], "adj": "與網頁同一套身分與權限；可以直接檢查服務是否符合 L2。", "why": "RD 習慣在終端機工作；CLI 讓上架檢查能放進他們既有的流程。", "src": [["Slack：Token types（service token）", "https://docs.slack.dev/authentication/tokens"]]}, {"id": "mcp", "cat": "dev", "name": "一個後端，多個入口（MCP）", "screen": "RD", "p": "tsfc", "b": [["t", "Teams agent 在同一程式同時提供 /api/messages 與 /mcp"], ["s", "Slack 提供 MCP server"], ["f", "飛書開放平台 MCP 工具"], ["c", "ClickUp 官方 MCP server：所有方案可用，只接受 OAuth"]], "adj": "服務的商業邏輯寫一次，透過 MCP 工具目錄讓任何 AI 客戶端使用，權限沿用同一套。", "why": "未來接 IM、Slack 或內部 AI 助理時，只需要換最外層的轉接器。", "src": [["飛書開放平台：MCP 進階設定", "https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/advanced-configuration.md"], ["ClickUp Help：What is ClickUp MCP?", "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP"]]}, {"id": "guard", "cat": "iam", "name": "護欄層與資訊屏障", "screen": "", "p": "tso", "b": [["t", "Microsoft Purview 資訊屏障：阻止特定人員在 Teams 互相聊天、開會"], ["s", "Slack 組織層強制設定，工作區管理員不能覆蓋"], ["o", "Google Cloud 先評估 deny；AWS 以 SCP 設組織護欄"]], "adj": "在三層授權之前加一層不可覆蓋的規則：組織 Deny、人與人的資訊屏障、主體類型上限。", "why": "平台建在 IM 上，「誰能看見誰」是日常操作；這一層目前還在討論中，尚未畫成畫面。", "src": [["Microsoft Learn：Information barriers in Teams", "https://learn.microsoft.com/purview/information-barriers-teams"], ["Google Cloud：Deny policies", "https://cloud.google.com/iam/docs/deny-overview"]]}, {"id": "lifecycle", "cat": "iam", "name": "權限生命週期（JIT、覆核）", "screen": "", "p": "o", "b": [["o", "Microsoft Entra PIM：特權角色需要時才啟用；存取覆核定期檢查"]], "adj": "管理員類權限改為需要時申請、到期收回，並每季覆核。", "why": "常駐的管理員權限是最大的風險；尚未畫成畫面，列在權限模型的待決定事項。", "src": [["Microsoft Learn：Privileged Identity Management", "https://learn.microsoft.com/en-us/training/modules/examine-privileged-identity-management/2-explore-privileged-identity-management"]]}], "CAT": {"ui": "介面", "iam": "身分與權限", "dev": "開發者"}, "SCREEN": {"Main": "Dashboard", "Catalog": "服務目錄", "ServiceDetail": "服務詳情與授權", "Approval": "簽核", "FO": "FO 現場版", "HR": "人事異動", "ITConsole": "服務上架主控台", "RD": "RD 首頁", "Agent": "AI Agent", "Chat": "訊息", "KM": "文件", "Drive": "檔案", "Announce": "公告", "Calendar": "行事曆", "Task": "待辦", "Widgets": "新增 widget", "NavRules": "側欄規則", "Channel": "專案頻道"}, "SCREEN_ID": {"Main": "#s-main", "Catalog": "#s-catalog", "ServiceDetail": "#s-servicedetail", "Approval": "#s-approval", "FO": "#s-fo", "HR": "#s-hr", "ITConsole": "#s-itconsole", "RD": "#s-rd", "Agent": "#s-agent", "Chat": "#s-chat", "KM": "#s-km", "Drive": "#s-drive", "Announce": "#s-announce", "Calendar": "#s-calendar", "Task": "#s-task", "Widgets": "#s-widgets", "NavRules": "#s-navrules", "Channel": "#s-channel"}};
 var st={sel:'consent',plat:'all',cat:'all',view:'list'};
 var PN={};D.P.forEach(function(p){PN[p[0]]=p[1]});
 var ON='background:#14171C;color:#fff;border-color:#14171C',OFF='background:#fff;color:#14171C;border-color:#D5D9E0';
@@ -2895,12 +2883,380 @@ draw();
 <ol class="mt-log" id="mt-log"></ol>
 </div>
 </section>
+<script type="text/x-tpl" id="cal-tpl">
+<main data-cal="1" style="flex: 999 1 560px; min-width: 0; padding: 20px 24px 32px; box-sizing: border-box; position: relative">
+<sc-if value="{{ isCal }}">
+<header style="display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center">
+<h1 style="margin: 0; font-size: 26px; flex: 0 0 auto; min-width: 232px">行事曆 <span style="font-size: 16px; color: #5B6270; font-weight: 500">Calendar</span></h1>
+<button class="cal-b" onClick="{{ goToday }}">今天</button>
+<div style="display: flex; gap: 4px"><button class="cal-b" style="width: 40px; padding: 0" aria-label="{{ prevL }}" onClick="{{ prev }}">‹</button><button class="cal-b" style="width: 40px; padding: 0" aria-label="{{ nextL }}" onClick="{{ next }}">›</button></div>
+<div aria-live="polite" style="font-size: 17px; font-weight: 700; flex: 1 1 200px">{{ title }}</div>
+<div role="group" aria-label="檢視方式" style="display: flex; gap: 4px; padding: 3px; background: #ECEEF2; border-radius: 10px">
+<sc-for list="{{ views }}" as="v"><button aria-pressed="{{ v.on }}" onClick="{{ v.go }}" style="{{ v.st }}">{{ v.n }}</button></sc-for>
+</div>
+</header>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<aside aria-label="行事曆清單" style="flex: 1 1 232px; max-width: 248px; min-width: 0">
+<button class="btn p" style="width: 100%; height: 44px; font-weight: 600" onClick="{{ openNew }}">＋ 新增會議</button>
+<div class="card" style="margin-top: 12px; padding: 12px">
+<div style="font-size: 13px; font-weight: 600; padding: 0 4px 6px">{{ miniT }}</div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; font-size: 12px">
+<sc-for list="{{ wd }}" as="w"><div style="color: #5B6270; padding: 2px 0">{{ w }}</div></sc-for>
+<sc-for list="{{ mini }}" as="d"><button class="cb" aria-label="{{ d.l }}" onClick="{{ d.go }}" style="{{ d.st }}">{{ d.n }}</button></sc-for>
+</div>
+</div>
+<div class="card" style="margin-top: 12px; padding: 6px 14px 14px">
+<sc-for list="{{ secs }}" as="s">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-top: 8px">
+<button class="cb" aria-expanded="{{ s.open }}" onClick="{{ s.tog }}" style="font-size: 13px; font-weight: 600; color: #3F4654; flex: 1; height: 32px">{{ s.n }} <span aria-hidden="true" style="color: #5B6270; font-weight: 400">{{ s.ar }}</span></button>
+<sc-if value="{{ s.add }}"><button class="cb" aria-label="{{ s.addL }}" title="{{ s.addL }}" onClick="{{ s.add }}" style="width: 32px; height: 32px; text-align: center; font-size: 18px; color: #2A4FD7">＋</button></sc-if>
+</div>
+<sc-if value="{{ s.open }}">
+<sc-for list="{{ s.items }}" as="c">
+<label class="cal-r"><input type="checkbox" checked="{{ c.on }}" onChange="{{ c.tog }}" style="{{ c.ck }}"/><span style="min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap" title="{{ c.n }}">{{ c.n }}</span><sc-if value="{{ c.tag }}"><span style="{{ c.tagSt }}">{{ c.tag }}</span></sc-if></label>
+</sc-for>
+</sc-if>
+</sc-for>
+<button class="cal-b" style="width: 100%; margin-top: 12px; color: #2A4FD7" onClick="{{ openSub }}">訂閱更多行事曆</button>
+</div>
+</aside>
+
+<div style="flex: 999 1 560px; min-width: 0">
+<sc-if value="{{ isGrid }}">
+<div class="card" style="overflow-x: auto">
+<div style="{{ gridW }}">
+<div style="{{ row }}">
+<div></div>
+<sc-for list="{{ cols }}" as="c">
+<div style="{{ c.head }}">
+<sc-if value="{{ c.date }}"><div style="font-size: 12px; color: #5B6270">{{ c.w }}</div><button class="cb" aria-label="{{ c.goL }}" title="看這天的團隊並排" onClick="{{ c.go }}" style="{{ c.num }}">{{ c.n }}</button></sc-if>
+<sc-if value="{{ c.person }}"><div style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px"><span aria-hidden="true" style="{{ c.av }}">{{ c.i }}</span><span style="text-align: left"><b style="font-size: 14px; display: block">{{ c.n }}</b><span style="{{ c.stt }}">{{ c.status }}</span></span></div></sc-if>
+</div>
+</sc-for>
+</div>
+<div style="{{ rowAll }}">
+<div style="font-size: 12px; color: #5B6270; padding: 6px 6px 0; text-align: right">全天</div>
+<sc-for list="{{ cols }}" as="c">
+<div style="{{ c.all }}"><sc-for list="{{ c.chips }}" as="e"><button class="cal-e" title="{{ e.tip }}" onClick="{{ e.go }}" style="{{ e.st }}">{{ e.t }}</button></sc-for></div>
+</sc-for>
+</div>
+<div style="{{ rowBody }}">
+<div style="position: relative"><sc-for list="{{ hours }}" as="h"><div style="{{ h.st }}">{{ h.t }}</div></sc-for></div>
+<sc-for list="{{ cols }}" as="c">
+<div style="{{ c.body }}">
+<sc-if value="{{ c.off }}"><div style="{{ c.offSt }}">{{ c.off }}</div></sc-if>
+<sc-for list="{{ c.evs }}" as="e"><button class="cal-e" title="{{ e.tip }}" onClick="{{ e.go }}" style="{{ e.st }}"><b style="font-weight: 600">{{ e.t }}</b><span>{{ e.s }}</span></button></sc-for>
+<sc-if value="{{ c.now }}"><div aria-hidden="true" style="{{ nowSt }}"></div></sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isMonth }}">
+<div class="card" style="overflow-x: auto"><div style="min-width: 700px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr))">
+<sc-for list="{{ wd }}" as="w"><div style="text-align: center; font-size: 12px; color: #5B6270; padding: 8px 0">{{ w }}</div></sc-for>
+<sc-for list="{{ month }}" as="d"><div style="{{ d.st }}"><button class="cb" aria-label="{{ d.l }}" onClick="{{ d.go }}" style="{{ d.num }}">{{ d.n }}</button><sc-for list="{{ d.chips }}" as="e"><button class="cal-e" title="{{ e.tip }}" onClick="{{ e.go }}" style="{{ e.st }}">{{ e.t }}</button></sc-for><sc-if value="{{ d.more }}"><button class="cb" onClick="{{ d.go }}" style="font-size: 12px; color: #5B6270; padding: 0 6px">{{ d.more }}</button></sc-if></div></sc-for>
+</div></div>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 12px; font-size: 12px; color: #5B6270; align-items: center">
+<sc-for list="{{ legend }}" as="l"><span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="{{ l.st }}"></span>{{ l.n }}</span></sc-for>
+<span style="margin-left: auto">畫面中的人名、日期與活動皆為示意</span>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isSub }}">
+<button class="cb" onClick="{{ closeSub }}" style="font-size: 14px; color: #2A4FD7; height: 32px">← 回行事曆</button>
+<h1 style="margin: 8px 0 0; font-size: 26px">訂閱行事曆</h1>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6; max-width: 760px">訂閱只決定你要不要看，不會讓你看到更多內容。每一個來源能看到多少，由擁有者與公司規則決定。</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<sc-for list="{{ tabs }}" as="t"><button aria-pressed="{{ t.on }}" onClick="{{ t.go }}" style="{{ t.st }}">{{ t.n }}</button></sc-for>
+<div style="flex: 1 1 260px; max-width: 360px; margin-left: auto"><input class="cal-i" type="text" aria-label="搜尋同事、部門或行事曆" placeholder="搜尋同事、部門或行事曆" value="{{ q }}" onInput="{{ setQ }}"/></div>
+</div>
+<div class="card" style="margin-top: 16px; overflow-x: auto"><table style="width: 100%; min-width: 820px; border-collapse: collapse; font-size: 14px">
+<thead><tr style="background: #F7F8FA; text-align: left; font-size: 13px; color: #5B6270"><th scope="col" style="padding: 10px 20px; font-weight: 600">行事曆</th><th scope="col" style="padding: 10px 12px; font-weight: 600">類型</th><th scope="col" style="padding: 10px 12px; font-weight: 600">你會看到</th><th scope="col" style="padding: 10px 20px; font-weight: 600; width: 150px">訂閱</th></tr></thead>
+<tbody><sc-for list="{{ rows }}" as="r"><tr style="border-top: 1px solid #EEF0F3"><td style="padding: 12px 20px"><div style="font-size: 15px; font-weight: 600">{{ r.n }}</div><div class="meta">{{ r.owner }}</div></td><td style="padding: 12px"><span style="{{ r.kSt }}">{{ r.k }}</span></td><td style="padding: 12px; color: #3F4654; line-height: 1.5">{{ r.see }}</td><td style="padding: 12px 20px"><sc-if value="{{ r.act }}"><button aria-label="{{ r.aL }}" onClick="{{ r.act }}" style="{{ r.bSt }}">{{ r.b }}</button></sc-if><sc-if value="{{ r.note }}"><span class="meta">{{ r.note }}</span></sc-if></td></tr></sc-for></tbody>
+</table>
+<sc-if value="{{ none }}"><p style="padding: 20px; margin: 0; font-size: 14px; color: #5B6270">找不到符合的行事曆。可能是名稱不同，或擁有者沒有開放搜尋。</p></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ pop }}">
+<div role="dialog" aria-label="{{ pop.t }}" style="{{ pop.st }}">
+<div style="display: flex; gap: 8px; align-items: flex-start"><h2 style="margin: 0; font-size: 17px; line-height: 24px; flex: 1">{{ pop.t }}</h2><button class="cb" aria-label="關閉" onClick="{{ closePop }}" style="width: 32px; height: 32px; text-align: center; font-size: 18px; color: #5B6270; margin: -4px -6px 0 0">×</button></div>
+<div style="font-size: 14px; margin-top: 4px">{{ pop.when }}</div>
+<sc-for list="{{ pop.people }}" as="p"><div style="display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 14px"><span style="flex: 1">{{ p.n }}<span class="meta"> {{ p.d }}</span></span><span style="{{ p.st }}">{{ p.s }}</span></div></sc-for>
+<div class="meta" style="margin-top: 10px">來自 {{ pop.src }}</div>
+<div style="margin-top: 10px; padding: 10px 12px; background: #F7F8FA; border-radius: 8px; font-size: 13px; color: #3F4654; line-height: 1.5">{{ pop.why }}</div>
+<sc-if value="{{ pop.link }}"><a href="#s-announce" style="display: inline-block; margin-top: 12px; font-size: 14px">開啟公告 →</a></sc-if>
+<sc-if value="{{ pop.copy }}"><button class="cal-b" style="margin-top: 12px; width: 100%" onClick="{{ pop.copy }}">加到我的行事曆</button></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ form }}">
+<div role="dialog" aria-label="新增會議" style="position: absolute; z-index: 20; left: 24px; top: 132px; width: 340px; max-width: calc(100% - 48px); box-sizing: border-box; background: #fff; border: 1px solid #D5D9E0; border-radius: 12px; padding: 20px">
+<h2 style="margin: 0 0 12px; font-size: 17px">新增會議</h2>
+<label style="font-size: 13px; color: #3F4654">標題<input class="cal-i" style="margin-top: 4px" type="text" value="{{ form.t }}" onInput="{{ form.setT }}" placeholder="例如：關帳進度確認"/></label>
+<label style="font-size: 13px; color: #3F4654; display: block; margin-top: 10px">日期<input class="cal-i" style="margin-top: 4px" type="date" value="{{ form.d }}" onInput="{{ form.setD }}"/></label>
+<div style="display: flex; gap: 8px; margin-top: 10px"><label style="font-size: 13px; color: #3F4654; flex: 1">開始<select class="cal-i" style="margin-top: 4px" value="{{ form.a }}" onChange="{{ form.setA }}"><sc-for list="{{ form.opts }}" as="o"><option value="{{ o.v }}">{{ o.t }}</option></sc-for></select></label><label style="font-size: 13px; color: #3F4654; flex: 1">長度<select class="cal-i" style="margin-top: 4px" value="{{ form.n }}" onChange="{{ form.setN }}"><option value="0.5">30 分鐘</option><option value="1">1 小時</option><option value="2">2 小時</option></select></label></div>
+<div style="margin-top: 12px; padding: 10px 12px; background: #F7F8FA; border-radius: 8px; font-size: 13px; color: #3F4654; line-height: 1.5">{{ form.hint }}</div>
+<div style="display: flex; gap: 8px; margin-top: 14px; justify-content: flex-end"><button class="cal-b" onClick="{{ form.cancel }}">取消</button><button class="btn p" onClick="{{ form.save }}">建立</button></div>
+</div>
+</sc-if>
+</main>
+</script>
+<script>
+(function(){
+/* ===== 行事曆：畫面樣板在上面的 #cal-tpl，資料與邏輯和設計稿 Calendar.dc.html 相同；這段先放一個小型樣板引擎 ===== */
+var root=document.getElementById('cal-root'),tpl=new DOMParser().parseFromString(document.getElementById('cal-tpl').textContent.trim(),'application/xml').documentElement;
+function get(p,s){return p.trim().split('.').reduce(function(o,k){return o==null?undefined:o[k]},s)}
+function build(n,s){
+ if(n.nodeType===3)return n.nodeValue.trim()?[document.createTextNode(n.nodeValue.replace(/{{([^}]+)}}/g,function(_,p){var v=get(p,s);return v==null?'':v}))]:[];
+ if(n.nodeType!==1)return [];
+ function kids(sc){return [].concat.apply([],[].map.call(n.childNodes,function(c){return build(c,sc)}))}
+ function val(a){var m=/^{{([^}]+)}}$/.exec(a);return m?get(m[1],s):a}
+ if(n.tagName==='sc-if')return val(n.getAttribute('value'))?kids(s):[];
+ if(n.tagName==='sc-for')return [].concat.apply([],(val(n.getAttribute('list'))||[]).map(function(it){var c=Object.create(s);c[n.getAttribute('as')]=it;return kids(c)}));
+ var el=document.createElement(n.tagName);el._h={};el._p={};
+ [].forEach.call(n.attributes,function(a){var v=val(a.value),k=a.name;
+  if(/^on[A-Z]/.test(k))el._h[k.slice(2).toLowerCase()]=v;
+  else if(k==='value'&&n.tagName!=='option'||k==='checked')el._p[k]=v;
+  else if(v!=null)el.setAttribute(k,String(v))});
+ kids(s).forEach(function(c){el.appendChild(c)});return [el];
+}
+function wire(el){Object.keys(el._p).forEach(function(k){if(el[k]!==el._p[k])el[k]=el._p[k]});el._l=el._l||{};
+ Object.keys(el._h).forEach(function(t){if(el._l[t])return;el._l[t]=1;
+  el.addEventListener(t,function(e){if(!e.isComposing&&el._h[t])el._h[t](e)});
+  if(t==='input')el.addEventListener('compositionend',function(e){if(el._h.input)el._h.input(e)})})}
+/* 只更新有變的節點，輸入中的欄位與焦點不會被重建 */
+function patch(par,list){
+ list.forEach(function(n,i){var o=par.childNodes[i];
+  if(!o||o.nodeType!==n.nodeType||o.nodeName!==n.nodeName){var k=[].slice.call(n.childNodes);if(n.nodeType===1){k.forEach(function(c){n.removeChild(c)})}o?par.replaceChild(n,o):par.appendChild(n);if(n.nodeType===1){patch(n,k);wire(n)}return}
+  if(n.nodeType===3){if(o.nodeValue!==n.nodeValue)o.nodeValue=n.nodeValue;return}
+  [].slice.call(o.attributes).forEach(function(a){if(!n.hasAttribute(a.name))o.removeAttribute(a.name)});
+  [].forEach.call(n.attributes,function(a){if(o.getAttribute(a.name)!==a.value)o.setAttribute(a.name,a.value)});
+  o._h=n._h;o._p=n._p;patch(o,[].slice.call(n.childNodes));wire(o)});
+ while(par.childNodes.length>list.length)par.removeChild(par.lastChild);
+}
+class DCLogic{constructor(p){this.props=p||{}}setState(o){Object.assign(this.state,typeof o==='function'?o(this.state):o);this.draw()}draw(){patch(root,build(tpl,this.renderVals()))}}
+/* 行事曆：資料都是示意。kind 決定顏色：me 我的、group 群組、person 同事、leave 差勤、company 公司、other 其他 */
+const TODAY = '2026-12-22', H0 = 8, H1 = 19, HH = 46;
+const CALS = [
+ { id: 'me', sec: 'mine', kind: 'me', n: '王小明', sub: 1, on: 1 },
+ { id: 'todo', sec: 'mine', kind: 'todo', n: '待辦到期日', sub: 1, on: 1 },
+ { id: 'acct', sec: 'team', kind: 'group', n: '財務部 會計課', owner: '課行事曆 · 擁有者 吳俊傑', see: '完整內容。你是這個群組的成員', sub: 1, on: 1 },
+ { id: 'jie', sec: 'team', kind: 'person', n: '吳俊傑', i: '傑', owner: '會計課 · 課長', see: '時間與標題。同部門的預設', sub: 1, on: 1 },
+ { id: 'shan', sec: 'team', kind: 'person', n: '李佩珊', i: '珊', owner: '會計課', see: '時間與標題。同部門的預設', sub: 1, on: 1 },
+ { id: 'han', sec: 'team', kind: 'person', n: '李宗翰', i: '翰', owner: '會計課 · 組長', see: '時間與標題。同部門的預設', sub: 1, on: 0 },
+ { id: 'hao', sec: 'team', kind: 'person', n: '林志豪', i: '豪', owner: '會計課', see: '時間與標題。同部門的預設', sub: 1, on: 0 },
+ { id: 'yi', sec: 'team', kind: 'person', n: '陳怡君', i: '怡', owner: '資訊處', see: '只看忙閒，看不到標題。不同部門的預設', busy: 1 },
+ { id: 'aacct', sec: 'leave', kind: 'leave', n: '會計課差勤', owner: '人資處提供 · 14 人', see: '誰請假、公出或遠端。看不到假別', sub: 1, on: 1 },
+ { id: 'afin', sec: 'leave', kind: 'leave', n: '出納課差勤', owner: '人資處提供 · 9 人', see: '誰請假、公出或遠端。看不到假別' },
+ { id: 'afab', sec: 'leave', kind: 'leave', n: '新竹三廠 B 線差勤', owner: '人資處提供 · 86 人', see: '不開放。只有該單位的人與主管可以訂閱', deny: '不在開放範圍' },
+ { id: 'hol', sec: 'company', kind: 'company', n: '放假日', owner: '人資處發布 · 全公司', see: '國定假日與公司放假日', sub: 1, on: 1, lock: 1 },
+ { id: 'comp', sec: 'company', kind: 'company', n: '公司活動', owner: '總部行政發布 · 全公司', see: '尾牙、運動會等全公司活動', sub: 1, on: 1, lock: 1 },
+ { id: 'plant', sec: 'company', kind: 'company', n: '新竹廠公告時段', owner: '新竹廠行政課發布 · 新竹廠', see: '停電、歲修等公告的時間，可連回公告', sub: 1, on: 1 },
+ { id: 'welf', sec: 'company', kind: 'company', n: '福委會活動', owner: '職工福利委員會發布 · 全公司', see: '社團、優惠與節慶活動' },
+ { id: 'room', sec: 'other', kind: 'other', n: '會議室 新竹 A3-12', owner: '總務處管理 · 12 人', see: '預約時段與預約人', sub: 1, on: 0 },
+ { id: 'proj', sec: 'other', kind: 'other', n: '新竹三廠 2027 歲修', owner: '專案群組 · 擁有者 廠務課', see: '核准後可看完整內容。你不是這個群組的成員', ask: 1 },
+];
+const EV = [
+ ['me', '2026-12-21', 14, 15.5, '年度查核準備', '新竹 A3-10'],
+ ['acct', '2026-12-22', 10, 11, '課務會議', '新竹 A3-12'],
+ ['me', '2026-12-22', 14, 15, '年底關帳檢討', '線上會議 · 6 人'],
+ ['me', '2026-12-22', 16.5, 17, '與吳俊傑 1:1', 'B 棟 2F'],
+ ['me', '2026-12-23', 10, 11.5, '月結對帳', '線上會議'],
+ ['me', '2026-12-23', 14, 15, '請款系統教育訓練', '新竹 A3-12'],
+ ['me', '2026-12-24', 9.5, 10.5, '供應商付款確認', '線上會議'],
+ ['acct', '2026-12-28', 9, 11, '部門週會', '新竹 A3-12'],
+ ['me', '2026-12-29', 14, 15, 'Q4 預算檢討', '新竹 A3-12'],
+ ['me', '2026-12-31', 14, 15, '供應商會議', '視訊'],
+ ['acct', '2027-01-04', 9, 11, '部門週會', '新竹 A3-12'],
+ ['acct', '2027-01-11', 9, 11, '部門週會', '新竹 A3-12'],
+ ['jie', '2026-12-21', 9, 10.5, '處務會議'], ['jie', '2026-12-22', 13, 14, ''], ['jie', '2026-12-22', 16.5, 17, '與王小明 1:1', '', 1],
+ ['jie', '2026-12-23', 13, 14.5, '主管會議'], ['jie', '2026-12-23', 16, 17, ''], ['jie', '2026-12-24', 13.5, 15, '預算審查'], ['jie', '2026-12-29', 10, 11, '處務會議'], ['jie', '2026-12-30', 10, 12, ''],
+ ['shan', '2026-12-21', 11, 12, '憑證覆核'], ['shan', '2026-12-22', 8.5, 10, '銀行對帳'], ['shan', '2026-12-23', 9, 10, '憑證覆核'], ['shan', '2026-12-23', 15.5, 17, 'Q4 預算文件整理'], ['shan', '2026-12-24', 11, 12, '固定資產盤點'], ['shan', '2026-12-30', 14, 16, '銀行對帳'],
+ ['han', '2026-12-22', 15, 16, '結帳排程確認'], ['han', '2026-12-23', 10, 11.5, '月結對帳'], ['han', '2026-12-23', 14, 15, '稅務申報討論'], ['han', '2026-12-24', 15, 16.5, '結帳排程確認'], ['han', '2026-12-29', 13, 14, '稅務申報討論'],
+ ['hao', '2026-12-21', 15, 16, '應付帳款核對'], ['hao', '2026-12-22', 11, 12, '代理分工交接'], ['hao', '2026-12-29', 9, 10, '應付帳款核對'],
+ ['yi', '2026-12-22', 9, 11, ''], ['yi', '2026-12-23', 9.5, 12, ''], ['yi', '2026-12-23', 14, 16, ''], ['yi', '2026-12-24', 10, 11, ''],
+ ['room', '2026-12-22', 10, 11, '課務會議', '預約人 吳俊傑'], ['room', '2026-12-23', 14, 15, '請款系統教育訓練', '預約人 王小明'],
+];
+/* 全天項目：[行事曆, 日期, 標題, 時間地點] */
+const AD = [
+ ['hol', '2026-12-25', '行憲紀念日 放假', '全天'], ['hol', '2027-01-01', '開國紀念日 放假', '全天'],
+ ['comp', '2027-01-09', '家庭日暨運動會', '09:00–15:00 · 新竹廠區運動場'], ['comp', '2027-01-22', '尾牙', '17:30–21:00 · 地點另行公告'],
+ ['plant', '2026-12-28', '停電通知', '08:00–17:00 · 新竹廠'],
+ ['welf', '2026-12-24', '耶誕點心日', '15:00–16:30 · 員工餐廳'], ['welf', '2027-01-15', '春聯揮毫', '12:00–13:00 · 大廳'],
+ ['todo', '2026-12-22', '到期：確認新筆電領取時間', '來自 IT 工單'], ['todo', '2026-12-24', '到期：補充 Q4 預算第 3 節', '來自 文件'],
+];
+const LV = [
+ ['aacct', '李宗翰', '遠端', '2026-12-21', '2026-12-21', '全天'], ['aacct', '李佩珊', '公出', '2026-12-22', '2026-12-22', '下午'],
+ ['aacct', '林志豪', '請假', '2026-12-23', '2026-12-24', '全天'], ['aacct', '許雅婷', '請假', '2026-12-24', '2026-12-24', '全天'], ['aacct', '李宗翰', '遠端', '2026-12-24', '2026-12-24', '上午'],
+ ['aacct', '許雅婷', '請假', '2026-12-28', '2026-12-29', '全天'], ['aacct', '李佩珊', '請假', '2026-12-31', '2026-12-31', '全天'],
+ ['aacct', '吳俊傑', '公出', '2027-01-06', '2027-01-07', '全天'], ['aacct', '林志豪', '請假', '2027-01-13', '2027-01-13', '下午'], ['aacct', '李宗翰', '請假', '2027-01-18', '2027-01-20', '全天'],
+ ['afin', '周美玲', '請假', '2026-12-23', '2026-12-23', '全天'], ['afin', '蔡文彥', '公出', '2026-12-22', '2026-12-22', '全天'],
+];
+const WD = ['一', '二', '三', '四', '五', '六', '日'];
+const dt = (s) => new Date(s + 'T00:00:00Z');
+const iso = (d) => d.toISOString().slice(0, 10);
+const add = (s, n) => { const d = dt(s); d.setUTCDate(d.getUTCDate() + n); return iso(d); };
+const dow = (s) => (dt(s).getUTCDay() + 6) % 7;
+const mon = (s) => add(s, -dow(s));
+const md = (s) => (+s.slice(5, 7)) + '/' + (+s.slice(8));
+const hm = (h) => String(Math.floor(h)).padStart(2, '0') + ':' + (h % 1 ? '30' : '00');
+const SKIN = {
+ me: 'background:#EEF2FF;border:1px solid #DCE3FB;color:#1D3BA8;', group: 'background:#fff;border:1px solid #2A4FD7;color:#1D3BA8;',
+ person: 'background:#F0F2F5;border:1px solid #D5D9E0;color:#14171C;', busy: 'background:#fff;border:1px dashed #5B6270;color:#5B6270;',
+ leave: 'background:#E8F5EC;border:1px solid #E8F5EC;color:#15803D;', company: 'background:#14171C;border:1px solid #14171C;color:#fff;',
+ other: 'background:#E6F4F6;border:1px solid #E6F4F6;color:#0E7490;', todo: 'background:#fff;border:1px solid #D5D9E0;color:#3F4654;',
+};
+const TINT = { me: '#2A4FD7', group: '#2A4FD7', person: '#5B6270', leave: '#15803D', company: '#14171C', other: '#0E7490', todo: '#5B6270' };
+const KN = { group: '群組', person: '同事', leave: '差勤', company: '公司官方', other: '會議室與專案' };
+const SECS = [['mine', '我的行事曆'], ['team', '團隊與同事'], ['leave', '差勤'], ['company', '公司官方'], ['other', '會議室與專案']];
+const PILL = 'display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;white-space:nowrap;';
+const stSkin = (s) => PILL + (s === '請假' ? 'background:#E8F5EC;color:#15803D' : 'background:#F0F2F5;color:#3F4654');
+const cal = (id) => CALS.find((c) => c.id === id);
+
+class Component extends DCLogic {
+constructor(p) {
+super(p);
+const on = {}, sub = {}, open = {};
+CALS.forEach((c) => { on[c.id] = !!c.on; sub[c.id] = !!c.sub; });
+SECS.forEach((s) => { open[s[0]] = true; });
+const v = (p && p.view) || 'week', d = (p && p.start) || TODAY;
+if (v === 'day') { on.han = true; on.hao = true; }
+this.state = { view: v === 'subscribe' ? 'week' : v, page: v === 'subscribe' ? 'sub' : 'cal', d, on, sub, open, asked: {}, tab: 'all', q: '', pop: null, form: null, mine: [], ads: [] };
+}
+vis(id) { return this.state.sub[id] && this.state.on[id]; }
+/* 點項目時，把說明卡放在項目旁邊並留在畫面內 */
+pick(e, o) {
+const b = e.currentTarget.getBoundingClientRect(), m = e.currentTarget.closest('[data-cal]'), r = m.getBoundingClientRect(), k = r.width / m.offsetWidth || 1, w = Math.min(320, m.offsetWidth - 32);
+let x = (b.right - r.left) / k + 8; if (x + w > m.offsetWidth - 16) x = (b.left - r.left) / k - w - 8;
+x = Math.max(16, Math.min(x, m.offsetWidth - w - 16));
+const y = Math.max(16, Math.min((b.top - r.top) / k, m.offsetHeight - 300));
+this.setState({ form: null, pop: { ...o, st: 'position:absolute;z-index:20;box-sizing:border-box;background:#fff;border:1px solid #D5D9E0;border-radius:12px;padding:16px 18px;left:' + x + 'px;top:' + y + 'px;width:' + w + 'px' } });
+}
+leaves(day) { return LV.filter((l) => this.vis(l[0]) && l[3] <= day && day <= l[4] && dow(day) < 5); }
+chips(day) {
+const out = [], full = md(day) + '（' + WD[dow(day)] + '）';
+AD.concat(this.state.ads).filter((a) => a[1] === day && this.vis(a[0])).forEach((a) => {
+const c = cal(a[0]), co = c.kind === 'company';
+const why = c.kind === 'todo' ? '待辦到期日只有你看得到。' : c.kind === 'me' ? '這是你從公司行事曆複製過來的項目。' : a[0] === 'plant' ? '這是公告的時間，內容與權限都以公告為準。公告更新，這裡也會更新。' : c.lock ? '公司預設訂閱。可以在左側隱藏，不能退訂。' : '你訂閱了這個行事曆，可以隨時退訂。';
+out.push({ t: a[2], tip: a[2], st: SKIN[c.kind] + 'width:100%;white-space:nowrap;text-overflow:ellipsis;', go: (e) => this.pick(e, { t: a[2], when: full + ' · ' + a[3], people: [], src: c.n, why, link: a[0] === 'plant',
+copy: co ? () => this.setState((s) => ({ pop: null, ads: s.ads.concat([['me', day, a[2], a[3]]]) })) : null }) });
+});
+CALS.filter((c) => c.kind === 'leave').forEach((c) => {
+const l = this.leaves(day).filter((x) => x[0] === c.id); if (!l.length) return;
+const off = l.filter((x) => x[2] === '請假'), rest = l.length - off.length;
+const t = off.length ? '請假 ' + off.map((x) => x[1]).join('、') + (rest ? '，另 ' + rest + ' 人外出或遠端' : '') : l.map((x) => x[2] + ' ' + x[1]).join('、');
+out.push({ t, tip: t, st: SKIN.leave + 'width:100%;', go: (e) => this.pick(e, { t: c.n, when: full, people: l.map((x) => ({ n: x[1], d: x[5] + (x[3] !== x[4] ? ' · ' + md(x[3]) + '–' + md(x[4]) : ''), s: x[2], st: stSkin(x[2]) })), src: '人資差勤（簽核通過後自動更新）', why: '這裡只顯示狀態，不顯示假別。假別只有本人與簽核主管看得到。' }) });
+});
+return out;
+}
+/* 同一天重疊的項目並排 */
+place(list, showName) {
+const a = list.map((e) => ({ e })).sort((x, y) => x.e[2] - y.e[2] || y.e[3] - x.e[3]);
+let grp = [], end = -1; const out = [];
+const flush = () => { const n = Math.max(0, ...grp.map((g) => g.c)) + 1; grp.forEach((g) => { g.n = n; out.push(g); }); grp = []; };
+a.forEach((g) => { if (g.e[2] >= end) { flush(); end = -1; } let c = 0; while (grp.some((o) => o.c === c && o.e[3] > g.e[2])) c++; g.c = c; grp.push(g); end = Math.max(end, g.e[3]); });
+flush();
+return out.map(({ e, c, n }) => {
+const k = cal(e[0]), per = k.kind === 'person', priv = per && (!e[4] || k.busy), t = priv ? '忙碌' : e[4], w = 100 / n;
+const when = md(e[1]) + '（' + WD[dow(e[1])] + '） ' + hm(e[2]) + '–' + hm(e[3]);
+const why = priv ? (k.busy ? '不同部門的同事，只看得到忙閒。' : k.n + ' 把這個項目設為私人，所以只顯示忙碌。') : per ? '同部門可以看到時間與標題。地點與參加者要由 ' + k.n + ' 分享才看得到。' : k.kind === 'me' ? '同部門的同事看得到標題；設為私人後只顯示忙碌。' : k.kind === 'group' ? '課內成員都看得到完整內容。' : '會議室的預約資訊，由總務處管理。';
+return { t: (per && showName ? k.n + '：' : '') + t, s: n > 1 && e[3] - e[2] < 1.5 ? '' : hm(e[2]) + (n < 2 && e[3] - e[2] >= 1 ? '–' + hm(e[3]) + (e[5] && e[3] - e[2] > 1 ? ' ' + e[5] : '') : ''), tip: (per ? k.n + '：' : '') + t + ' ' + when,
+st: SKIN[priv ? 'busy' : k.kind] + 'position:absolute;z-index:1;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;top:' + ((e[2] - H0) * HH + 1) + 'px;height:' + ((e[3] - e[2]) * HH - 2) + 'px;left:calc(' + c * w + '% + 2px);width:calc(' + w + '% - 4px);' + (e[3] - e[2] < 1 ? 'padding:1px 6px;' : ''),
+go: (ev) => this.pick(ev, { t, when: when + (e[5] ? ' · ' + e[5] : ''), people: [], src: per ? k.n + '的行事曆' : k.n + (k.kind === 'me' ? '的行事曆' : ''), why, copy: null }) };
+});
+}
+renderVals() {
+const S = this.state, set = (o) => this.setState({ pop: null, form: null, ...o }), evs = EV.concat(S.mine);
+const isM = S.view === 'month', isD = S.view === 'day';
+const step = (n) => () => { if (isM) { const d = dt(S.d.slice(0, 8) + '01'); d.setUTCMonth(d.getUTCMonth() + n); set({ d: iso(d) }); } else set({ d: add(S.d, isD ? n : 7 * n) }); };
+const ym = (s) => s.slice(0, 4) + ' 年 ' + (+s.slice(5, 7)) + ' 月', m0 = mon(S.d), hol = (s) => AD.some((a) => a[0] === 'hol' && a[1] === s) && this.vis('hol');
+const line = 'border-left:1px solid #EEF0F3;box-sizing:border-box;min-width:0;';
+const shade = (s) => (dow(s) > 4 || hol(s) ? 'background-color:#F7F8FA;' : '');
+const bodySt = line + 'position:relative;height:' + (H1 - H0) * HH + 'px;background-image:repeating-linear-gradient(to bottom,#EEF0F3 0,#EEF0F3 1px,transparent 1px,transparent ' + HH + 'px);';
+let cols;
+if (isD) {
+const ppl = CALS.filter((c) => (c.id === 'me' || c.kind === 'person') && this.vis(c.id));
+cols = ppl.map((c) => {
+const l = LV.find((x) => x[1] === c.n && x[3] <= S.d && S.d <= x[4] && this.vis(x[0])), part = l && l[5];
+const mine = evs.filter((e) => e[1] === S.d && (e[0] === c.id || (e[0] === 'acct' && !c.busy && this.vis('acct') && !(l && part === '全天'))));
+const a = part === '下午' ? 13 : H0, b = part === '上午' ? 12 : H1;
+return { person: true, date: false, n: c.id === 'me' ? '我' : c.n, i: c.id === 'me' ? '明' : c.i, status: l ? l[2] + ' · ' + part : hol(S.d) ? '放假' : c.owner || '財務部 會計課',
+stt: l ? stSkin(l[2]) : 'font-size:12px;color:#5B6270', av: 'width:32px;height:32px;border-radius:999px;flex:none;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;' + (c.id === 'me' ? 'background:#2A4FD7;color:#fff' : 'background:#ECEEF2;color:#14171C'),
+head: line + 'padding:8px 6px;', all: line + 'padding:4px;', chips: [], body: bodySt + shade(S.d), evs: this.place(mine, false), now: S.d === TODAY,
+off: l ? l[2] + '（' + part + '）' : '', offSt: 'position:absolute;left:4px;right:4px;top:' + ((a - H0) * HH + 2) + 'px;height:' + ((b - a) * HH - 4) + 'px;box-sizing:border-box;border-radius:8px;background:#E8F5EC;color:#15803D;font-size:13px;font-weight:600;padding:8px;text-align:center' };
+});
+} else {
+cols = [0, 1, 2, 3, 4, 5, 6].map((i) => { const s = add(m0, i), t = s === TODAY; return { date: true, person: false, w: '週' + WD[i], n: +s.slice(8), goL: md(s) + ' 團隊並排檢視', go: () => set({ view: 'day', d: s }),
+num: 'width:36px;height:36px;border-radius:999px;text-align:center;font-size:20px;font-weight:600;' + (t ? 'background:#2A4FD7;color:#fff' : dow(s) > 4 || hol(s) ? 'color:#5B6270' : ''),
+head: line + 'text-align:center;padding:8px 4px 4px;' + shade(s), all: line + 'padding:4px 3px;display:flex;flex-direction:column;gap:3px;' + shade(s), chips: this.chips(s), body: bodySt + shade(s), evs: this.place(evs.filter((e) => e[1] === s && this.vis(e[0]) && !(e[6] && this.vis('me'))), true), now: t, off: '' }; });
+}
+const N = Math.max(cols.length, 1), tpl = 'display:grid;grid-template-columns:52px repeat(' + N + ',minmax(0,1fr));';
+const allDay = isD ? this.chips(S.d) : null;
+if (isD && cols.length) cols[0].chips = [];
+const g0 = mon(S.d.slice(0, 8) + '01'), days = Array.from({ length: 42 }, (_, i) => add(g0, i)), inM = (s) => s.slice(0, 7) === S.d.slice(0, 7);
+const month = days.map((s) => {
+const ch = this.chips(s).concat(this.place(evs.filter((e) => e[1] === s && (e[0] === 'me' || e[0] === 'acct') && this.vis(e[0])), true).map((x, i) => { const e = x; return { t: e.s.slice(0, 5) + ' ' + e.t, tip: e.tip, go: e.go, st: 'width:100%;white-space:nowrap;text-overflow:ellipsis;background:none;border:0;color:#1D3BA8;' }; })).map((c) => ({ ...c, st: c.st + 'white-space:nowrap;text-overflow:ellipsis;' }));
+const k = ch.length > 3 ? 2 : 3;
+return { n: +s.slice(8) === 1 ? md(s) : +s.slice(8), l: md(s) + ' 團隊並排檢視', go: () => set({ view: 'day', d: s }), chips: ch.slice(0, k), more: ch.length > k ? '還有 ' + (ch.length - k) + ' 項' : '',
+st: 'min-width:0;min-height:118px;box-sizing:border-box;border-top:1px solid #EEF0F3;border-left:1px solid #EEF0F3;padding:4px;display:flex;flex-direction:column;gap:3px;align-items:flex-start;' + shade(s),
+num: 'min-width:28px;height:28px;padding:0 4px;border-radius:999px;text-align:center;font-size:13px;font-weight:600;align-self:center;' + (s === TODAY ? 'background:#2A4FD7;color:#fff' : inM(s) ? '' : 'color:#5B6270;font-weight:400') };
+});
+const seg = (on) => 'font:inherit;font-size:14px;height:36px;padding:0 14px;border:0;border-radius:8px;cursor:pointer;' + (on ? 'background:#fff;color:#14171C;font-weight:600' : 'background:none;color:#3F4654');
+const we = add(m0, 6);
+const lvDay = (d) => LV.filter((l) => l[0] === 'aacct' && l[2] === '請假' && l[3] <= d && d <= l[4]).map((l) => l[1]);
+const F = S.form, upd = (k) => (e) => { const v = e.target.value; this.setState((s) => ({ form: { ...s.form, [k]: v } })); };
+const hit = (c) => (S.tab === 'all' || S.tab === c.sec) && (!S.q || (c.n + c.owner).includes(S.q.trim()));
+const rows = CALS.filter((c) => c.sec !== 'mine' && hit(c)).map((c) => {
+const sub = S.sub[c.id], ask = S.asked[c.id];
+return { n: c.n, owner: c.owner, k: KN[c.kind], see: c.see, kSt: PILL + SKIN[c.kind] + (c.kind === 'group' ? '' : 'border-color:transparent;'), note: c.lock ? '預設訂閱，不能退訂' : c.deny || (ask ? '已送出，等擁有者核准' : ''),
+b: sub ? '已訂閱' : c.ask ? '申請訂閱' : '訂閱', aL: (sub ? '取消訂閱 ' : c.ask ? '申請訂閱 ' : '訂閱 ') + c.n,
+act: c.lock || c.deny || ask ? null : c.ask ? () => this.setState((s) => ({ asked: { ...s.asked, [c.id]: true } })) : () => this.setState((s) => ({ sub: { ...s.sub, [c.id]: !sub }, on: { ...s.on, [c.id]: !sub } })),
+bSt: 'font:inherit;font-size:14px;height:40px;min-width:96px;border-radius:8px;cursor:pointer;padding:0 14px;' + (sub ? 'background:#EEF2FF;border:1px solid #DCE3FB;color:#1D3BA8;font-weight:600' : 'background:#fff;border:1px solid #2A4FD7;color:#2A4FD7') };
+});
+return {
+isCal: S.page === 'cal', isSub: S.page === 'sub', isGrid: !isM, isMonth: isM,
+title: isM ? ym(S.d) : isD ? ym(S.d) + ' ' + (+S.d.slice(8)) + ' 日（' + WD[dow(S.d)] + '）' : ym(m0) + (m0.slice(0, 7) !== we.slice(0, 7) ? ' – ' + (m0.slice(0, 4) !== we.slice(0, 4) ? ym(we) : (+we.slice(5, 7)) + ' 月') : ''),
+goToday: () => set({ d: TODAY }), prev: step(-1), next: step(1), prevL: isM ? '上個月' : isD ? '前一天' : '上一週', nextL: isM ? '下個月' : isD ? '後一天' : '下一週',
+views: [['day', '團隊並排'], ['week', '週'], ['month', '月']].map((v) => ({ n: v[1], on: S.view === v[0], st: seg(S.view === v[0]), go: () => set({ view: v[0] }) })),
+wd: WD, miniT: ym(S.d),
+mini: days.map((s) => ({ n: +s.slice(8), l: md(s), go: () => set({ d: s }), st: 'height:28px;width:28px;margin:0 auto;border-radius:999px;text-align:center;font-size:12px;' + (s === TODAY ? 'background:#2A4FD7;color:#fff;font-weight:600' : s === S.d ? 'background:#EEF2FF;color:#1D3BA8;font-weight:600' : inM(s) ? '' : 'color:#5B6270') })),
+secs: SECS.map(([id, n]) => ({ n, open: S.open[id], ar: S.open[id] ? '▾' : '▸', tog: () => this.setState((s) => ({ open: { ...s.open, [id]: !s.open[id] } })), addL: '訂閱' + n, add: id === 'mine' ? null : () => set({ page: 'sub', tab: id, q: '' }),
+items: CALS.filter((c) => c.sec === id && S.sub[c.id]).map((c) => { const l = c.kind === 'person' && LV.find((x) => x[1] === c.n && x[3] <= TODAY && TODAY <= x[4] && this.vis(x[0])); return { n: c.n, on: S.on[c.id], ck: 'accent-color:' + TINT[c.kind], tag: l ? '今天' + l[2] : '', tagSt: l ? stSkin(l[2]) : '', tog: () => this.setState((s) => ({ pop: null, on: { ...s.on, [c.id]: !s.on[c.id] } })) }; }) })),
+openSub: () => set({ page: 'sub', tab: 'all', q: '' }), closeSub: () => set({ page: 'cal' }),
+cols: cols.map((c, i) => ({ ...c, all: isD ? (i ? 'display:none' : line + 'grid-column:2 / -1;padding:4px;display:flex;flex-wrap:wrap;gap:4px;min-height:32px') : c.all, chips: isD ? (i ? [] : allDay.map((x) => ({ ...x, st: x.st + 'width:auto;' }))) : c.chips })),
+gridW: 'min-width:' + (52 + N * 100) + 'px', row: tpl, rowAll: tpl + 'border-top:1px solid #EEF0F3;border-bottom:1px solid #E3E6EB;', rowBody: tpl,
+hours: Array.from({ length: H1 - H0 }, (_, i) => ({ t: i ? hm(H0 + i) : '', st: 'position:absolute;right:6px;font-size:12px;color:#5B6270;top:' + (i * HH - 9) + 'px' })),
+nowSt: 'position:absolute;z-index:2;left:0;right:0;height:2px;background:#C2410C;top:' + 3.3 * HH + 'px',
+month,
+legend: [['me', '我的'], ['group', '群組'], ['person', '同事'], ['busy', '忙碌（看不到內容）'], ['leave', '差勤'], ['company', '公司官方']].map((l) => ({ n: l[1], st: SKIN[l[0]] + 'width:14px;height:14px;box-sizing:border-box;border-radius:4px;display:inline-block' })),
+tabs: [['all', '全部'], ['team', '團隊與同事'], ['leave', '差勤'], ['company', '公司官方'], ['other', '會議室與專案']].map((t) => ({ n: t[1], on: S.tab === t[0], go: () => this.setState({ tab: t[0] }), st: 'font:inherit;font-size:14px;height:40px;padding:0 16px;border-radius:999px;cursor:pointer;border:1px solid transparent;' + (S.tab === t[0] ? 'background:#14171C;color:#fff' : 'background:#F0F2F5;color:#3F4654') })),
+q: S.q, setQ: (e) => this.setState({ q: e.target.value }), rows, none: !rows.length,
+pop: S.pop, closePop: () => this.setState({ pop: null }),
+openNew: () => this.setState({ pop: null, form: { t: '', d: S.d, a: '15', n: '1' } }),
+form: F && { ...F, setT: upd('t'), setD: upd('d'), setA: upd('a'), setN: upd('n'), opts: Array.from({ length: (H1 - H0) * 2 - 1 }, (_, i) => ({ v: String(H0 + i / 2), t: hm(H0 + i / 2) })),
+hint: !F.d ? '先選日期。' : hol(F.d) ? '這天是放假日。' : lvDay(F.d).length ? '會計課當天請假：' + lvDay(F.d).join('、') : '會計課當天沒有人請假。',
+cancel: () => this.setState({ form: null }), save: () => F.d && this.setState((s) => ({ form: null, d: F.d, mine: s.mine.concat([['me', F.d, +F.a, Math.min(H1, +F.a + +F.n), F.t.trim() || '（無標題）', '']]) })) },
+};
+}
+}
+
+var app=new Component({});app.draw();
+root.addEventListener('keydown',function(e){if(e.key==='Escape'&&(app.state.pop||app.state.form))app.setState({pop:null,form:null})});
+})();
+</script>
 <script>
 (function(){
 /* ===== TW$P prototype 輔助資訊：更新紀錄、議題目錄、每頁更新標示 =====
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.23-4',t:'2026-12-23 06:48',topic:'calendar',title:'行事曆改版：訂閱同事、差勤與公司官方行事曆',added:[],changed:['s-calendar','s-reference'],note:'版面參考 Google Calendar，可以實際操作：左側勾選來源，切換團隊並排、週、月檢視，訂閱更多行事曆，新增會議。差勤顯示請假、公出、遠端，不顯示假別；放假日與公司活動預設訂閱，不能退訂。參考對照新增行事曆一項。'},
  {v:'2026.12.23-3',t:'2026-12-23 06:45',topic:'meta',title:'左上角標題與主選單圖示改為 W$',added:[],changed:[],note:'頂部左上角的標題改為「W$ 介面設計方案」，左側主選單最上方的圖示改顯示「W$」。其他地方的名稱不變。'},
  {v:'2026.12.23-1',t:'2026-12-23 00:30',topic:'sidebar',title:'側欄規則補上 ClickUp 的參考',added:[],changed:['s-navrules'],note:'補漏：側欄規則的參考說明加上 ClickUp 4.0 的固定左側導覽與「More」釘選，以及改版後側欄收合時導覽列會移動的使用者回饋。'},
  {v:'2026.12.23-2',t:'2026-12-23 00:23',topic:'reference',title:'新增競品介面對照',added:['s-uiref'],changed:[],note:'用同一套中性線框畫出 Teams、Slack、釘釘、飛書、ClickUp 與 TW$P 的介面結構，可切換三個情境（訊息與頻道、找服務、通知與待辦）、挑選平台並排、標出同類區塊。附官方連結與出處；不是官方畫面。'},
@@ -2931,6 +3287,9 @@ var LOG=[
  {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
 ];
 var TOPICS=[
+ {id:'calendar',name:'行事曆：訂閱與團隊檢視',status:'設計稿',sum:'把自己、團隊、差勤與公司官方的行事曆疊在一起看；訂閱只決定要不要看，能看到多少由來源決定。',
+  screens:[['s-calendar','左側勾選來源、團隊並排、月檢視看尾牙與運動會；按「訂閱更多行事曆」看各來源能看到什麼'],['s-reference','行事曆借用了 Google Calendar、Teams、釘釘、飛書、ClickUp 的哪些做法']],
+  docs:[['設計更新：行事曆','docs/design/2026-12-23-calendar.md'],['行事曆服務權限情境','docs/行事曆服務權限情境.md']]},
  {id:'onboarding',name:'Roadmap：共用服務上架路徑與首批服務',status:'討論稿 v0.1',sum:'新服務依同一條路上架；先做公告與最小版 Bug Report，用它們驗證這條路。',
   screens:[['s-onboarding','五個時段的平台交付、上架項目、首批服務與檢查點；三個候選服務的比較、公告第一版範圍與待決定']],
   docs:[['Roadmap：共用服務上架路徑與首批服務','docs/Roadmap 共用服務上架路徑與首批服務.md'],['SP 平台架構文件','docs/SP 平台架構文件.md']]},
