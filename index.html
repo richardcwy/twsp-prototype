@@ -2156,7 +2156,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 <li><b>手機底部列固定 5 格</b>：Dashboard（顯示為「總覽」）、簽核、待辦、訊息、更多；「更多」以全螢幕清單列出全部服務。使用者可以把第 4 格換成其他核心服務。</li>
 <li><b>Dashboard 跟著寬度重排</b>：widget 依寬度排成 3、2、1 欄；手機上只顯示 widget 的小尺寸內容，點了再進服務。</li>
 </ol>
-<p style="margin: 14px 0 0; font-size: 13px; color: #5B6270; line-height: 1.6">參考：Material Design 3 建議直式側欄（navigation rail）放 3–7 個目的地，手機寬度改用底部導覽列；Teams 的 app 釘選在桌機是左側欄、手機是底部列。TW$P 核心有 9 個，比 Material 的建議多 2 個，所以桌機以外一律收進「更多」。</p></section>
+<p style="margin: 14px 0 0; font-size: 13px; color: #5B6270; line-height: 1.6">參考：Material Design 3 建議直式側欄（navigation rail）放 3–7 個目的地，手機寬度改用底部導覽列；Teams 的 app 釘選在桌機是左側欄、手機是底部列。ClickUp 4.0 也把左側導覽固定，其餘功能從「More」釘選；改版後使用者反映側欄收合時導覽列會移動，所以 TW$P 的核心服務位置不隨收合改變。TW$P 核心有 9 個，比 Material 的建議多 2 個，所以桌機以外一律收進「更多」。</p></section>
 </main>
 </div>
 </section>
@@ -2901,6 +2901,7 @@ draw();
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.23-1',t:'2026-12-23 00:30',topic:'sidebar',title:'側欄規則補上 ClickUp 的參考',added:[],changed:['s-navrules'],note:'補漏：側欄規則的參考說明加上 ClickUp 4.0 的固定左側導覽與「More」釘選，以及改版後側欄收合時導覽列會移動的使用者回饋。'},
  {v:'2026.12.23-2',t:'2026-12-23 00:23',topic:'reference',title:'新增競品介面對照',added:['s-uiref'],changed:[],note:'用同一套中性線框畫出 Teams、Slack、釘釘、飛書、ClickUp 與 TW$P 的介面結構，可切換三個情境（訊息與頻道、找服務、通知與待辦）、挑選平台並排、標出同類區塊。附官方連結與出處；不是官方畫面。'},
  {v:'2026.12.23-1',t:'2026-12-23 00:17',topic:'roadmap',title:'桌面與 Web 發展路線改為 v0.2',added:[],changed:['s-roadmap'],note:'時間軸不變、各階段內容減少。權限控管（IAM）改為 2027 全年主線、分四段交付；首批服務為公告與行事曆，既有待辦與文件以 SDK 包裝接入，並有 Dashboard；Web 版必須有 Chat／IM；不考慮 FO 手機版。'},
  {v:'2026.12.22-1',t:'2026-12-22 11:30',topic:'reference',title:'參考對照加入 ClickUp',added:[],changed:['s-reference','s-agentref','s-devtiers','s-sharedgroup'],note:'自 2026-12-22 起所有參考對照都納入 ClickUp。參考對照新增 ClickUp 平台與兩個概念（動態頻道、公告），並在側欄、Dashboard、簽核與待辦、AI、服務目錄、授權、MCP 補上 ClickUp 的做法；AI Agent 參考對照加一列 ClickUp（附 4 筆出處）；開發者分層圖改為五家對照；共用群組頁加上 ClickUp 的位置型頻道。'},
