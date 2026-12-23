@@ -247,6 +247,24 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-chat .tx[contenteditable]{outline:2px solid #DCE3FB;outline-offset:8px}
 #s-chat .sy{margin:6px 12px;text-align:center;font-size:12px;color:#5B6270}
 @media (max-width:720px){#s-chat .tabs{padding:0 8px}#s-chat .bx{padding:16px 16px 40px;overflow:visible}#s-chat .dc{grid-template-columns:minmax(0,1fr)}#s-chat .dc>nav{border-right:0;border-bottom:1px solid #EEF0F3}#s-chat .ad{max-height:none;top:120px}}
+#s-chat .ag{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
+#s-chat .ag h3{margin:0;font-size:15px;line-height:22px}
+#s-chat .ag .cd{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:16px;margin-bottom:12px}
+#s-chat .ag .cd>.bh{margin-bottom:6px}
+#s-chat .ag dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:10px 0 0;font-size:13px}
+#s-chat .ag dt{color:#5B6270}#s-chat .ag dd{margin:0}
+#s-chat .ag .qs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#s-chat .ag .qs button{font:inherit;font-size:13px;min-height:36px;padding:6px 12px;border:1px solid #D5D9E0;border-radius:18px;background:#fff;color:#14171C;cursor:pointer;text-align:left}
+#s-chat .ag .qs button:hover{background:#F5F7FF;border-color:#2A4FD7}
+#s-chat .ag .an{margin-top:12px}
+#s-chat .ag .ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#s-chat .ag ul.ck{list-style:none;margin:10px 0 0;padding:0}
+#s-chat .ag .ck li{display:flex;gap:10px;padding:8px 0;border-top:1px solid #EEF0F3;font-size:13px;line-height:1.5}
+#s-chat .ag .ck i{flex:none;width:20px;height:20px;border-radius:10px;font-style:normal;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;background:#E8F5EC;color:#166534}
+#s-chat .ag .ck .no i{background:#FEF3E2;color:#92400E}
+#s-chat .ag .ck b,#s-chat .ag .ck small{display:block}#s-chat .ag .ck small{font-size:12px;color:#5B6270}
+#s-chat .ag .nt{margin-top:12px;padding:10px 12px;background:#F7F8FA;border-radius:10px;font-size:12px;color:#3F4654;line-height:1.6}
+@media (max-width:1180px){#s-chat .ag{grid-template-columns:minmax(0,1fr)}}
 #s-chat .sd{width:44px;height:40px;border:0;border-radius:8px;background:none;color:#2A4FD7;cursor:pointer;display:flex;align-items:center;justify-content:center;flex:none}
 #s-chat .sd:hover{background:#EEF2FF}
 /* 開啟筆記模式時，讓出右下角的筆記按鈕，不要蓋住送出 */
@@ -3742,6 +3760,7 @@ root.addEventListener('keydown',function(e){if(e.key==='Escape'&&(app.state.pop|
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.24-3',t:'2026-12-24 00:27',topic:'chat',title:'群組分頁新增「Agent」',added:[],changed:['s-chat'],note:'群組的五項管控條件都符合，擁有者才能加入 Agent；不符合時列出還差哪一項。Agent 只讀群組綁定的服務，改動資料前要確認。'},
  {v:'2026.12.24-2',t:'2026-12-24 00:16',topic:'channel',title:'「專案頻道」併入「共用群組」',added:[],changed:['s-channel','s-orgchannel','s-sharedgroup'],note:'一般專案（例如歲修）不再是獨立類型，歸到共用群組；訊息頁暫時不顯示。跨組織處理問題用戰情群組，廠務與製程問題也先用 SUP 案件編號。'},
  {v:'2026.12.24-1',t:'2026-12-24 00:10',topic:'chat',title:'專案頻道改為戰情群組，附案件流水號',added:[],changed:['s-chat'],note:'訊息頁左側的「專案頻道」改為「戰情群組」：一個案件一個跨單位群組，顯示案件流水號（沿用 Support 的 SUP 編號）與狀態；打開後列出目前值班、下一班、負責團隊與參與單位。組織頻道不變。'},
  {v:'2026.12.23-13',t:'2026-12-23 07:14',topic:'reference',title:'競品介面對照新增「討論串」與「頻道裡的 AI」',added:[],changed:['s-uiref'],note:'六家與 TW$P 並排：討論串開在哪裡、AI 被 @ 後回在哪裡、公開回覆能用誰看得到的資料。附官方或媒體出處，沒查到的直接標示未查到。'},
@@ -3788,8 +3807,8 @@ var TOPICS=[
   screens:[['s-desk','實際操作：問問題、報案，再切到「負責團隊」接手與結案；資料是模擬的'],['s-support','先切換三個情境看四個選項怎麼反應，再看逐項比較、建議順序與六家對照'],['s-uiref','「找支援」情境：六家的支援入口在介面哪裡']],
   docs:[['能力 12 支援：Support 入口方案','docs/能力 12 支援 Support 入口方案.md'],['TW$P Platform Philosophy','docs/TWSP Platform Philosophy.md']]},
  {id:'chat',name:'訊息：討論串與 @AI',status:'設計稿',sum:'討論收在討論串裡，頻道主畫面保持簡短；任何成員都能在頻道 @AI 查資料，回覆附依據，且只用全體成員都看得到的資料。',
-  screens:[['s-chat','左側頻道與私訊清單；「戰情群組」一個案件一個群組，附案件流水號與值班；點「則回覆」打開右側討論串；最底是 @AI 的提問與回覆，留意依據與回覆下方的資料範圍說明；上方分頁在頻道裡直接使用服務，「＋」新增共用服務'],['s-orgchannel','同一個頻道的成員與服務存取，決定 @AI 在頻道裡能引用什麼'],['s-uiref','「討論串」與「頻道裡的 AI」情境：六家的做法與 TW$P 的差別']],
-  docs:[['設計更新：訊息的討論串與 @AI','docs/design/2026-12-23-chat-threads-ai.md'],['設計更新：戰情群組與案件流水號','docs/design/2026-12-24-war-room-groups.md'],['設計更新：頻道分頁當作服務容器','docs/design/2026-12-23-channel-tabs.md'],['設計更新：動態頻道','docs/design/2026-12-20-dynamic-channel.md'],['設計更新：AI Agent 參考各家改版','docs/design/2026-12-21-ai-agent.md']]},
+  screens:[['s-chat','左側頻道與私訊清單；「戰情群組」一個案件一個群組，附案件流水號與值班；點「則回覆」打開右側討論串；最底是 @AI 的提問與回覆，留意依據與回覆下方的資料範圍說明；上方分頁在頻道裡直接使用服務，「＋」新增共用服務；「Agent」分頁列出群組的管控條件與可用的 Agent，可比較「財務部 會計課」與「新竹三廠門禁刷卡異常」'],['s-orgchannel','同一個頻道的成員與服務存取，決定 @AI 在頻道裡能引用什麼'],['s-uiref','「討論串」與「頻道裡的 AI」情境：六家的做法與 TW$P 的差別']],
+  docs:[['設計更新：群組的 Agent 分頁','docs/design/2026-12-24-group-agent.md'],['設計更新：訊息的討論串與 @AI','docs/design/2026-12-23-chat-threads-ai.md'],['設計更新：戰情群組與案件流水號','docs/design/2026-12-24-war-room-groups.md'],['設計更新：頻道分頁當作服務容器','docs/design/2026-12-23-channel-tabs.md'],['設計更新：動態頻道','docs/design/2026-12-20-dynamic-channel.md'],['設計更新：AI Agent 參考各家改版','docs/design/2026-12-21-ai-agent.md']]},
  {id:'calendar',name:'行事曆：訂閱與團隊檢視',status:'設計稿',sum:'把自己、團隊、差勤與公司官方的行事曆疊在一起看；訂閱只決定要不要看，能看到多少由來源決定。',
   screens:[['s-calendar','左側勾選來源、團隊並排、月檢視看尾牙與運動會；按「訂閱更多行事曆」看各來源能看到什麼'],['s-reference','行事曆借用了 Google Calendar、Teams、釘釘、飛書、ClickUp 的哪些做法'],['s-uiref','情境選「行事曆」：六家的行事曆版面與 TW$P 並排']],
   docs:[['設計更新：行事曆','docs/design/2026-12-23-calendar.md'],['行事曆服務權限情境','docs/行事曆服務權限情境.md']]},
@@ -4113,11 +4132,11 @@ function list(){return cur[0]==='c'?T[cur.slice(2)]:null}
 function label(t){return list().filter(function(x){return x[0]===t[0]})[0]===t?K[t[0]][0]:t[1]}
 function tabs(){
  closeAd();var l=list();nav.hidden=!l;nav.textContent='';
- if(l){var a=on[cur]||'msg';[['msg']].concat(l).forEach(function(t){var id=t[0]==='msg'?'msg':t,b=btn(id==='msg'?'訊息':label(t),'',function(){if(id!=='msg')open('');show(id)});if(a===id)b.setAttribute('aria-current','page');nav.appendChild(b)});
+ if(l){var a=on[cur]||'msg';[['msg']].concat(l,G[cur.slice(2)]?[['agt']]:[]).forEach(function(t){var id=t[0]==='msg'||t[0]==='agt'?t[0]:t,b=btn(id==='msg'?'訊息':id==='agt'?'Agent':label(t),'',function(){if(id!=='msg')open('');show(id)});if(a===id)b.setAttribute('aria-current','page');nav.appendChild(b)});
   if(cur!=='c:全公司公告'){var p=btn('','pl',function(){ad.hidden?openAd():closeAd(true)});p.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';p.setAttribute('aria-label','新增分頁');p.title='新增分頁';p.setAttribute('aria-expanded','false');nav.appendChild(p)}}
  view()}
 function show(id){if((on[cur]||'msg')===id)return;on[cur]=id;tabs()}
-function view(){var t=list()&&on[cur],s=!!t&&t!=='msg';boxes[cur].hidden=s;q('.mn .cp').hidden=s;q('.hp').hidden=s;bx.hidden=!s;if(s)draw(t);else{bx.textContent='';end(boxes[cur])}}
+function view(){var t=list()&&on[cur],s=!!t&&t!=='msg';boxes[cur].hidden=s;q('.mn .cp').hidden=s;q('.hp').hidden=s;bx.hidden=!s;if(t==='agt')drawAgent();else if(s)draw(t);else{bx.textContent='';end(boxes[cur])}}
 function closeAd(f){if(ad.hidden)return;ad.hidden=true;var p=q('.pl',nav);if(p){p.setAttribute('aria-expanded','false');if(f)p.focus()}}
 function openAd(){
  var p=q('.pl',nav);p.setAttribute('aria-expanded','true');ad.textContent='';ad.hidden=false;
@@ -4162,6 +4181,65 @@ function draw(t,sel){
   if(d.length){var x=d[s],tx=el('div','tx',x[2].join('\n')),ed=btn('編輯','lk ed',function(){if(tx.isContentEditable){x[2]=tx.innerText.replace(/\n$/,'').split('\n');x[1]=ME+' 編輯於 剛剛';re(s);q('.ed',bx).focus()}else{tx.setAttribute('contenteditable','plaintext-only');if(!tx.isContentEditable)tx.setAttribute('contenteditable','true');tx.setAttribute('role','textbox');tx.setAttribute('aria-label','頁面內容');ed.textContent='完成';tx.focus()}});
    var hh=el('div','bh');hh.style.margin='0';var hl=el('div');hl.appendChild(el('h3','',x[0]));hl.appendChild(el('span','meta',x[1]));hh.appendChild(hl);hh.appendChild(ed);R.appendChild(hh);R.appendChild(tx)}else R.appendChild(el('div','em','還沒有頁面，從上面新增第一頁。'));
   C.appendChild(N);C.appendChild(R);bx.appendChild(C)}
+}
+/* ===== Agent 分頁：群組管控符合條件，擁有者才能加入 Agent =====
+   G：每個群組的五項條件（空字串＝符合時的說明在 ok，不符合的寫在 no）與已加入的 Agent。答案是寫好的示意，沒有連到 AI。 */
+var CK=['擁有者明確','成員覆核沒有逾期','資料分級已標示','服務權限沒有未覆核的例外','沒有外部成員'];
+var W=function(o){return {ok:['值班 '+o+'；換班時自動交接','案件群組，結案時封存，不用逐季覆核','內部','處理待辦、處理紀錄都沿用群組角色','參與單位都是公司同仁'],ag:['case']}};
+var G={"財務部 會計課":{ok:['吳俊傑（課長）','下次 2027/03/01','內部','4 個服務都沿用群組角色','14 位都是公司同仁'],ag:['close','receipt']},
+"財務部 全體":{ok:['財務部部長','下次 2027/03/01','內部','行事曆沿用群組角色','46 位都是公司同仁'],ag:[]},
+"新竹辦公室":{ok:['行政處','','內部','沒有綁定容器型服務','312 位都是公司同仁'],no:{1:['逾期，原定 2026/11/30','請擁有者完成覆核']},ag:[]},
+"報帳系統無法上傳發票":W('陳怡君'),"月結匯率沒有更新":W('周建宏'),"供應商付款檔重複產生":W('周建宏'),"差旅訂票網頁打不開":W('資訊處 桌面支援'),"實驗室冷氣異常":W('總務處 空間組'),
+"新竹三廠門禁刷卡異常":{ok:['值班 黃郁雯；換班時自動交接','案件群組，結案時封存，不用逐季覆核','內部','處理待辦、處理紀錄都沿用群組角色',''],no:{4:['有門禁廠商 1 位','廠商離開群組後即符合；第一版不支援含外部成員的群組']},ag:[]},
+"差旅與報帳問答":{ok:['張雅婷','下次 2027/02/15','公司內公開','文件沿用群組角色','1,204 位都是公司同仁'],ag:['faq']},
+"新進同仁 2027-01":{ok:['人資專員','下次 2027/01/31','','文件沿用群組角色','15 位都是公司同仁'],no:{2:['「新人指南」還沒標示','請擁有者標示資料分級']},ag:[]}};
+/* 每個 Agent：名稱、提供單位、用途、需要的服務、會改動的事、提問 [問題, 回答, 依據, 要確認的動作] */
+var AG={
+close:['關帳助理','財務系統組','追蹤關帳進度，整理還沒完成的項目。',['doc','cal','tsk'],'新增待辦，每次都要你確認',[
+ ['關帳還差哪些？',['12/27 前收齊單據，待辦「提醒還沒送單據的同仁」還沒完成。','暫估費用清單 12/24 到期，負責人是你。','今天 16:00 有關帳進度會。'],'文件「年底關帳 checklist」、行事曆、待辦'],
+ ['把調整分錄加到待辦',['會新增 1 項待辦：「完成調整分錄」，負責人 李宗翰，12/30 到期。'],'公告「年底關帳時程」',{t:'完成調整分錄',w:'李宗翰',d:'12/30'}]]],
+receipt:['單據檢查','財務系統組','依報帳規範說明單據要求，找出檔案裡的範本。',['doc','drv'],'不會改動資料',[
+ ['國外出差的匯率怎麼算？',['以出差首日台灣銀行牌告匯率為準，返回後 15 日內送出。'],'文件「差旅報帳作業規範 v3」']]],
+case:['案件助理','資訊處 服務台','整理案件時間軸，準備交接給下一班。',['doc','tsk'],'不會改動資料',[
+ ['整理交接摘要',null,'案件資料、處理紀錄、處理待辦']]],
+faq:['報帳問答','財務部 會計課','用已核准的 FAQ 回答報帳問題。',['doc'],'不會改動資料',[
+ ['沒有票根怎麼報？',['可以用電子票證截圖，要看得到日期、區間和金額。'],'文件「差旅與報帳 FAQ」']]],
+minutes:['會議整理','資訊處 協作平台組','整理行事曆上的會議，列出這週的重點。',['cal'],'不會改動資料',[
+ ['這週有哪些事？',null,'行事曆']]]};
+function drawAgent(){
+ var c=cur.slice(2),g=G[c],no=g.no||{},pass=!Object.keys(no).length,has=function(k){return list().some(function(t){return t[0]===k})};
+ bx.textContent='';
+ var H=el('div','bh'),L=el('div'),A=el('div');L.appendChild(el('b','','這個群組的 Agent'));
+ L.appendChild(el('span','meta',!pass?'管控條件還沒全部符合，目前不能使用 Agent':g.ag.length?'只讀這個群組綁定的服務，而且不超過你自己的權限':'管控條件都符合，可以加入 Agent'));
+ var go_=el('a','lk','在「AI Agent」全頁打開');go_.href='#s-agent';A.appendChild(go_);H.appendChild(L);H.appendChild(A);bx.appendChild(H);
+ var Z=el('div','ag'),M=el('div'),S=el('aside','cd');S.setAttribute('aria-label','管控條件');
+ var n=5-Object.keys(no).length,sh=el('div','bh');sh.appendChild(el('h3','','管控條件'));sh.appendChild(el('span','chip',n+' / 5 符合'));S.appendChild(sh);
+ var ul=el('ul','ck');CK.forEach(function(t,i){var x=no[i],li=el('li',x?'no':''),ic=el('i','',x?'!':'✓'),d=el('div');ic.setAttribute('aria-hidden','true');d.appendChild(el('b','',t));d.appendChild(el('small','',x?'未符合：'+x[0]:g.ok[i]));if(x)d.appendChild(el('small','',x[1]));li.appendChild(ic);li.appendChild(d);ul.appendChild(li)});S.appendChild(ul);
+ S.appendChild(el('div','nt','五項都符合，擁有者才能加入 Agent。之後有一項不符合，Agent 會自動暫停，恢復後再開。'));
+ if(!pass){var e=el('div','cd');e.appendChild(el('h3','','還不能加入 Agent'));e.appendChild(el('div','','Agent 會讀群組裡的內容，所以要先確定誰在群組裡、誰看得到什麼。還差 '+Object.keys(no).length+' 項：'+Object.keys(no).map(function(i){return CK[i]}).join('、')+'。'));
+  var a=el('div','ac'),b=btn(g.told?'已提醒擁有者':'提醒擁有者處理','btn p',function(){g.told=true;boxes[cur].appendChild(el('div','sy',ME+' 提醒擁有者處理 Agent 的管控條件'));drawAgent()});b.disabled=!!g.told;if(g.told)b.style.opacity='.6';a.appendChild(b);e.appendChild(a);M.appendChild(e)}
+ else{g.ag.forEach(function(k){M.appendChild(card(k))});
+  var o=Object.keys(AG).filter(function(k){return g.ag.indexOf(k)<0&&(k!=='case'||D.c[c]&&D.c[c][4])&&(k==='case'||k==='minutes'||c.indexOf('財務部')===0&&k!=='faq')});
+  if(o.length){var pn=el('div','cd');pn.appendChild(el('h3','','從 Agent 目錄加入'));pn.appendChild(el('div','meta','只列出 IT 審核過、適用這個群組的 Agent'));
+   o.forEach(function(k){var x=AG[k],mi=x[3].filter(function(s){return !has(s)}).map(function(s){return K[s][0]}),r=el('div','bh');r.style.cssText='margin:12px 0 0;flex-wrap:nowrap';var t=el('div');t.appendChild(el('b','',x[0]));t.lastChild.style.fontSize='14px';t.appendChild(el('span','meta',mi.length?'要先用「＋」加入：'+mi.join('、'):x[2]));r.appendChild(t);
+    var b=btn('加入','btn',function(){g.ag.push(k);boxes[cur].appendChild(el('div','sy',ME+' 加入了 Agent「'+x[0]+'」'));drawAgent();bx.scrollTop=0});b.setAttribute('aria-label','加入 '+x[0]);b.style.flex='none';b.disabled=!!mi.length;if(mi.length)b.style.opacity='.5';r.appendChild(b);pn.appendChild(r)});M.appendChild(pn)}}
+ Z.appendChild(M);Z.appendChild(S);bx.appendChild(Z);
+ function card(k){
+  var x=AG[k],C=el('section','cd'),h=el('div','bh'),l=el('div'),dl=el('dl'),qs=el('div','qs'),out=el('div');C.setAttribute('aria-label',x[0]);out.setAttribute('aria-live','polite');
+  l.appendChild(el('b','',x[0]));l.appendChild(el('span','meta',x[1]+' 提供'));h.appendChild(l);
+  var rm=btn('移除','lk',function(){g.ag.splice(g.ag.indexOf(k),1);boxes[cur].appendChild(el('div','sy',ME+' 移除了 Agent「'+x[0]+'」'));drawAgent()});rm.setAttribute('aria-label','移除 '+x[0]);h.appendChild(rm);C.appendChild(h);C.appendChild(el('div','',x[2]));
+  [['讀取',x[3].map(function(s){return K[s][0]}).join('、')+(k==='case'?'、案件資料':'')],['改動',x[4]]].forEach(function(z){dl.appendChild(el('dt','',z[0]));dl.appendChild(el('dd','',z[1]))});C.appendChild(dl);
+  x[5].forEach(function(z){qs.appendChild(btn(z[0],'',function(){ans(k,z,out)}))});C.appendChild(qs);C.appendChild(out);return C}
+ function ans(k,z,out){
+  var L_=z[1]||auto(k),n=el('div','an'),u=el('ul'),ac=el('div','ac'),done=function(t){ac.textContent='';ac.appendChild(el('span','chip',t))};out.textContent='';
+  if(z[3])n.appendChild(el('b','','等你確認'));L_.forEach(function(t){u.appendChild(el('li','',t))});n.appendChild(u);
+  if(z[3]){var ts=list().filter(function(t){return t[0]==='tsk'})[0];ac.appendChild(btn('確認新增','btn p',function(){ts[2].unshift([z[3].t,z[3].w,z[3].d,0]);done('已新增到「'+ts[1]+'」')}));ac.appendChild(btn('取消','btn',function(){out.textContent=''}))}
+  else ac.appendChild(btn('分享到聊天','btn',function(){post(cur,AG[k][0]+'整理的「'+z[0]+'」：'+L_.join(' '));done('已分享到聊天')}));
+  n.appendChild(ac);n.appendChild(el('div','bn','依據：'+z[2]+'。'+(z[3]?'確認前不會改動任何資料。':'這份回答只有你看得到，分享後群組成員才看得到。')));out.appendChild(n)}
+ function auto(k){
+  if(k==='minutes')return list().filter(function(t){return t[0]==='cal'})[0][2].map(function(e){return DAY[e[0]]+' '+(e[1]||'全天')+' '+e[2]});
+  var s=D.c[c][4],d=list().filter(function(t){return t[0]==='doc'})[0],t=list().filter(function(t){return t[0]==='tsk'})[0],op=t?t[2].filter(function(x){return !x[3]}):[];
+  return [s.id+' 目前'+s.st+'，負責 '+s.team+(s.next!=='—'?'，下一班 '+s.next:'')+'。'].concat(d?d[2][0][2].slice(-2):[],op.length?['還沒完成：'+op.map(function(x){return x[0]+'（'+x[1]+'）'}).join('、')+'。']:['沒有未完成的待辦。'])}
 }
 document.addEventListener('pointerdown',function(e){if(!ad.hidden&&!e.target.closest('#s-chat .ad,#s-chat .pl'))closeAd()});
 r.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ad.hidden){e.stopImmediatePropagation();closeAd(true)}},true);
