@@ -1,0 +1,48 @@
+/* ===== 筆記模式（預設關閉，網址加 ?notes=1 開啟）===== */
+.nt-ui,.nt-ui *{box-sizing:border-box}
+.nt-ui{font-family:Inter,'Noto Sans TC',sans-serif;color:#14171C;font-size:14px;line-height:1.55}
+.nt-ui button,.nt-ui input,.nt-ui textarea{font:inherit;color:inherit}
+.nt-ui button{cursor:pointer}
+.nt-ui [hidden]{display:none!important}
+.nt-ui :focus-visible{outline:2px solid #2A4FD7;outline-offset:2px}
+#nt-bar{position:fixed;right:16px;bottom:56px;z-index:41;display:flex;gap:1px;background:#1D3BA8;border-radius:999px;overflow:hidden;box-shadow:0 6px 18px rgba(20,23,28,.24)}
+#nt-bar button{border:0;background:#2A4FD7;color:#fff;font-weight:600;min-height:44px;padding:0 16px}
+#nt-bar button:hover{background:#1D3BA8}
+#nt-hint{position:fixed;left:50%;top:68px;transform:translateX(-50%);z-index:43;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;align-items:center;background:#14171C;color:#fff;border-radius:12px;padding:8px 8px 8px 16px;width:max-content;max-width:calc(100vw - 24px);box-shadow:0 6px 18px rgba(20,23,28,.3)}
+#nt-hint button{border:1px solid #4A5160;background:none;color:#fff;border-radius:8px;min-height:40px;padding:0 12px}
+body.nt-picking .screen.on{cursor:crosshair}
+#nt-box{position:fixed;z-index:30;border:2px solid #2A4FD7;background:rgba(42,79,215,.08);border-radius:6px;pointer-events:none}
+.nt-pin{position:fixed;z-index:9;width:28px;height:28px;margin:-28px 0 0 0;padding:0;border:2px solid #fff;border-radius:14px 14px 14px 2px;background:#2A4FD7;color:#fff!important;font-size:12px!important;font-weight:700!important;line-height:1;box-shadow:0 2px 8px rgba(20,23,28,.35)}
+.nt-pin::after{content:"";position:absolute;inset:-9px}
+.nt-pin.done{background:#5B6270}
+.nt-panel{position:fixed;z-index:42;right:16px;top:72px;bottom:16px;width:400px;max-width:calc(100vw - 32px);background:#fff;border:1px solid #E3E6EB;border-radius:12px;box-shadow:0 12px 36px rgba(20,23,28,.22);display:flex;flex-direction:column}
+#nt-edit{top:auto;z-index:44;max-height:calc(100dvh - 88px)}
+.nt-hd{display:flex;align-items:center;gap:8px;padding:12px 12px 12px 20px;border-bottom:1px solid #EEF0F3}
+.nt-hd h2{margin:0;font-size:17px;flex:1}
+.nt-x{border:0;background:none;width:44px;height:44px;font-size:22px!important;color:#5B6270!important;border-radius:8px}
+.nt-bd{padding:16px 20px;overflow:auto;flex:1;overscroll-behavior:contain}
+.nt-ft{padding:12px 20px;border-top:1px solid #EEF0F3;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nt-row{display:flex;flex-wrap:wrap;gap:6px}
+.nt-pill{border:1px solid #D5D9E0;background:#fff;border-radius:999px;min-height:36px;padding:0 14px;font-size:13px!important}
+.nt-pill[aria-pressed="true"]{background:#14171C;color:#fff;border-color:#14171C}
+.nt-ui label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;color:#3F4654}
+.nt-ui textarea,.nt-ui input[type=text],.nt-ui input[type=password]{width:100%;font-size:16px;border:1px solid #D5D9E0;border-radius:8px;padding:10px 12px;background:#fff}
+.nt-ui textarea{min-height:120px;resize:vertical}
+.nt-at{background:#F5F7FF;border:1px solid #DCE3FB;border-radius:8px;padding:8px 12px;font-size:13px;color:#3F4654;margin-bottom:12px;overflow-wrap:anywhere}
+.nt-btn{border:1px solid #D5D9E0;background:#fff;border-radius:8px;min-height:40px;padding:0 14px;font-weight:500!important}
+.nt-btn.pri{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+.nt-item{border-top:1px solid #EEF0F3;padding:14px 0}
+.nt-item:first-child{border-top:0;padding-top:0}
+.nt-meta{font-size:12px;color:#5B6270;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.nt-chip{background:#F0F2F5;color:#3F4654;border-radius:6px;padding:1px 8px;font-weight:500}
+.nt-chip.w{background:#FEF3E2;color:#B45309}
+.nt-txt{margin:6px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.nt-act{display:flex;flex-wrap:wrap;gap:4px;margin-left:-8px}
+.nt-act button{border:0;background:none;color:#2A4FD7;font-size:13px;min-height:36px;padding:0 8px;border-radius:6px}
+.nt-act button:hover{background:#EEF2FF}
+.nt-sm{font-size:13px;color:#5B6270;margin:8px 0 0}
+.nt-err{color:#B42318}
+#nt-toast{position:fixed;left:50%;bottom:112px;transform:translateX(-50%);z-index:50;background:#14171C;color:#fff;border-radius:8px;padding:10px 16px;max-width:calc(100vw - 32px)}
+.nt-flash{outline:3px solid #2A4FD7!important;outline-offset:3px}
+@media(max-width:600px){.nt-panel{left:0;right:0;bottom:0;width:auto;max-width:none;border-radius:16px 16px 0 0;top:64px}#nt-edit{top:auto}#nt-bar{bottom:72px}}
+@media print{.nt-ui{display:none!important}}

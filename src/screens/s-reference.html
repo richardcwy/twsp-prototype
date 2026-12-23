@@ -1,0 +1,16 @@
+<section class="screen" id="s-reference" aria-label="參考對照">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1280px; margin: 0 auto; padding: 44px 32px 56px; box-sizing: border-box">
+<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計參考</div>
+<h1 style="margin: 8px 0 0; font-size: 32px">TW$P 的每個概念，參考了哪些服務</h1>
+<p style="margin: 10px 0 0; font-size: 15px; color: #3F4654; max-width: 880px; line-height: 1.7">選一個概念，看它借了誰的做法、TW$P 改了什麼、為什麼這樣改。也可以用平台或主題篩選，或切到對照矩陣一次看全部。畫面中的人名與數字皆為示意。</p>
+
+<div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div role="group" aria-label="篩選平台" id="rf-plats" style="display: flex; gap: 6px; flex-wrap: wrap"></div>
+<div role="group" aria-label="切換檢視" style="display: flex; gap: 6px"><button class="pill" id="rf-list">概念清單</button><button class="pill" id="rf-matrix">對照矩陣</button></div>
+</div>
+<div role="group" aria-label="篩選主題" style="margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center"><span id="rf-cats" style="display: contents"></span><span id="rf-count" style="font-size: 13px; color: #5B6270; margin-left: 6px"></span></div>
+<div id="rf-view"></div>
+<h2 style="margin: 40px 0 0; font-size: 20px">刻意沒有採用的</h2>
+<div style="margin-top: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px; font-size: 14px; line-height: 1.65"><div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; background: #fff"><div style="font-weight: 600">ClickUp 的「第三方只走 API」</div><div style="color: #3F4654; margin-top: 6px">ClickUp 的介面全由平台自製，外部只能用 API、webhook 接進來。TW$P 有大量既有系統，需要 2nd party 積木與接入點，讓服務團隊能把畫面放進平台。</div></div><div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; background: #fff"><div style="font-weight: 600">Slack 的多工作區切換</div><div style="color: #3F4654; margin-top: 6px">10 萬人是同一個組織，用客群與部門分眾就夠了，不再切成多個空間。</div></div><div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; background: #fff"><div style="font-weight: 600">釘釘 DING 式強提醒</div><div style="color: #3F4654; margin-top: 6px">只保留給「須確認已讀」的公告，其他通知一律走統一待辦。</div></div><div style="border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; background: #fff"><div style="font-weight: 600">Teams 的團隊與頻道結構</div><div style="color: #3F4654; margin-top: 6px">協作對話留在公司 IM；TW$P 把待辦與通知推到 IM，但不重做聊天。</div></div></div>
+</div>
+</section>

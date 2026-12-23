@@ -1,0 +1,98 @@
+<section class="screen" id="s-agent" aria-label="AI Agent">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">AI Agent <span style="font-size: 18px; color: #5B6270; font-weight: 500">Agent</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">和 TW$P 助理或各服務的 agent 對話，也可以交辦在背景完成的工作。agent 只能用你本來就有的權限，每一步做了什麼都看得到；要改動資料前一定先讓你確認。</p></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">＋ 新對話</button><a class="btn" href="#s-catalog" style="display: inline-flex; align-items: center">瀏覽 Agent 目錄</a></div>
+</header>
+
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+
+<aside style="flex: 1 1 250px; max-width: 280px; display: flex; flex-direction: column; gap: 16px">
+<div class="card" aria-label="我的 Agent" style="padding: 14px">
+<div class="sh">我的 Agent</div>
+<a class="ag" href="#" style="background: #EEF2FF"><span class="av" style="background: #2A4FD7; color: #fff; font-size: 10px">TW$P</span><span style="min-width: 0"><b style="font-size: 14px">TW$P 助理</b><span class="meta" style="display: block; font-size: 12px">平台 · 以你的身分</span><span class="sc r">讀取</span> <span class="sc w">寫入需確認</span></span></a>
+<a class="ag" href="#"><span class="av">合</span><span style="min-width: 0"><b style="font-size: 14px">合約審閱助理</b><span class="meta" style="display: block; font-size: 12px">法務處 · 以你的身分</span><span class="sc r">讀取</span></span></a>
+<a class="ag" href="#"><span class="av">帳</span><span style="min-width: 0"><b style="font-size: 14px">報帳小幫手</b><span class="meta" style="display: block; font-size: 12px">財務部 · 以你的身分</span><span class="sc r">讀取</span> <span class="sc w">寫入需確認</span></span></a>
+<a class="ag" href="#"><span class="av">庫</span><span style="min-width: 0"><b style="font-size: 14px">庫存查詢</b><span class="meta" style="display: block; font-size: 12px">物流處 · 服務自己的身分</span><span class="sc r">讀取（管理員核准範圍）</span></span></a>
+<div style="margin-top: 8px; padding: 10px; background: #F7F8FA; border-radius: 10px; font-size: 12px; color: #3F4654; line-height: 1.6">紫色代表 agent。每個 agent 寫明以誰的身分執行，以及能讀、能寫什麼；負責單位可以隨時停用。</div>
+</div>
+<div class="card" aria-label="最近的對話" style="padding: 14px">
+<div class="sh">最近的對話</div>
+<a class="hi" href="#" style="background: #F5F6F8">Q4 預算檢討會議<span class="meta" style="display: block; font-size: 12px">今天 · 等你確認</span></a>
+<a class="hi" href="#">11 月差旅報帳缺哪些發票<span class="meta" style="display: block; font-size: 12px">昨天 · 報帳小幫手</span></a>
+<a class="hi" href="#">NDA 草稿條款比對<span class="meta" style="display: block; font-size: 12px">12/18 · 合約審閱助理</span></a>
+<div style="margin-top: 6px; font-size: 12px; color: #5B6270; line-height: 1.6">對話保留期限依公司政策；可隨時刪除單則對話。</div>
+</div>
+<div class="card" aria-label="排程任務" style="padding: 14px">
+<div class="sh">排程任務</div>
+<div class="hi"><b style="font-weight: 600">本週重點彙整</b><span class="meta" style="display: block; font-size: 12px">每週一 08:30 · 下次 12/28 · 只讀取</span></div>
+<div class="hi"><b style="font-weight: 600">未簽單據提醒</b><span class="meta" style="display: block; font-size: 12px">平日 17:30 · 下次明天 · 只讀取</span></div>
+<button class="btn" style="margin-top: 6px; width: 100%; height: 36px; font-size: 13px">＋ 新增排程</button>
+<div style="margin-top: 8px; font-size: 12px; color: #5B6270; line-height: 1.6">排程執行時沒有人在旁邊，所以只能做讀取類工作；需要寫入的步驟會停下來，放進右邊「需要你決定」。</div>
+</div>
+</aside>
+
+<section class="card" aria-label="與 TW$P 助理的對話" style="flex: 999 1 480px; min-width: 0; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+<div style="align-self: flex-end; max-width: 520px; background: #F0F2F5; border-radius: 12px 12px 4px 12px; padding: 12px 14px; font-size: 14px; line-height: 1.6">下週二下午幫我訂一間 6 人會議室，開 Q4 預算檢討，邀請會計課全員。</div>
+
+<div style="max-width: 660px">
+<div style="display: flex; gap: 8px; align-items: center; font-size: 13px; font-weight: 600; color: #2A4FD7"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A4FD7" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>TW$P 助理 · 執行過程</div>
+<ol aria-label="執行步驟" style="list-style: none; margin: 8px 0 0; padding: 4px 14px; border: 1px solid #E3E6EB; border-radius: 10px">
+<li class="st"><span class="dot" style="background: #E8F5EC; color: #166534" aria-hidden="true">✓</span><span style="flex: 1; min-width: 0">找出「財務部 會計課」成員 8 人<span class="meta" style="display: block; font-size: 12px">GAM 群組 · 讀取 · 以你的身分</span></span></li>
+<li class="st" style="border-top: 1px solid #EEF0F3"><span class="dot" style="background: #E8F5EC; color: #166534" aria-hidden="true">✓</span><span style="flex: 1; min-width: 0">比對 8 人 12/29（二）下午的忙閒：14:00–15:00 全員有空<span class="meta" style="display: block; font-size: 12px">行事曆 · 讀取 · 只看得到忙碌與空閒，看不到別人的事件內容</span></span></li>
+<li class="st" style="border-top: 1px solid #EEF0F3"><span class="dot" style="background: #E8F5EC; color: #166534" aria-hidden="true">✓</span><span style="flex: 1; min-width: 0">找到 2 間有空的 6 人會議室<span class="meta" style="display: block; font-size: 12px">會議室與座位 · 讀取</span></span></li>
+<li class="st" style="border-top: 1px solid #EEF0F3"><span class="dot" style="background: #2A4FD7; color: #fff" aria-hidden="true">4</span><span style="flex: 1; min-width: 0"><b style="font-weight: 600">等你確認</b>：建立會議、預約會議室<span class="meta" style="display: block; font-size: 12px">寫入 · 會寄出邀請給 8 人</span></span></li>
+</ol>
+</div>
+
+<div style="max-width: 660px; background: #F5F7FF; border: 1px solid #DCE3FB; border-radius: 12px; padding: 16px">
+<div style="display: flex; gap: 8px; align-items: center; justify-content: space-between; flex-wrap: wrap"><span style="font-size: 13px; font-weight: 600; color: #2A4FD7">準備執行以下動作</span><span class="chip" style="background: #FEF3E2; color: #9A3412">會通知他人 · 每次確認</span></div>
+<div style="margin-top: 12px; background: #fff; border: 1px solid #E3E6EB; border-radius: 10px">
+<div style="display: flex; gap: 12px; padding: 12px 14px; border-bottom: 1px solid #EEF0F3; font-size: 14px"><span class="chip">行事曆</span><div>建立會議「Q4 預算檢討」<div class="meta">12/29（二）14:00–15:00 · 邀請 財務部 會計課 8 人</div></div></div>
+<div style="display: flex; gap: 12px; padding: 12px 14px; font-size: 14px"><span class="chip">會議室與座位</span><div>預約 新竹 A3-12（6 人，有視訊設備）<div class="meta">另有 A3-08 可選，距離較遠</div></div></div>
+</div>
+<div style="margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap"><button class="btn p">確認執行</button><button class="btn">修改</button><button class="btn">取消</button></div>
+<div style="margin-top: 10px; font-size: 12px; color: #5B6270; line-height: 1.6">按下確認前不會建立任何東西。這兩個動作都以你的身分執行，並記錄在稽核紀錄。會通知他人的動作沒有「本次都允許」，每次都要確認。</div>
+</div>
+
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
+<div role="group" aria-label="建議的提問" style="display: flex; gap: 8px; flex-wrap: wrap"><button class="sg">今天要簽的單，哪些超過我的權限？</button><button class="sg">整理 Q4 預算文件第 3 節的留言</button><button class="sg">每週一早上幫我彙整本週重點</button></div>
+<div style="display: flex; gap: 10px; align-items: center; border: 1px solid #D5D9E0; border-radius: 10px; padding: 0 8px 0 12px; height: 48px"><button class="btn" aria-label="附加檔案或指定 agent" style="height: 34px; width: 34px; padding: 0">＋</button><input type="text" aria-label="輸入訊息" placeholder="問 TW$P 助理，或用 @ 指定 agent" style="flex: 1; min-width: 0; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent"><button class="btn p" style="height: 34px">送出</button></div>
+</div>
+</section>
+
+<aside class="card" aria-label="交辦中的工作" style="flex: 1 1 250px; max-width: 300px; padding: 14px">
+<div class="sh" style="display: flex; justify-content: space-between"><span>交辦中的工作</span><span class="meta" style="font-weight: 400; font-size: 12px">4 項</span></div>
+<div style="font-size: 12px; font-weight: 600; color: #9A3412; padding: 8px 6px 6px">需要你決定 · 1</div>
+<a class="ib" href="#" style="border-color: #F5C9A8; background: #FFFAF5">Q4 預算檢討會議<span class="meta" style="display: block; font-size: 12px">TW$P 助理 · 等你確認 2 個動作</span></a>
+<div style="font-size: 12px; font-weight: 600; color: #1D3BA8; padding: 12px 6px 6px">進行中 · 1</div>
+<a class="ib" href="#">整理 11 月發票<span class="meta" style="display: block; font-size: 12px">報帳小幫手 · 3/5 張已比對</span><span aria-hidden="true" style="display: block; margin-top: 6px; height: 4px; border-radius: 2px; background: #E3E6EB"><span style="display: block; width: 60%; height: 4px; border-radius: 2px; background: #2A4FD7"></span></span></a>
+<div style="font-size: 12px; font-weight: 600; color: #166534; padding: 12px 6px 6px">已完成 · 2</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a class="ib" href="#">NDA 草稿標出 4 處差異<span class="meta" style="display: block; font-size: 12px">合約審閱助理 · 今天 10:12</span></a>
+<a class="ib" href="#">本週重點彙整<span class="meta" style="display: block; font-size: 12px">排程 · 12/21 08:30</span></a>
+</div>
+<div style="font-size: 12px; font-weight: 600; color: #5B6270; padding: 12px 6px 6px">失敗 · 0</div>
+<div style="margin-top: 6px; padding: 10px; background: #F7F8FA; border-radius: 10px; font-size: 12px; color: #3F4654; line-height: 1.6">交辦的工作在背景進行，完成或需要你決定時會在這裡和通知出現。背景工作一樣只用你的權限。</div>
+</aside>
+</div>
+
+<section aria-labelledby="agent-rules-h" style="margin-top: 28px">
+<h2 id="agent-rules-h" style="margin: 0; font-size: 18px">什麼時候要你確認</h2>
+<p style="margin: 6px 0 12px; font-size: 14px; color: #5B6270; line-height: 1.6; max-width: 860px">確認規則由平台統一訂，依動作的影響範圍分四級；服務上架時為每個工具標出等級，agent 不能自己降級。</p>
+<div style="overflow-x: auto">
+<table class="rt" style="min-width: 760px">
+<thead><tr><th style="width: 24%">動作</th><th style="width: 30%">例子</th><th style="width: 24%">對話中</th><th>排程與背景工作</th></tr></thead>
+<tbody>
+<tr><td><b>讀取</b>你看得到的資料</td><td>查忙閒、找文件、彙整待辦</td><td>不用確認；回答標出出處</td><td>可以自動執行</td></tr>
+<tr><td><b>寫入</b>，只影響你自己</td><td>存草稿、建立個人待辦</td><td>確認；可選「本次對話都允許」</td><td>停下來，等你決定</td></tr>
+<tr><td><b>寫入</b>，會通知或影響他人</td><td>寄會議邀請、在頻道發訊息</td><td>每次確認</td><td>停下來，等你決定</td></tr>
+<tr><td><b>不可逆或對外</b></td><td>送出簽核、寄信到公司外、刪除</td><td>每次確認，並再顯示一次影響範圍</td><td>不能排程</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 10px 0 0; font-size: 13px; color: #5B6270; line-height: 1.6">agent 只透過服務上架的 API 與 scope 做事，不會用你的登入狀態去操作網頁。各家做法的對照見 <a href="#s-agentref">AI Agent 參考對照</a>。</p>
+</section>
+</main>
+</div>
+</section>

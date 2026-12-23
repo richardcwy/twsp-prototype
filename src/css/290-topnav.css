@@ -1,0 +1,15 @@
+/* ===== 頂部導覽收納（nav groups） ===== */
+.top .ng{position:relative;flex:0 0 auto}
+.top .ng>button{font:inherit;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;white-space:nowrap;color:#C9CED8;background:none;border:0;cursor:pointer;font-size:13px;padding:4px 22px 4px 10px;border-radius:8px;line-height:1.25;position:relative;height:auto}
+.top .ng>button span{font-size:10.5px;color:#9AA1AD}
+.top .ng>button::after{content:"";position:absolute;right:8px;top:50%;margin-top:-2px;border:4px solid transparent;border-top-color:currentColor;border-bottom:0}
+.top .ng>button:hover,.top .ng>button.on,.top .ng>button[aria-expanded="true"]{background:#2B303A;color:#fff}
+.top .ng>button:focus-visible,.ng-menu a:focus-visible{outline:2px solid #5B8CFF;outline-offset:1px}
+.top .ng>button .mt-dot{position:absolute;top:5px;right:4px;width:7px;height:7px;border-radius:4px;background:#5B8CFF}
+.ng-menu{position:fixed;z-index:30;min-width:200px;max-height:calc(100vh - 72px);overflow:auto;background:#1E222A;border:1px solid #333944;border-radius:10px;padding:6px;box-shadow:0 10px 28px rgba(0,0,0,.35);display:none}
+.ng-menu.open{display:block}
+.ng-menu a{position:relative;display:flex!important;flex-direction:row!important;align-items:baseline;gap:8px;justify-content:space-between!important;padding:8px 10px 8px 24px!important;border-radius:6px;color:#E4E7EC!important;text-decoration:none;font-size:13.5px!important}
+.ng-menu a span{order:2;font-size:11px!important;color:#8A92A0!important}
+.ng-menu a:hover,.ng-menu a.on{background:#2B303A!important;color:#fff!important}
+.ng-menu a.on{box-shadow:inset 3px 0 0 #5B8CFF}
+.ng-menu .mt-dot{position:absolute!important;left:10px!important;top:50%!important;right:auto!important;margin-top:-3.5px;width:7px;height:7px;border-radius:4px;background:#5B8CFF}

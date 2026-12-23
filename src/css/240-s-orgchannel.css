@@ -1,0 +1,24 @@
+#s-orgchannel{margin:0;background:#F5F6F8}
+#s-orgchannel a{color:#2A4FD7;text-decoration:none}
+#s-orgchannel a:hover{color:#1D3BA8}
+#s-orgchannel .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-orgchannel .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
+#s-orgchannel .sbtn{font:inherit;font-size:13px;border-radius:8px;padding:0 14px;height:44px;cursor:pointer;background:#fff;border:1px solid #D5D9E0;color:#14171C;white-space:nowrap}
+#s-orgchannel .mx{width:100%;min-width:760px;border-collapse:collapse;font-size:13px}
+#s-orgchannel .mx th{font-weight:600;text-align:center;color:#3F4654;padding:10px 4px;background:#F7F8FA;border-bottom:1px solid #E3E6EB}
+#s-orgchannel .mx th.who{text-align:left;padding-left:12px}
+#s-orgchannel .mx td{text-align:center;padding:10px 4px;border-bottom:1px solid #EEF0F3;vertical-align:middle}
+#s-orgchannel .mx td.who{text-align:left;padding-left:12px}
+#s-orgchannel .r{display:inline-block;min-width:44px;border-radius:6px;padding:3px 8px;font-size:12px;line-height:1.4}
+#s-orgchannel .r-m{background:#EEF2FF;color:#2A4FD7;font-weight:600}
+#s-orgchannel .r-e{background:#F0F2F5;color:#14171C}
+#s-orgchannel .r-v{background:#F7F8FA;color:#5B6270;border:1px solid #E3E6EB}
+#s-orgchannel .r-n{color:#5B6270}
+#s-orgchannel .r-x{outline:1.5px dashed #2A4FD7;outline-offset:1px}
+#s-orgchannel .task{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #EEF0F3}
+#s-orgchannel .svc{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #EEF0F3}
+#s-orgchannel .tile{flex:0 0 36px;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+#s-orgchannel .cmp{width:100%;min-width:560px;border-collapse:collapse;font-size:13px;line-height:1.55}
+#s-orgchannel .cmp th,#s-orgchannel .cmp td{text-align:left;padding:10px 12px;border-bottom:1px solid #EEF0F3;vertical-align:top}
+#s-orgchannel .cmp thead th{background:#F7F8FA;color:#3F4654;font-weight:600;border-bottom:1px solid #E3E6EB}
+#s-orgchannel .cmp tbody th{font-weight:600;color:#14171C;width:120px}

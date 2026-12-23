@@ -1,0 +1,28 @@
+<section class="screen" id="s-sharedgroup" aria-label="共用服務與共用群組">
+<div class="wrap">
+<div class="eb">設計說明</div>
+<h1>共用服務與共用群組</h1>
+<p class="lead">建一個共用群組，就能啟用多個共用服務，並以容器為單位給權限。不是每個服務都有容器，所以共用服務分成兩型。</p>
+
+<section class="card" aria-labelledby="sg-a"><div class="hd"><h2 id="sg-a">容器型：內容由一群人長期一起維護</h2><span class="tag b">群組可以啟用</span></div>
+<div class="flow">
+<div class="grp"><div class="k">共用群組</div><div class="v">新竹三廠 2027 歲修專案</div><div class="i">登記在 GAM，由擁有者管理成員</div></div>
+<div class="ar">↓ 啟用服務、給角色（管理／編輯／檢視）</div>
+<div class="cts"><div class="ct"><div class="k">文件</div><div class="v">文件空間</div><div class="i">頁面</div></div><div class="ct"><div class="k">檔案</div><div class="v">雲端硬碟</div><div class="i">資料夾、檔案</div></div><div class="ct"><div class="k">待辦</div><div class="v">待辦專案</div><div class="i">待辦</div></div><div class="ct"><div class="k">行事曆</div><div class="v">行事曆</div><div class="i">事件、會議</div></div><div class="ct"><div class="k">聊天</div><div class="v">IM 頻道</div><div class="i">訊息</div></div></div>
+<div class="ar">平台管到容器為止；容器裡的細節由各服務管</div>
+</div></section>
+
+<section class="card" aria-labelledby="sg-b"><div class="hd"><h2 id="sg-b">逐件型：每一件有自己的發起人和對象</h2><span class="tag o">個案處理，沒有容器</span></div>
+<p class="p">沒有容器，不代表沒有人管。每個逐件型服務都要回答四個問題。除了「發布單位」已定，其餘為建議。</p><div class="tw"><table><thead><tr><th scope="col">問題</th><th scope="col">公告</th><th scope="col">簽核</th></tr></thead><tbody><tr><th scope="row">誰負責這一件？</th><td>發布者，加上他代表的<b>發布單位</b></td><td>申請人；流程規則由表單的負責單位管</td></tr><tr><th scope="row">誰看得到？</th><td>這一則的發布範圍，不能超出發布者的管理範圍</td><td>流程參與人與抄送人</td></tr><tr><th scope="row">群組怎麼參與？</th><td>群組是發送對象</td><td>不能在群組啟用；可以用卡片分享到聊天</td></tr><tr><th scope="row">負責的人離開怎麼辦？</th><td>由發布單位接手更正與下架</td><td>進行中的任務轉交，已結案的留存</td></tr></tbody></table></div></section>
+
+<section class="card" aria-labelledby="sg-c"><h2 id="sg-c">三個相近的概念</h2><div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">GAM 群組</th><th scope="col">共用群組</th><th scope="col">動態頻道</th></tr></thead><tbody><tr><th scope="row">是什麼</th><td>公司層級的群組</td><td>一起使用一組資源的人</td><td>啟用了聊天的共用群組</td></tr><tr><th scope="row">成員怎麼來</th><td>依屬性規則自動決定</td><td>擁有者邀請，或引用 GAM 群組</td><td>和共用群組相同</td></tr><tr><th scope="row">誰能建</th><td>管理員</td><td>一般員工自助建立</td><td>群組啟用聊天時產生</td></tr><tr><th scope="row">例子</th><td>新竹廠全體</td><td>2027 歲修專案</td><td><a href="#s-channel">歲修專案的頻道</a>、<a href="#s-orgchannel">會計課的頻道</a></td></tr></tbody></table></div></section>
+
+<section class="card" aria-labelledby="sg-d"><h2 id="sg-d">其他平台怎麼把群組接上容器</h2><div class="tw"><table><thead><tr><th scope="col">平台</th><th scope="col">接法</th><th scope="col">TW$P 的取捨</th></tr></thead><tbody><tr><th scope="row">Microsoft 365</th><td>群組擁有資源，加入就能用全部；群組到期未續，資源幾乎一起刪除</td><td>採用一次開通；改成可逐服務給角色，結束時封存並移交</td></tr><tr><th scope="row">飛書</th><td>容器各自獨立，群組是成員之一</td><td>採用容器獨立；補上統一的開通畫面</td></tr><tr><th scope="row">Google Workspace</th><td>群組是授權名單；共用雲端硬碟的檔案屬於團隊</td><td>採用「歸群組，不歸個人」</td></tr><tr><th scope="row">Atlassian</th><td>管理員管的群組與自助的 team 並存</td><td>採用兩種群組並存</td></tr><tr><th scope="row">Notion</th><td>teamspace 本身就是群組加容器</td><td>概念最好懂，但只涵蓋頁面</td></tr><tr><th scope="row">ClickUp</th><td>Space、Folder、List 本身就是容器；每個位置可綁一個頻道，可見範圍跟著位置；頻道固定在原位置</td><td>採用「頻道綁容器」；改成頻道與容器可解綁、換綁</td></tr></tbody></table></div></section>
+
+<div class="two">
+<section class="card" aria-labelledby="sg-e"><h2 id="sg-e">已定</h2><ol><li>動態頻道就是啟用了聊天的共用群組。</li><li>共用群組登記在 GAM，是可自助建立的另一種類型。</li><li>不強制每個服務都有容器；公告與簽核逐件處理。</li><li>公告要記錄發布單位。</li></ol></section>
+<section class="card" aria-labelledby="sg-f"><h2 id="sg-f">要先問 GAM 團隊的四題</h2><ol><li>能否依組織架構自動產生群組，並選擇含不含子部門？</li><li>新進、轉調、離職多久會反映到群組成員？</li><li>一般員工能否自助建立群組，或透過 API 建立？</li><li>GAM 只管「誰在群組裡」，還是也判斷「群組能存取什麼」？</li></ol><a href="https://github.com/richardcwy/TWSP/blob/main/docs/GAM%20%E5%9C%98%E9%9A%8A%E9%96%8B%E6%94%BE%E5%95%8F%E9%A1%8C.md" target="_blank" rel="noopener">看完整提問清單 ↗</a></section>
+</div>
+<p class="note">各平台做法的出處見<a href="https://github.com/richardcwy/TWSP/blob/main/docs/%E8%83%BD%E5%8A%9B%205%20%E5%85%B1%E7%94%A8%E6%9C%8D%E5%8B%99%20%E7%AE%A1%E7%90%86%E5%AE%B9%E5%99%A8%E8%88%87%E5%85%B1%E7%94%A8%E7%BE%A4%E7%B5%84.md" target="_blank" rel="noopener">〈能力 5 共用服務：管理容器與共用群組〉↗</a>。畫面中的公司、人名與專案皆為示意。</p>
+</div>
+</section>

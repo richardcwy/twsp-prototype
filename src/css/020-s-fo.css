@@ -1,0 +1,4 @@
+#s-fo{margin:0}
+#s-fo a{color:#2A4FD7;text-decoration:none}
+#s-fo .big{display:flex;flex-direction:column;justify-content:space-between;height:104px;border-radius:16px;padding:14px;box-sizing:border-box;font-size:18px;font-weight:700;color:#14171C}
+#s-fo .tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;color:#5B6270;padding-top:8px}

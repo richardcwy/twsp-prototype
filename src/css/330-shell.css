@@ -1,0 +1,30 @@
+/* ===== 共用框架：平台 header（固定，不隨頁面捲動） ===== */
+#twsp-head{position:fixed;left:88px;right:0;top:57px;z-index:9;height:56px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 24px;background:#fff;border-bottom:1px solid #E3E6EB;font-family:Inter,'Noto Sans TC',sans-serif;color:#14171C}
+#twsp-head .hs{flex:0 1 560px;min-width:0;display:flex;align-items:center;gap:10px;height:40px;padding:0 12px;box-sizing:border-box;background:#F5F6F8;border:1px solid #D5D9E0;border-radius:10px;color:#5B6270}
+#twsp-head .hs svg{flex:0 0 18px}
+#twsp-head .hs:focus-within{border-color:#2A4FD7;background:#fff}
+#twsp-head input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:14px;color:#14171C}
+#twsp-head input::placeholder{color:#5B6270;opacity:1}
+#twsp-head kbd{font:inherit;font-size:12px;border:1px solid #D5D9E0;border-radius:6px;padding:2px 6px;white-space:nowrap;background:#fff}
+#twsp-head .hr{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+#twsp-head .hw{position:relative}
+#twsp-head .hb{position:relative;font:inherit;display:flex;align-items:center;justify-content:center;gap:10px;min-width:44px;height:44px;padding:0;border:0;border-radius:10px;background:none;color:#14171C;cursor:pointer;text-align:left}
+#twsp-head .hb.me{padding:0 8px}
+#twsp-head .hb:hover,#twsp-head .hb[aria-expanded="true"]{background:#ECEEF2}
+#twsp-head button:focus-visible,#twsp-head a:focus-visible{outline:2px solid #2A4FD7;outline-offset:-2px}
+#twsp-head .ct{position:absolute;top:3px;right:3px;min-width:18px;height:18px;box-sizing:border-box;padding:0 5px;border-radius:9px;background:#C2410C;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center}
+#twsp-head .av{flex:0 0 32px;height:32px;border-radius:16px;background:#DCE3FB;color:#2A4FD7;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center}
+#twsp-head .nm b,#twsp-head .nm small{display:block;font-size:13px;line-height:1.35;white-space:nowrap}
+#twsp-head .nm b{font-weight:600}#twsp-head .nm small{font-size:12px;color:#5B6270}
+#twsp-head .hp{position:absolute;right:0;top:50px;width:320px;max-width:calc(100vw - 24px);box-sizing:border-box;padding:8px;background:#fff;border:1px solid #E3E6EB;border-radius:12px;box-shadow:0 12px 36px rgba(20,23,28,.18);font-size:14px;line-height:1.5}
+#twsp-head #twsp-me-p{width:240px}
+#twsp-head .hp[hidden]{display:none}
+#twsp-head .ht{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 10px 10px;border-bottom:1px solid #EEF0F3;margin-bottom:4px}
+#twsp-head .ht span{font-size:12px;color:#5B6270}
+#twsp-head .hp a,#twsp-head .hp button{display:flex;gap:10px;width:100%;box-sizing:border-box;padding:10px;border:0;border-radius:8px;background:none;font:inherit;text-align:left;color:#14171C;text-decoration:none;cursor:pointer}
+#twsp-head .hp a:hover,#twsp-head .hp button:hover{background:#F0F2F5}
+#twsp-head .hp a i{flex:0 0 8px;height:8px;margin-top:7px;border-radius:4px;background:#C2410C}
+#twsp-head .hp a b{margin-right:6px}#twsp-head .hp a small{display:block;font-size:12px;color:#5B6270}
+#twsp-head hr{border:0;border-top:1px solid #EEF0F3;margin:4px 0}
+.screen{padding-top:56px}
+@media (max-width:720px){.screen{padding-top:0}#twsp-head{position:sticky;left:auto;right:auto;padding:0 12px;gap:8px}#twsp-head kbd,#twsp-head .nm{display:none}#twsp-head .hs{flex:1 1 auto}#twsp-head .hb.me{padding:0}#twsp-rail{top:113px}}

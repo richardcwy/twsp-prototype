@@ -1,0 +1,122 @@
+<main data-cal="1" style="flex: 999 1 560px; min-width: 0; padding: 20px 24px 32px; box-sizing: border-box; position: relative">
+<sc-if value="{{ isCal }}">
+<header style="display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center">
+<h1 style="margin: 0; font-size: 26px; flex: 0 0 auto; min-width: 232px">行事曆 <span style="font-size: 16px; color: #5B6270; font-weight: 500">Calendar</span></h1>
+<button class="cal-b" onClick="{{ goToday }}">今天</button>
+<div style="display: flex; gap: 4px"><button class="cal-b" style="width: 40px; padding: 0" aria-label="{{ prevL }}" onClick="{{ prev }}">‹</button><button class="cal-b" style="width: 40px; padding: 0" aria-label="{{ nextL }}" onClick="{{ next }}">›</button></div>
+<div aria-live="polite" style="font-size: 17px; font-weight: 700; flex: 1 1 200px">{{ title }}</div>
+<div role="group" aria-label="檢視方式" style="display: flex; gap: 4px; padding: 3px; background: #ECEEF2; border-radius: 10px">
+<sc-for list="{{ views }}" as="v"><button aria-pressed="{{ v.on }}" onClick="{{ v.go }}" style="{{ v.st }}">{{ v.n }}</button></sc-for>
+</div>
+</header>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<aside aria-label="行事曆清單" style="flex: 1 1 232px; max-width: 248px; min-width: 0">
+<button class="btn p" style="width: 100%; height: 44px; font-weight: 600" onClick="{{ openNew }}">＋ 新增會議</button>
+<div class="card" style="margin-top: 12px; padding: 12px">
+<div style="font-size: 13px; font-weight: 600; padding: 0 4px 6px">{{ miniT }}</div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; font-size: 12px">
+<sc-for list="{{ wd }}" as="w"><div style="color: #5B6270; padding: 2px 0">{{ w }}</div></sc-for>
+<sc-for list="{{ mini }}" as="d"><button class="cb" aria-label="{{ d.l }}" onClick="{{ d.go }}" style="{{ d.st }}">{{ d.n }}</button></sc-for>
+</div>
+</div>
+<div class="card" style="margin-top: 12px; padding: 6px 14px 14px">
+<sc-for list="{{ secs }}" as="s">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-top: 8px">
+<button class="cb" aria-expanded="{{ s.open }}" onClick="{{ s.tog }}" style="font-size: 13px; font-weight: 600; color: #3F4654; flex: 1; height: 32px">{{ s.n }} <span aria-hidden="true" style="color: #5B6270; font-weight: 400">{{ s.ar }}</span></button>
+<sc-if value="{{ s.add }}"><button class="cb" aria-label="{{ s.addL }}" title="{{ s.addL }}" onClick="{{ s.add }}" style="width: 32px; height: 32px; text-align: center; font-size: 18px; color: #2A4FD7">＋</button></sc-if>
+</div>
+<sc-if value="{{ s.open }}">
+<sc-for list="{{ s.items }}" as="c">
+<label class="cal-r"><input type="checkbox" checked="{{ c.on }}" onChange="{{ c.tog }}" style="{{ c.ck }}"/><span style="min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap" title="{{ c.n }}">{{ c.n }}</span><sc-if value="{{ c.tag }}"><span style="{{ c.tagSt }}">{{ c.tag }}</span></sc-if></label>
+</sc-for>
+</sc-if>
+</sc-for>
+<button class="cal-b" style="width: 100%; margin-top: 12px; color: #2A4FD7" onClick="{{ openSub }}">訂閱更多行事曆</button>
+</div>
+</aside>
+
+<div style="flex: 999 1 560px; min-width: 0">
+<sc-if value="{{ isGrid }}">
+<div class="card" style="overflow-x: auto">
+<div style="{{ gridW }}">
+<div style="{{ row }}">
+<div></div>
+<sc-for list="{{ cols }}" as="c">
+<div style="{{ c.head }}">
+<sc-if value="{{ c.date }}"><div style="font-size: 12px; color: #5B6270">{{ c.w }}</div><button class="cb" aria-label="{{ c.goL }}" title="看這天的團隊並排" onClick="{{ c.go }}" style="{{ c.num }}">{{ c.n }}</button></sc-if>
+<sc-if value="{{ c.person }}"><div style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px"><span aria-hidden="true" style="{{ c.av }}">{{ c.i }}</span><span style="text-align: left"><b style="font-size: 14px; display: block">{{ c.n }}</b><span style="{{ c.stt }}">{{ c.status }}</span></span></div></sc-if>
+</div>
+</sc-for>
+</div>
+<div style="{{ rowAll }}">
+<div style="font-size: 12px; color: #5B6270; padding: 6px 6px 0; text-align: right">全天</div>
+<sc-for list="{{ cols }}" as="c">
+<div style="{{ c.all }}"><sc-for list="{{ c.chips }}" as="e"><button class="cal-e" title="{{ e.tip }}" onClick="{{ e.go }}" style="{{ e.st }}">{{ e.t }}</button></sc-for></div>
+</sc-for>
+</div>
+<div style="{{ rowBody }}">
+<div style="position: relative"><sc-for list="{{ hours }}" as="h"><div style="{{ h.st }}">{{ h.t }}</div></sc-for></div>
+<sc-for list="{{ cols }}" as="c">
+<div style="{{ c.body }}">
+<sc-if value="{{ c.off }}"><div style="{{ c.offSt }}">{{ c.off }}</div></sc-if>
+<sc-for list="{{ c.evs }}" as="e"><button class="cal-e" title="{{ e.tip }}" onClick="{{ e.go }}" style="{{ e.st }}"><b style="font-weight: 600">{{ e.t }}</b><span>{{ e.s }}</span></button></sc-for>
+<sc-if value="{{ c.now }}"><div aria-hidden="true" style="{{ nowSt }}"></div></sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isMonth }}">
+<div class="card" style="overflow-x: auto"><div style="min-width: 700px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr))">
+<sc-for list="{{ wd }}" as="w"><div style="text-align: center; font-size: 12px; color: #5B6270; padding: 8px 0">{{ w }}</div></sc-for>
+<sc-for list="{{ month }}" as="d"><div style="{{ d.st }}"><button class="cb" aria-label="{{ d.l }}" onClick="{{ d.go }}" style="{{ d.num }}">{{ d.n }}</button><sc-for list="{{ d.chips }}" as="e"><button class="cal-e" title="{{ e.tip }}" onClick="{{ e.go }}" style="{{ e.st }}">{{ e.t }}</button></sc-for><sc-if value="{{ d.more }}"><button class="cb" onClick="{{ d.go }}" style="font-size: 12px; color: #5B6270; padding: 0 6px">{{ d.more }}</button></sc-if></div></sc-for>
+</div></div>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 12px; font-size: 12px; color: #5B6270; align-items: center">
+<sc-for list="{{ legend }}" as="l"><span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="{{ l.st }}"></span>{{ l.n }}</span></sc-for>
+<span style="margin-left: auto">畫面中的人名、日期與活動皆為示意</span>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isSub }}">
+<button class="cb" onClick="{{ closeSub }}" style="font-size: 14px; color: #2A4FD7; height: 32px">← 回行事曆</button>
+<h1 style="margin: 8px 0 0; font-size: 26px">訂閱行事曆</h1>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6; max-width: 760px">訂閱只決定你要不要看，不會讓你看到更多內容。每一個來源能看到多少，由擁有者與公司規則決定。</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<sc-for list="{{ tabs }}" as="t"><button aria-pressed="{{ t.on }}" onClick="{{ t.go }}" style="{{ t.st }}">{{ t.n }}</button></sc-for>
+<div style="flex: 1 1 260px; max-width: 360px; margin-left: auto"><input class="cal-i" type="text" aria-label="搜尋同事、部門或行事曆" placeholder="搜尋同事、部門或行事曆" value="{{ q }}" onInput="{{ setQ }}"/></div>
+</div>
+<div class="card" style="margin-top: 16px; overflow-x: auto"><table style="width: 100%; min-width: 820px; border-collapse: collapse; font-size: 14px">
+<thead><tr style="background: #F7F8FA; text-align: left; font-size: 13px; color: #5B6270"><th scope="col" style="padding: 10px 20px; font-weight: 600">行事曆</th><th scope="col" style="padding: 10px 12px; font-weight: 600">類型</th><th scope="col" style="padding: 10px 12px; font-weight: 600">你會看到</th><th scope="col" style="padding: 10px 20px; font-weight: 600; width: 150px">訂閱</th></tr></thead>
+<tbody><sc-for list="{{ rows }}" as="r"><tr style="border-top: 1px solid #EEF0F3"><td style="padding: 12px 20px"><div style="font-size: 15px; font-weight: 600">{{ r.n }}</div><div class="meta">{{ r.owner }}</div></td><td style="padding: 12px"><span style="{{ r.kSt }}">{{ r.k }}</span></td><td style="padding: 12px; color: #3F4654; line-height: 1.5">{{ r.see }}</td><td style="padding: 12px 20px"><sc-if value="{{ r.act }}"><button aria-label="{{ r.aL }}" onClick="{{ r.act }}" style="{{ r.bSt }}">{{ r.b }}</button></sc-if><sc-if value="{{ r.note }}"><span class="meta">{{ r.note }}</span></sc-if></td></tr></sc-for></tbody>
+</table>
+<sc-if value="{{ none }}"><p style="padding: 20px; margin: 0; font-size: 14px; color: #5B6270">找不到符合的行事曆。可能是名稱不同，或擁有者沒有開放搜尋。</p></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ pop }}">
+<div role="dialog" aria-label="{{ pop.t }}" style="{{ pop.st }}">
+<div style="display: flex; gap: 8px; align-items: flex-start"><h2 style="margin: 0; font-size: 17px; line-height: 24px; flex: 1">{{ pop.t }}</h2><button class="cb" aria-label="關閉" onClick="{{ closePop }}" style="width: 32px; height: 32px; text-align: center; font-size: 18px; color: #5B6270; margin: -4px -6px 0 0">×</button></div>
+<div style="font-size: 14px; margin-top: 4px">{{ pop.when }}</div>
+<sc-for list="{{ pop.people }}" as="p"><div style="display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 14px"><span style="flex: 1">{{ p.n }}<span class="meta"> {{ p.d }}</span></span><span style="{{ p.st }}">{{ p.s }}</span></div></sc-for>
+<div class="meta" style="margin-top: 10px">來自 {{ pop.src }}</div>
+<div style="margin-top: 10px; padding: 10px 12px; background: #F7F8FA; border-radius: 8px; font-size: 13px; color: #3F4654; line-height: 1.5">{{ pop.why }}</div>
+<sc-if value="{{ pop.link }}"><a href="#s-announce" style="display: inline-block; margin-top: 12px; font-size: 14px">開啟公告 →</a></sc-if>
+<sc-if value="{{ pop.copy }}"><button class="cal-b" style="margin-top: 12px; width: 100%" onClick="{{ pop.copy }}">加到我的行事曆</button></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ form }}">
+<div role="dialog" aria-label="新增會議" style="position: absolute; z-index: 20; left: 24px; top: 132px; width: 340px; max-width: calc(100% - 48px); box-sizing: border-box; background: #fff; border: 1px solid #D5D9E0; border-radius: 12px; padding: 20px">
+<h2 style="margin: 0 0 12px; font-size: 17px">新增會議</h2>
+<label style="font-size: 13px; color: #3F4654">標題<input class="cal-i" style="margin-top: 4px" type="text" value="{{ form.t }}" onInput="{{ form.setT }}" placeholder="例如：關帳進度確認"/></label>
+<label style="font-size: 13px; color: #3F4654; display: block; margin-top: 10px">日期<input class="cal-i" style="margin-top: 4px" type="date" value="{{ form.d }}" onInput="{{ form.setD }}"/></label>
+<div style="display: flex; gap: 8px; margin-top: 10px"><label style="font-size: 13px; color: #3F4654; flex: 1">開始<select class="cal-i" style="margin-top: 4px" value="{{ form.a }}" onChange="{{ form.setA }}"><sc-for list="{{ form.opts }}" as="o"><option value="{{ o.v }}">{{ o.t }}</option></sc-for></select></label><label style="font-size: 13px; color: #3F4654; flex: 1">長度<select class="cal-i" style="margin-top: 4px" value="{{ form.n }}" onChange="{{ form.setN }}"><option value="0.5">30 分鐘</option><option value="1">1 小時</option><option value="2">2 小時</option></select></label></div>
+<div style="margin-top: 12px; padding: 10px 12px; background: #F7F8FA; border-radius: 8px; font-size: 13px; color: #3F4654; line-height: 1.5">{{ form.hint }}</div>
+<div style="display: flex; gap: 8px; margin-top: 14px; justify-content: flex-end"><button class="cal-b" onClick="{{ form.cancel }}">取消</button><button class="btn p" onClick="{{ form.save }}">建立</button></div>
+</div>
+</sc-if>
+</main>

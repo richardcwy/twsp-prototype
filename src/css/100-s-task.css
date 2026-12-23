@@ -1,0 +1,15 @@
+#s-task{margin:0;background:#F5F6F8}
+#s-task a{color:#2A4FD7;text-decoration:none}
+#s-task a:hover{color:#1D3BA8}
+#s-task .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-task .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-task .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-task .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-task .meta{font-size:13px;color:#5B6270}
+#s-task .t{width:100%;border-collapse:collapse;font-size:14px}
+#s-task .t th{text-align:left;font-size:12px;font-weight:600;color:#5B6270;padding:10px 8px;border-bottom:1px solid #E3E6EB}
+#s-task .t td{padding:12px 8px;border-bottom:1px solid #EEF0F3;vertical-align:top}
+#s-task .tag{font-size:12px;border-radius:6px;padding:2px 8px;font-weight:500;white-space:nowrap}
+#s-task .info{color:#2A4FD7;background:#EEF2FF}
+#s-task .mute{color:#3F4654;background:#F0F2F5}
+#s-task .rs{font-size:13px;color:#5B6270;margin-top:2px}

@@ -1,0 +1,14 @@
+/* ===== 側欄：固定 5 格＋自選 3 格＋暫時 1 格；其餘在「更多服務」 ===== */
+#twsp-rail .nav[hidden],#twsp-rail [role=separator][hidden]{display:none}
+#twsp-rail .nav.tmp{border:1px dashed #9AA1AD}
+#twsp-rail .grow{flex:1 1 0;min-height:0}
+#twsp-rail .nav .sum{position:absolute;top:3px;right:9px;min-width:18px;height:18px;box-sizing:border-box;padding:0 5px;border-radius:9px;background:#C2410C;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center}
+#twsp-more{position:fixed;left:96px;bottom:16px;z-index:12;width:340px;max-width:calc(100vw - 24px);max-height:calc(100vh - 140px);overflow:auto;box-sizing:border-box;background:#fff;border:1px solid #E3E6EB;border-radius:12px;box-shadow:0 12px 36px rgba(20,23,28,.18);padding:14px;font-family:Inter,'Noto Sans TC',sans-serif;font-size:14px;color:#14171C}
+#twsp-more[hidden]{display:none}
+#twsp-more h2{margin:0;font-size:15px}#twsp-more h3{margin:14px 0 2px;font-size:13px;color:#5B6270}#twsp-more p{margin:4px 0 0;font-size:13px;color:#5B6270;line-height:1.55}
+#twsp-more .r{display:flex;align-items:center;gap:8px;min-height:44px;border-top:1px solid #EEF0F3}#twsp-more .r:first-of-type{border-top:0}#twsp-more .r a{flex:1;color:#14171C;text-decoration:none;padding:10px 0}#twsp-more .r a:hover{color:#2A4FD7}
+#twsp-more .ct{background:#C2410C;color:#fff;border-radius:9px;font-size:11px;font-weight:700;padding:1px 6px;margin-left:6px}
+#twsp-more button{font:inherit;font-size:13px;min-height:36px;border:1px solid #D5D9E0;background:#fff;color:#14171C;border-radius:8px;padding:0 12px;cursor:pointer}#twsp-more button:disabled{color:#767D89;background:#F5F6F8;cursor:default}
+#twsp-more .all{display:block;margin-top:10px;padding:11px;text-align:center;border-radius:8px;background:#EEF2FF;color:#2A4FD7;text-decoration:none;font-weight:600}
+#twsp-more :focus-visible{outline:2px solid #2A4FD7;outline-offset:2px}
+@media (max-width:720px){#twsp-more{left:12px;bottom:12px}#twsp-rail .grow{display:none}}

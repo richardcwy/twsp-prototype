@@ -1,0 +1,44 @@
+<section class="screen" id="s-task" aria-label="待辦">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px); display: flex; flex-wrap: wrap">
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 48px; box-sizing: border-box"><header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div style="min-width: 0"><div class="meta">平台核心服務</div><h1 style="margin: 4px 0 0; font-size: 26px">待辦 <span style="font-size: 18px; color: #5B6270; font-weight: 500">Task</span></h1><p style="margin: 6px 0 0; color: #5B6270; font-size: 14px; max-width: 760px; line-height: 1.6">要由你或你的團隊完成的工作：自己建立的、別人指派的、IT 工單，以及簽核結束後自動產生的下一步。要你做「同意或退回」決定的事在 <a href="#s-approval">簽核 Approval</a>。</p></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="btn">篩選</button><button class="btn p">＋ 新增待辦</button></div>
+</header>
+<div role="tablist" aria-label="待辦分類" style="margin-top: 20px; display: flex; gap: 6px; flex-wrap: wrap; font-size: 14px">
+<span role="tab" aria-selected="true" style="background: #14171C; color: #fff; border-radius: 999px; padding: 6px 14px">指派給我 3</span>
+<span role="tab" aria-selected="false" style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 6px 14px">我建立的 2</span>
+<span role="tab" aria-selected="false" style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 6px 14px">我在追蹤 4</span>
+<span role="tab" aria-selected="false" style="background: #fff; border: 1px solid #E3E6EB; border-radius: 999px; padding: 6px 14px">我的工單 1</span>
+</div>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<section class="card" style="flex: 999 1 560px; min-width: 0; padding: 8px 20px 12px; overflow-x: auto" aria-label="指派給我的待辦">
+<table class="t">
+<thead><tr><th scope="col" style="width: 20%">來源</th><th scope="col" style="width: 46%">待辦</th><th scope="col" style="width: 16%">到期</th><th scope="col" style="width: 18%">狀態</th></tr></thead>
+<tbody>
+<tr style="background: #EEF2FF"><td><span class="tag info">由簽核產生</span></td><td><div style="font-weight: 600">安排林志豪特休期間的代理分工</div><div class="rs">簽核「特休 12/23–24」核准後自動建立</div></td><td>12/22</td><td>未開始</td></tr><tr><td><span class="tag mute">IT 工單 #55120</span></td><td><div style="font-weight: 600">確認新筆電領取時間</div><div class="rs">申請人：你 · 處理人：IT 服務台 吳俊傑</div></td><td>今天 SLA</td><td>等你回覆</td></tr><tr><td><span class="tag mute">文件 @</span></td><td><div style="font-weight: 600">補充「Q4 預算」第 3 節</div><div class="rs">李佩珊在文件中指派給你</div></td><td>12/26</td><td>進行中</td></tr>
+</tbody>
+</table>
+<div style="margin-top: 8px; font-size: 13px; color: #5B6270">已完成 · 本週 5 件</div>
+</section>
+<aside class="card" style="flex: 1 1 320px; max-width: 400px; min-width: 0; padding: 20px" aria-labelledby="task-td-h">
+<div class="meta">由簽核產生 · 簽核單 LV-2026-3307</div>
+<h2 id="task-td-h" style="margin: 6px 0 0; font-size: 18px">安排林志豪特休期間的代理分工</h2>
+<dl style="margin: 14px 0 0; display: grid; grid-template-columns: 84px 1fr; gap: 8px 10px; font-size: 14px">
+<dt class="meta">負責人</dt><dd style="margin: 0">王小明（你）</dd>
+<dt class="meta">到期</dt><dd style="margin: 0">12/22（假期前一天）</dd>
+<dt class="meta">所屬</dt><dd style="margin: 0"># 財務部 會計課 的待辦專案</dd>
+<dt class="meta">看得到的人</dt><dd style="margin: 0">會計課成員（沿用頻道角色）</dd>
+</dl>
+<div style="margin-top: 16px; font-size: 14px; font-weight: 600">檢查項目</div>
+<ul style="margin: 8px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.8">
+<li>應付帳款對帳交給 黃美玲</li>
+<li>12/23 供應商付款批次改由你覆核</li>
+<li>在 # 財務部 會計課 公告代理人</li>
+</ul>
+<div style="margin-top: 16px; background: #F5F7FF; border: 1px solid #DCE3FB; border-radius: 10px; padding: 12px 14px; font-size: 13px; line-height: 1.6">簽核只負責「准或不准」，結束後要有人去做的事，由簽核服務自動建立待辦，並連回原簽核單。</div>
+<div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap"><button class="btn p">標記完成</button><button class="btn">轉交</button></div>
+</aside>
+</div>
+</main>
+</div>
+</section>

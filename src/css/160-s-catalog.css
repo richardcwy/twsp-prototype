@@ -1,0 +1,7 @@
+#s-catalog{margin:0;background:#F5F6F8}
+#s-catalog a{color:#2A4FD7;text-decoration:none}
+#s-catalog a:hover{color:#1D3BA8}
+#s-catalog .svc{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:18px;color:#14171C}
+#s-catalog .svc:hover{border-color:#2A4FD7;color:#14171C}
+#s-catalog .chip{font-size:12px;border-radius:6px;padding:2px 8px;white-space:nowrap}
+#s-catalog .f{display:flex;align-items:center;gap:8px;font-size:14px;padding:6px 0}

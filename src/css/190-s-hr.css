@@ -1,0 +1,8 @@
+#s-hr{margin:0;background:#F5F6F8}
+#s-hr a{color:#2A4FD7;text-decoration:none}
+#s-hr a:hover{color:#1D3BA8}
+#s-hr .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:20px}
+#s-hr .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px}
+#s-hr .t th,#s-hr .t td{padding:12px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:top}
+#s-hr .t thead th{font-size:13px;color:#3F4654;font-weight:600;background:#F7F8FA}
+#s-hr .t tbody tr:last-child td,#s-hr .t tbody tr:last-child th{border-bottom:0}

@@ -1,0 +1,98 @@
+<section class="screen" id="s-agentref" aria-label="AI Agent 參考對照">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1280px; margin: 0 auto; padding: 44px 32px 56px; box-sizing: border-box">
+<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計參考 · AI Agent</div>
+<h1 style="margin: 8px 0 0; font-size: 32px">各家 AI agent 怎麼做，TW$P 借了什麼</h1>
+<p style="margin: 10px 0 0; font-size: 15px; color: #3F4654; max-width: 900px; line-height: 1.7">比較 Google、Microsoft、Claude、Grok、Meta 五家在 2026 年推出的 agent，以及 ClickUp 的 Super Agents，看四件事：入口長什麼樣子、背景工作怎麼呈現、什麼時候要使用者確認、公司怎麼管理 agent。資料截至 2026-12-21（ClickUp 為 2026-12-22 補充），上標數字對應頁尾出處。</p>
+
+<div style="margin-top: 24px; overflow-x: auto">
+<table class="mt" style="min-width: 1080px">
+<thead><tr><th>平台</th><th style="width: 23%">入口與版面</th><th style="width: 22%">背景工作與進度</th><th style="width: 23%">確認與權限</th><th>管理與治理</th></tr></thead>
+<tbody>
+<tr><th scope="row">Google<div style="font-weight: 400; font-size: 12px; color: #5B6270">Gemini agent、AI Mode、Gemini Enterprise</div></th>
+<td>Gemini app 左側選單新增 Agent 分頁；問答、計畫、跑腿都在同一條持續的對話串，早上主動給摘要<span class="fn">1</span>。Google 首頁左側收合欄列出最近的 AI 對話<span class="fn">6</span>。</td>
+<td>隨時在 Activity 看即時進度，也能自己接手畫面<span class="fn">1</span>。agent 會在事件發生時主動提醒，例如發現重複訂位<span class="fn">2</span>。Gemini Enterprise 的 Inbox 把 agent 活動分成「需要你輸入」「錯誤」「已完成」<span class="fn">3</span>。</td>
+<td>傳訊息、完成購買這類重要動作，要用語音或點一下確認<span class="fn">1</span>。</td>
+<td>Agent Gallery 集中 Google 預建、公司自建與合作夥伴的 agent<span class="fn">5</span>；管理員可以啟用、停用、暫停或刪除自建 agent<span class="fn">4</span>。</td></tr>
+<tr><th scope="row">Microsoft<div style="font-weight: 400; font-size: 12px; color: #5B6270">Microsoft 365 Copilot、Agent 365</div></th>
+<td>Copilot Cowork 跨 Microsoft 365 寄信、排會議、建文件，每一步由人核准<span class="fn">7</span>。</td>
+<td>Cowork 處理長時間、多步驟的工作<span class="fn">7</span>。</td>
+<td>Copilot Studio 可逐一工具要求核准；請求直接出現在對話裡，可選核准、本次工作階段都核准或拒絕<span class="fn">8</span>。</td>
+<td>啟用 Agent 365 後，只有核准的 agent 會出現，被封鎖的無法使用，管理員有監控與稽核<span class="fn">9</span>。</td></tr>
+<tr><th scope="row">Claude<div style="font-weight: 400; font-size: 12px; color: #5B6270">Anthropic，Cowork 併入一般對話</div></th>
+<td>2026 年 9 月起 Cowork 與對話合併，舊任務和對話一起放在最近清單<span class="fn">12</span>。</td>
+<td>排程任務可每小時、每天、每週或平日執行<span class="fn">13</span>。</td>
+<td>三種模式：手動核准、自動核准（自動檢查可能漏掉風險）、略過所有核准；連接器工具可設成需要核准<span class="fn">10</span>。自動模式會在執行前逐一審查動作<span class="fn">11</span>。</td>
+<td>使用者自己控制可以用哪些連接器<span class="fn">10</span>。</td></tr>
+<tr><th scope="row">Grok<div style="font-weight: 400; font-size: 12px; color: #5B6270">xAI Grok Bot（beta）</div></th>
+<td>每個 bot 有自己的常駐雲端電腦，用使用者的帳號登入既有工具<span class="fn">14</span>。</td>
+<td>全天在背景做多步驟工作，需要核准時才回來找你<span class="fn">15</span>。</td>
+<td>以「需要核准時才回來」為主；未見公開的逐步確認設計<span class="fn">15</span>。</td>
+<td>未見公開的企業治理說明。</td></tr>
+<tr><th scope="row">Meta<div style="font-weight: 400; font-size: 12px; color: #5B6270">Muse、Meta AI（Muse Spark）</div></th>
+<td>Muse 是聊天介面，可自訂名稱、頭像與語氣；內建瀏覽器讓你看著 agent 工作<span class="fn">16</span>。</td>
+<td>為長時間任務設計，每位使用者的 agent 在自己的雲端虛擬機執行<span class="fn">16</span>。Meta AI 可規劃、連接信箱與行事曆、做簡報<span class="fn">18</span>。</td>
+<td>Sentinel 控制 agent 能存取哪些服務，並區分讀與寫<span class="fn">16</span>。</td>
+<td>以個人消費者為主<span class="fn">17</span>。</td></tr>
+<tr><th scope="row">ClickUp<div style="font-weight: 400; font-size: 12px; color: #5B6270">Brain、Super Agents、Autopilot Agents</div></th>
+<td>4.0 左側固定導覽有 AI 側欄，從那裡進 Super Agents 與 Brain<span class="fn">19</span>；Super Agents 像同事一樣出現在工作區，用自然語言建立<span class="fn">20</span>。</td>
+<td>Super Agents 可自動或手動觸發；Autopilot Agents 依設定的觸發與條件執行<span class="fn">20</span>。Dashboard 的 AI 卡片定期產生站會與摘要<span class="fn">21</span>。</td>
+<td>重大決定要人確認，每個動作都記錄<span class="fn">20</span>；AI StandUp 只用公開的 task，私人 task 不納入<span class="fn">22</span>。</td>
+<td>管理員控制每個 agent 能用哪些工具與資料來源，以及誰能觸發、管理它<span class="fn">20</span>。</td></tr>
+</tbody>
+</table>
+</div>
+
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+<section class="k" aria-labelledby="agr-take" style="flex: 1 1 460px; min-width: 0">
+<h2 id="agr-take" style="margin: 0; font-size: 18px">TW$P 借用的做法</h2>
+<ul style="margin: 8px 0 0; padding-left: 20px; font-size: 14px">
+<li><b>執行過程逐步顯示</b>：每一步寫出用了哪個服務、讀或寫、以誰的身分（Gemini Activity、Muse 看著它工作）。</li>
+<li><b>交辦中的工作</b>：分「需要你決定、進行中、已完成、失敗」（Gemini Enterprise Inbox）。</li>
+<li><b>確認分級</b>：依影響範圍分四級，只影響自己的寫入才能「本次對話都允許」（Copilot Studio 逐工具核准、Claude 核准模式、Gemini 重要動作確認）。</li>
+<li><b>讀寫分開標示</b>：每個 agent 標出能讀、能寫什麼（Muse Sentinel）。</li>
+<li><b>排程任務與最近對話</b>（Claude 排程任務、Google 首頁對話側欄）。</li>
+<li><b>Agent 目錄與停用</b>：負責單位與管理員可停用（Gemini Enterprise、Agent 365）。</li>
+<li><b>逐 agent 設定可用工具與觸發者</b>：每個 agent 標出負責人與能用的工具（ClickUp Super Agents）。</li>
+</ul>
+</section>
+<section class="k" aria-labelledby="agr-skip" style="flex: 1 1 460px; min-width: 0">
+<h2 id="agr-skip" style="margin: 0; font-size: 18px">TW$P 不借的做法</h2>
+<ul style="margin: 8px 0 0; padding-left: 20px; font-size: 14px">
+<li><b>用使用者的登入狀態操作網頁</b>（Grok Bot、Muse 的雲端電腦）：繞過服務的 API 與 scope，稽核只看得到點擊，違反 Security 第一。TW$P 的 agent 只透過上架的 API 做事。</li>
+<li><b>略過所有確認的模式</b>：10 萬人的企業不提供；會通知他人或不可逆的動作永遠要確認。</li>
+<li><b>接手畫面</b>：沒有代操網頁，就不需要接手；要自己做，直接打開該服務。</li>
+<li><b>自訂 agent 名稱與人設</b>：agent 名稱由負責單位在上架時決定，避免同一個 agent 在不同人眼中叫不同名字。</li>
+</ul>
+</section>
+</div>
+
+<section aria-labelledby="agr-src" style="margin-top: 28px">
+<h2 id="agr-src" style="margin: 0; font-size: 18px">出處</h2>
+<p style="margin: 6px 0 0; font-size: 13px; color: #5B6270">Grok 與 Muse 的官方說明有限，多引用第三方報導，已在後面標出。</p>
+<ol class="src" style="margin: 10px 0 0; padding-left: 24px; font-size: 13px; color: #3F4654">
+<li>Google，〈Meet the new Gemini agent, built to stay steps ahead〉，2026-12。<a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">blog.google</a></li>
+<li>SiliconANGLE，〈Google releases new Gemini agent, major Gemini Live upgrade〉，2026-12-14。<a href="https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/">siliconangle.com</a></li>
+<li>Google Cloud，〈What's new in Gemini Enterprise〉，2026-04-22。<a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise">cloud.google.com</a></li>
+<li>Google，Gemini Enterprise Business edition release notes，2026-08-17。<a href="https://support.google.com/g/answer/16719009">support.google.com</a></li>
+<li>Google Cloud，〈Use a chat agent〉（Agent Gallery）。<a href="https://docs.cloud.google.com/gemini/enterprise/docs/agent-designer/use-agent">docs.cloud.google.com</a></li>
+<li>TechRepublic，〈Google Drops Search Button, Adds AI Chat History Sidebar〉，2026-11（第三方）。<a href="https://www.techrepublic.com/article/news-google-search-button-ai-chat-history-sidebar/">techrepublic.com</a></li>
+<li>Microsoft，Microsoft 365 Copilot agent resources：Copilot Cowork。<a href="https://microsoft.github.io/agent-resources/m365-copilot/">microsoft.github.io</a></li>
+<li>Microsoft 365 Roadmap RM570434，〈Copilot Studio: Enabling makers to require human approval for tool calls〉，2026-09（第三方鏡像）。<a href="https://mc.merill.net/message/RM570434">mc.merill.net</a></li>
+<li>Microsoft Learn，〈Validation and next steps〉（Agent 365）。<a href="https://learn.microsoft.com/en-us/training/modules/deploy-manage-agent-365-education/7-validation-next-steps">learn.microsoft.com</a></li>
+<li>Claude Help Center，〈Get started with Claude Cowork〉。<a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork">support.claude.com</a></li>
+<li>Claude Help Center，〈Use Claude Cowork safely〉。<a href="https://support.claude.com/en/articles/13364135-use-claude-cowork-safely">support.claude.com</a></li>
+<li>Buildcamp，〈Where did Claude Cowork go?〉，2026-11（第三方）。<a href="https://www.buildcamp.io/guides/what-is-claude-cowork">buildcamp.io</a></li>
+<li>Wotai，〈Claude scheduled tasks〉，2026-10（第三方）。<a href="https://wotai.co/blog/claude-scheduled-tasks">wotai.co</a></li>
+<li>Unite.AI，〈xAI Launches Grok Bot〉，2026-08（第三方）。<a href="https://www.unite.ai/xai-launches-grok-bot-always-on-ai-teammates-with-their-own-cloud-computers/">unite.ai</a></li>
+<li>AIToolsReview，〈Grok Bot: What Are xAI's Always-On Agents?〉，2026-11（第三方，引述 xAI 發表文）。<a href="https://aitoolsreview.co.uk/insights/grok-bot-agent-launch">aitoolsreview.co.uk</a></li>
+<li>Wikipedia，〈Muse (AI agent)〉（第三方）。<a href="https://en.wikipedia.org/wiki/Muse_(AI_agent)">en.wikipedia.org</a></li>
+<li>Built In，〈Meta's Muse Spark AI Model〉，2026-04（第三方）。<a href="https://builtin.com/articles/meta-muse-spark-ai-model">builtin.com</a></li>
+<li>AI TL;DR，〈Meta AI can now act〉，2026-07（第三方）。<a href="https://ai-tldr.dev/releases/meta-ai-agentic-muse-spark-jul24/">ai-tldr.dev</a></li>
+<li>ClickUp Help，〈Intro to ClickUp 4.0〉。<a href="https://help.clickup.com/hc/en-us/articles/31142544849815-ClickUp-4-0-changelog">help.clickup.com</a></li>
+<li>ClickUp Help，〈What are Super Agents?〉。<a href="https://help.clickup.com/hc/en-us/articles/31010910371991-What-are-Super-Agents">help.clickup.com</a></li>
+<li>ClickUp Help，〈AI Cards〉。<a href="https://help.clickup.com/hc/en-us/articles/30554022309655-AI-Cards">help.clickup.com</a></li>
+<li>ClickUp Help，〈Automate StandUps with Brain AI〉。<a href="https://help.clickup.com/hc/en-us/articles/20011540694551-Automate-StandUps-with-Brain-AI">help.clickup.com</a></li>
+</ol>
+</section>
+</div>
+</section>

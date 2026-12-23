@@ -1,0 +1,10 @@
+html,body{margin:0}
+body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171C}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:16px;height:56px;padding:0 20px;background:#14171C;color:#fff;border-bottom:1px solid #000;overflow-x:auto}
+.top b{white-space:nowrap;font-size:15px}
+.top nav{display:flex;gap:4px}
+.top nav a{display:flex;flex-direction:column;justify-content:center;white-space:nowrap;color:#C9CED8;text-decoration:none;font-size:13px;padding:4px 10px;border-radius:8px;line-height:1.25}
+.top nav a span{font-size:10.5px;color:#9AA1AD}
+.top nav a:hover,.top nav a.on{background:#2B303A;color:#fff}
+.screen{display:none}.screen.on{display:block}
+.note{font-size:12px;color:#9AA1AD;white-space:nowrap;margin-left:auto}

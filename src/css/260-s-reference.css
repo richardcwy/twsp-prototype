@@ -1,0 +1,10 @@
+#s-reference{margin:0;background:#F5F6F8}
+#s-reference a{color:#2A4FD7;text-decoration:none}
+#s-reference a:hover{color:#1D3BA8}
+#s-reference .pill{font:inherit;font-size:13px;height:36px;padding:0 14px;border-radius:999px;border:1px solid #D5D9E0;cursor:pointer}
+#s-reference .ci{display:block;width:100%;text-align:left;font:inherit;border:1px solid #E3E6EB;border-radius:12px;padding:12px 14px;cursor:pointer;color:#14171C}
+#s-reference .mt{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-reference .mt th,#s-reference .mt td{padding:11px 12px;border-bottom:1px solid #EEF0F3;text-align:left}
+#s-reference .mt thead th{background:#F7F8FA;font-size:13px;color:#3F4654}
+#s-reference .mt tbody tr:last-child>*{border-bottom:0}
+#s-reference .mt button{font:inherit;background:none;border:0;padding:0;color:#2A4FD7;cursor:pointer;text-align:left}

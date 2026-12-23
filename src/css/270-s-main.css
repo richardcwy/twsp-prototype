@@ -1,0 +1,28 @@
+#s-main{margin:0;background:#F5F6F8}
+#s-main a{color:#2A4FD7;text-decoration:none}
+#s-main a:hover{color:#1D3BA8}
+#s-main .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-main .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-main .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-main .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-main .meta{font-size:13px;color:#5B6270}
+#s-main .w{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;min-width:0}
+#s-main .wh{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+#s-main .wh h2{margin:0;font-size:16px}
+#s-main .prov{font-size:12px;color:#5B6270;margin-top:3px}
+#s-main .tier{display:inline-block;font-size:11px;font-weight:600;border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+#s-main .t1{background:#EEF2FF;color:#2A4FD7}
+#s-main .t2{background:#E8F5EC;color:#15803D}
+#s-main .wm{width:32px;height:32px;border-radius:8px;border:1px solid #E3E6EB;background:#fff;color:#5B6270;font:inherit;font-size:16px;line-height:1;cursor:pointer;flex:0 0 32px}
+#s-main .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 0;border-top:1px solid #EEF0F3}
+#s-main .row:first-child{border-top:0}
+#s-main .rt{font-weight:600;font-size:14px;margin-top:4px}
+#s-main .rs{font-size:13px;color:#5B6270;margin-top:2px}
+#s-main .wf{margin-top:auto;padding-top:12px;font-size:13px}
+#s-main .sb{font:inherit;font-size:13px;border-radius:8px;padding:0 12px;height:34px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C;display:inline-flex;align-items:center}
+#s-main .sb.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-main .tag{font-size:12px;border-radius:6px;padding:2px 8px;font-weight:500}
+#s-main .warn{color:#B45309;background:#FEF3E2}
+#s-main .ok{color:#15803D;background:#E8F5EC}
+#s-main .info{color:#2A4FD7;background:#EEF2FF}
+#s-main .mute{color:#3F4654;background:#F0F2F5}

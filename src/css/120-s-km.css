@@ -1,0 +1,8 @@
+#s-km{margin:0;background:#F5F6F8}
+#s-km a{color:#2A4FD7;text-decoration:none}
+#s-km a:hover{color:#1D3BA8}
+#s-km .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-km .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-km .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-km .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-km .meta{font-size:13px;color:#5B6270}

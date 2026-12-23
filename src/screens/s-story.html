@@ -1,0 +1,24 @@
+<section class="screen" id="s-story" aria-label="平台故事">
+<div class="wrap">
+<div class="eb">設計準則 · 討論稿 v0.1</div>
+<h1>平台故事：先放心，再依賴，然後好用</h1>
+<p class="lead">TW$P 依 Security、Robustness、Functionality 的順序來做，也用同樣的順序來介紹。這一頁說明平台的定位、一個貫穿三層的例子，以及怎麼對回 Roadmap。</p>
+<p class="say">TW$P 是公司內部服務共同的家：權限管得住、底座撐得住，所以每個團隊都敢把服務放上來。</p>
+
+<section class="card" aria-labelledby="sy-a"><h2 id="sy-a">三層的順序</h2>
+<ol class="st"><li><div class="n">1 Security</div><h3>放心</h3><p>該看到的人看得到，不該看到的人看不到。人離開，權限跟著收回。</p></li><li><div class="n">2 Robustness</div><h3>依賴</h3><p>要用的時候就在。出狀況時不丟資料，也恢復得回來。成果以可用率（Availability）衡量。</p></li><li><div class="n">3 Functionality</div><h3>好用</h3><p>聊天、文件、待辦、行事曆在同一個地方完成，不必到處切換。</p></li></ol>
+<p class="p">順序決定的是衝突時誰先，以及上線要過的門檻，不是做完一層才開始下一層。三條線同時進行。</p></section>
+
+<section class="card" aria-labelledby="sy-b"><div class="hd"><h2 id="sy-b">一個案件，走過三層</h2><span class="tag o">目標情境，尚未實現</span></div>
+<ol class="sc"><li><span class="tag n">開場</span><span>新竹三廠的設備出了問題，要製造、廠務、IT 和一家外部廠商一起處理。</span></li><li><span class="tag b">放心</span><span>值班人員開了一個<a href="#s-chat">戰情群組</a>，<b>只設定一次成員</b>，聊天、文件、檔案、待辦、行事曆就都通了。廠商只看得到和他有關的部分。</span></li><li><span class="tag o">依賴</span><span>處理到一半，一個服務中斷了幾分鐘。恢復之後，<b>漏掉的更新自己補了回來</b>。</span></li><li><span class="tag g">好用</span><span>大家只管解決問題：指派待辦、更新文件、約下一班交接。</span></li><li><span class="tag b">放心</span><span>結案後群組封存，<b>廠商的權限同時收回</b>，沒有人需要記得去關。</span></li></ol>
+<p class="p">這個情境就是<a href="#s-sharedgroup">共用群組</a>：一個群組綁定多個服務的資源，成員與角色只管一份。</p></section>
+
+<section class="card" aria-labelledby="sy-c"><h2 id="sy-c">對回 Roadmap</h2><div class="tw"><table><thead><tr><th scope="col">主線</th><th scope="col">先做什麼</th><th scope="col">用什麼證明</th></tr></thead><tbody><tr><th scope="row">Security</th><td>補足 IAM／GAM 的能力，第一個情境是共用群組與它綁定的資源</td><td>加入一次，各服務都生效；離開後，各服務都收回</td></tr><tr><th scope="row">Robustness</th><td>底座的扎實能力：公司 IM 與 NATS 事件，由另一組專家負責</td><td>達到可用率目標；中斷後補得回來，而且演練過</td></tr><tr><th scope="row">Functionality</th><td>首批服務：公告、行事曆，以及包裝既有的待辦與文件</td><td>上線前先過兩道門：權限走平台、穩定度達標</td></tr></tbody></table></div><p class="p">時程見<a href="#s-roadmap">桌面與 Web 路線</a>。Robustness 目前還沒有列在路線圖上，待補。</p></section>
+
+<div class="two">
+<section class="card" aria-labelledby="sy-d"><h2 id="sy-d">對不同的人，從不同的地方講起</h2><div class="tw"><table style="min-width:0"><thead><tr><th scope="col">對象</th><th scope="col">開頭第一句</th></tr></thead><tbody><tr><th scope="row">主管</th><td>先把誰能碰什麼管好，因為之後每個服務都建在這上面。</td></tr><tr><th scope="row">IT 團隊</th><td>權限、稽核、通知都做好了，你只要做自己的業務。</td></tr><tr><th scope="row">一般同仁</th><td>開一個群組，要用的東西就都在裡面。</td></tr></tbody></table></div></section>
+<section class="card" aria-labelledby="sy-e"><h2 id="sy-e">待決定</h2><ol><li>一句話定位與「放心、依賴、好用」要不要採用？</li><li>第一次要講給誰聽？</li><li>離職、轉調、外部協力到期的權限回收，要不要提前到共用群組上線時？</li><li>Robustness 主線的目標與時程。</li></ol></section>
+</div>
+<p class="note">完整討論見<a href="https://github.com/richardcwy/TWSP/blob/main/docs/%E5%B9%B3%E5%8F%B0%E6%95%85%E4%BA%8B%20%E5%AE%9A%E4%BD%8D%E8%88%87%E6%95%98%E4%BA%8B.md" target="_blank" rel="noopener">〈平台故事：TW$P 的定位與敘事〉↗</a>。畫面中的公司與案件皆為示意。</p>
+</div>
+</section>

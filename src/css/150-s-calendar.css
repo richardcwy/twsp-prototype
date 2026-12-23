@@ -1,0 +1,17 @@
+#s-calendar{margin:0;background:#F5F6F8}
+#s-calendar a{color:#2A4FD7;text-decoration:none}
+#s-calendar a:hover{color:#1D3BA8}
+#s-calendar .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-calendar .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-calendar .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-calendar .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-calendar .meta{font-size:13px;color:#5B6270}
+#s-calendar .cb{font:inherit;background:none;border:0;padding:0;color:inherit;text-align:left;cursor:pointer}
+#s-calendar .cal-b{font:inherit;font-size:14px;height:40px;border-radius:8px;border:1px solid #D5D9E0;background:#fff;color:#14171C;padding:0 14px;cursor:pointer}
+#s-calendar .cal-b:hover{background:#F7F8FA}
+#s-calendar .cal-i{font:inherit;font-size:14px;height:40px;box-sizing:border-box;border:1px solid #D5D9E0;border-radius:8px;padding:0 12px;background:#fff;color:#14171C;width:100%}
+#s-calendar .cal-r{display:flex;align-items:center;gap:8px;min-height:32px;font-size:14px;cursor:pointer}
+#s-calendar .cal-r input{width:16px;height:16px;margin:0;flex:none}
+#s-calendar .cal-e{font:inherit;display:block;box-sizing:border-box;text-align:left;cursor:pointer;overflow:hidden;border-radius:6px;padding:3px 6px;font-size:12px;line-height:1.35}
+#s-calendar .cal-e:hover{filter:brightness(.97)}
+#s-calendar button:focus-visible,#s-calendar input:focus-visible,#s-calendar select:focus-visible{outline:2px solid #2A4FD7;outline-offset:1px}

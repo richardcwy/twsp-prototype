@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TW$P 平台介面設計方案</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@@include css/010-base.css@@
+@@include css/020-s-fo.css@@
+@@include css/030-s-itconsole.css@@
+@@include css/040-topnav.css@@
+@@include css/050-s-topics.css@@
+@@include css/060-meta.css@@
+
+@@include css/070-s-drive.css@@
+@@include css/080-s-agent.css@@
+@@include css/090-s-approval.css@@
+@@include css/100-s-task.css@@
+@@include css/110-s-chat.css@@
+@@include css/120-s-km.css@@
+@@include css/130-s-drive.css@@
+@@include css/140-s-announce.css@@
+@@include css/150-s-calendar.css@@
+@@include css/160-s-catalog.css@@
+@@include css/170-s-servicedetail.css@@
+@@include css/180-s-rd.css@@
+@@include css/190-s-hr.css@@
+@@include css/200-s-channel.css@@
+@@include css/210-s-sharedgroup.css@@
+@@include css/220-s-story.css@@
+@@include css/230-s-onboarding.css@@
+@@include css/240-s-orgchannel.css@@
+@@include css/250-s-navrules.css@@
+@@include css/260-s-reference.css@@
+@@include css/270-s-main.css@@
+@@include css/280-s-widgets.css@@@@include css/290-topnav.css@@
+
+@@include css/300-notes.css@@
+
+@@include css/310-shell.css@@
+@@include css/320-s-agentref.css@@
+
+@@include css/330-shell.css@@
+@@include css/340-s-uiref.css@@
+@@include css/350-s-support.css@@
+@@include css/360-s-desk.css@@
+@@include css/370-shell.css@@
+</style>
+</head>
+<body>
+@@include shell/topnav.html@@
+<!-- ===== 共用框架：平台 header。全站只有這一份：搜尋、通知、個人選單 ===== -->
+@@include shell/header.html@@
+<!-- ===== 共用框架：左側主選單。全站只有這一份，不要再放進各個 section ===== -->
+@@include shell/rail.html@@
+@@include screens/s-main.html@@
+@@include screens/s-agent.html@@
+@@include screens/s-approval.html@@
+@@include screens/s-task.html@@
+@@include screens/s-chat.html@@
+@@include screens/s-km.html@@
+@@include screens/s-drive.html@@
+@@include screens/s-announce.html@@
+@@include screens/s-calendar.html@@
+@@include screens/s-widgets.html@@
+@@include screens/s-catalog.html@@
+@@include screens/s-servicedetail.html@@
+@@include screens/s-fo.html@@
+@@include screens/s-rd.html@@
+@@include screens/s-hr.html@@
+@@include screens/s-itconsole.html@@
+@@include screens/s-channel.html@@
+@@include screens/s-orgchannel.html@@
+@@include screens/s-sharedgroup.html@@
+@@include screens/s-devtiers.html@@
+@@include screens/s-story.html@@
+
+@@include screens/s-philosophy.html@@
+@@include screens/s-navrules.html@@
+@@include screens/s-devcredit.html@@
+@@include screens/s-onboarding.html@@
+@@include screens/s-roadmap.html@@
+@@include screens/s-desk.html@@
+@@include screens/s-support.html@@
+<script>
+@@include js/support-entry.js@@
+</script>
+@@include screens/s-agentref.html@@
+@@include screens/s-reference.html@@
+<script>
+@@include js/agentref.js@@
+</script>
+@@include screens/s-uiref.html@@
+<script>
+@@include js/uiref.js@@
+</script>
+@@include screens/s-topics.html@@
+@@include screens/s-changelog.html@@
+<script type="text/x-tpl" id="cal-tpl">
+@@include js/cal-tpl.html@@
+</script>
+<script>
+@@include js/calendar.js@@
+</script>
+<script>
+@@include js/meta.js@@
+
+</script>
+<script>
+@@include js/router.js@@
+</script>
+<div id="twsp-more" role="dialog" aria-label="更多服務" hidden></div>
+<script>
+@@include js/rail.js@@
+</script>
+<script>
+@@include js/desk.js@@
+</script>
+<script>
+@@include js/chat.js@@
+</script>
+<script>
+@@include js/header.js@@
+</script>
+<script>
+@@include js/topnav.js@@
+</script>
+<script>
+@@include js/notes.js@@
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+#s-rd{margin:0;background:#F5F6F8}
+#s-rd a{color:#2A4FD7;text-decoration:none}
+#s-rd a:hover{color:#1D3BA8}
+#s-rd .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:20px}
+#s-rd .li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid #EEF0F3;font-size:14px;flex-wrap:wrap}
+#s-rd .mono{font-family:'JetBrains Mono',monospace;font-size:13px}
+#s-rd .chip{display:inline-block;font-size:12px;font-weight:500;line-height:18px;padding:3px 8px;border-radius:6px;white-space:nowrap}

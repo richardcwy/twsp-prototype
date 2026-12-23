@@ -1,0 +1,61 @@
+<section class="screen" id="s-itconsole" aria-label="服務上架主控台">
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; min-height: calc(100vh - 113px)">
+<header style="background: #fff; border-bottom: 1px solid #E3E6EB; padding: 14px 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px">
+<div style="display: flex; gap: 12px; align-items: center"><div style="font-weight: 600">開發者主控台</div><span style="font-size: 13px; color: #5B6270">供應鏈系統組</span></div>
+<nav aria-label="主控台選單" style="display: flex; gap: 20px; font-size: 14px"><a href="#" style="color: #14171C; font-weight: 600">我的服務</a><a href="#" style="color: #5B6270">共用能力</a><a href="#" style="color: #5B6270">文件</a><a href="#" style="color: #5B6270">審查佇列</a></nav>
+</header>
+<main style="padding: 24px 32px 48px; max-width: 1360px; box-sizing: border-box">
+<div style="font-size: 13px; color: #5B6270">我的服務 › 供應商評鑑</div>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-top: 6px">
+<div><h1 style="margin: 0; font-size: 26px">供應商評鑑</h1><p style="margin: 6px 0 0; font-size: 14px; color: #5B6270">目前 L1 已登錄 · 申請升級到 L2 已整合，之後才能正式開放給全公司</p></div>
+<button style="font: inherit; font-size: 14px; height: 44px; padding: 0 18px; border-radius: 8px; border: 0; background: #2A4FD7; color: #fff">送出資安審查</button>
+</div>
+
+<div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<nav aria-label="上架步驟" style="flex: 1 1 220px; max-width: 240px; display: flex; flex-direction: column; gap: 4px">
+<a class="step" href="#"><span style="color: #15803D">✓</span>基本資料與負責人</a>
+<a class="step" href="#"><span style="color: #15803D">✓</span>主要客群與資料分級</a>
+<a class="step" href="#" aria-current="step" style="background: #EEF2FF; color: #14171C; font-weight: 600"><span style="color: #2A4FD7">●</span>權限與資料範圍</a>
+<a class="step" href="#"><span style="color: #5B6270">○</span>介面文件與事件</a>
+<a class="step" href="#"><span style="color: #5B6270">○</span>自動檢查</a>
+<a class="step" href="#"><span style="color: #5B6270">○</span>資安審查</a>
+</nav>
+
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section class="card" aria-labelledby="it-scope">
+<h2 id="it-scope" style="margin: 0; font-size: 17px">權限與資料範圍</h2>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5B6270; line-height: 1.6">每一項都要寫用途。使用者在同意畫面上看到的，就是你在這裡寫的用途。</p>
+<div style="margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<label style="font-size: 13px; color: #5B6270">可用範圍（誰看得到這個服務）<select style="display: block; width: 100%; margin-top: 6px; height: 44px; font: inherit; font-size: 14px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 0 10px; background: #fff; color: #14171C"><option>採購處、各廠採購課</option></select></label>
+<label style="font-size: 13px; color: #5B6270">資料範圍（能讀取哪些人的資料）<select style="display: block; width: 100%; margin-top: 6px; height: 44px; font: inherit; font-size: 14px; border: 1px solid #D5D9E0; border-radius: 8px; padding: 0 10px; background: #fff; color: #14171C"><option>只有可用範圍內的人</option></select></label>
+</div>
+<div style="margin-top: 18px; font-size: 13px; font-weight: 600; color: #3F4654">申請的權限</div>
+<div class="ck"><span class="mono" style="flex: 0 0 200px; color: #2A4FD7">user.profile:read</span><div style="flex: 1; min-width: 0">代表使用者 · 讀取評鑑人的姓名與部門 <span style="color: #5B6270">· 使用者同意即可</span></div></div>
+<div class="ck"><span class="mono" style="flex: 0 0 200px; color: #2A4FD7">todo:write</span><div style="flex: 1; min-width: 0">代表使用者 · 把評鑑任務放進統一待辦 <span style="color: #5B6270">· 使用者同意即可</span></div></div>
+<div class="ck"><span class="mono" style="flex: 0 0 200px; color: #2A4FD7">erp.vendor:read</span><div style="flex: 1; min-width: 0">服務自己的身分 · 每晚同步供應商主檔 <span style="color: #B45309">· 需要資安處核准</span></div></div>
+<button style="margin-top: 8px; font: inherit; font-size: 14px; height: 40px; padding: 0 14px; border-radius: 8px; border: 1px dashed #C4C9D2; background: #fff; color: #3F4654">＋ 新增權限</button>
+</section>
+
+<section class="card" aria-labelledby="it-check">
+<h2 id="it-check" style="margin: 0; font-size: 17px">L2 自動檢查</h2>
+<div class="ck"><span style="color: #15803D; flex: 0 0 18px">✓</span><div>登入走公司單一登入，沒有自建帳號密碼</div></div>
+<div class="ck"><span style="color: #15803D; flex: 0 0 18px">✓</span><div>所有寫入動作都送到稽核紀錄</div></div>
+<div class="ck"><span style="color: #15803D; flex: 0 0 18px">✓</span><div>通知走平台通知中心，沒有直接寄信</div></div>
+<div class="ck"><span style="color: #C2410C; flex: 0 0 18px">✕</span><div><b>沒有訂閱人員異動事件。</b>評鑑人離職或調職時，待辦不會自動移交。<a href="#" style="margin-left: 6px">看範例程式</a></div></div>
+<div class="ck"><span style="color: #5B6270; flex: 0 0 18px">○</span><div>介面文件尚未上傳（OpenAPI 或 MCP 工具定義）</div></div>
+</section>
+</div>
+
+<aside class="card" style="flex: 1 1 260px; min-width: 0" aria-labelledby="it-level">
+<h2 id="it-level" style="margin: 0; font-size: 16px">上架等級</h2>
+<div style="margin-top: 14px; display: flex; flex-direction: column; gap: 12px; font-size: 14px">
+<div style="display: flex; justify-content: space-between"><span>L1 已登錄</span><span style="color: #15803D">完成</span></div>
+<div><div style="display: flex; justify-content: space-between"><span style="font-weight: 600">L2 已整合</span><span>3 / 6</span></div><div style="height: 8px; border-radius: 4px; background: #EEF0F3; margin-top: 8px"><div style="width: 50%; height: 8px; border-radius: 4px; background: #2A4FD7"></div></div></div>
+<div style="display: flex; justify-content: space-between; color: #5B6270"><span>L3 已認證</span><span>未開始</span></div>
+</div>
+<div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid #EEF0F3; font-size: 13px; color: #3F4654; line-height: 1.65">用平台範本建立的服務，登入、稽核、通知與異動事件都已接好，通常只剩介面文件要補。</div>
+</aside>
+</div>
+</main>
+</div>
+</section>

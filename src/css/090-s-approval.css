@@ -1,0 +1,10 @@
+#s-approval{margin:0;background:#F5F6F8}
+#s-approval a{color:#2A4FD7;text-decoration:none}
+#s-approval a:hover{color:#1D3BA8}
+#s-approval .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-approval .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 18px;height:44px;cursor:pointer}
+#s-approval .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;border:1px solid #E3E6EB;border-radius:10px}
+#s-approval .t th,#s-approval .t td{padding:10px 12px;border-bottom:1px solid #EEF0F3;text-align:left}
+#s-approval .t tbody tr:last-child td,#s-approval .t tbody tr:last-child th{border-bottom:0}
+#s-approval .t thead th{background:#F7F8FA;font-weight:600;font-size:13px;color:#3F4654}
+#s-approval .t tfoot td{border-top:1px solid #E3E6EB;border-bottom:0;font-weight:600}

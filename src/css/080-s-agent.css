@@ -1,0 +1,26 @@
+#s-agent{margin:0;background:#F5F6F8}
+#s-agent a{color:#2A4FD7;text-decoration:none}
+#s-agent a:hover{color:#1D3BA8}
+#s-agent .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px}
+#s-agent .btn{font:inherit;font-size:14px;border-radius:8px;padding:0 16px;height:40px;cursor:pointer;border:1px solid #D5D9E0;background:#fff;color:#14171C}
+#s-agent .btn.p{background:#2A4FD7;border-color:#2A4FD7;color:#fff}
+#s-agent .chip{display:inline-block;font-size:12px;font-weight:500;border-radius:6px;padding:2px 8px;background:#F0F2F5;color:#3F4654;white-space:nowrap}
+#s-agent .meta{font-size:13px;color:#5B6270}
+#s-agent .sh{font-size:13px;font-weight:600;color:#3F4654;padding:4px 6px 8px}
+#s-agent .ag{display:flex;gap:10px;align-items:center;padding:10px;border-radius:10px;color:#14171C}
+#s-agent .av{flex:0 0 36px;width:36px;height:36px;border-radius:10px;background:#F3EEFE;color:#6D3FD4;display:flex;align-items:center;justify-content:center;font-weight:700}
+#s-agent .sc{display:inline-block;font-size:11px;font-weight:500;border-radius:5px;padding:1px 6px;margin-top:3px}
+#s-agent .sc.r{background:#E8F5EC;color:#166534}
+#s-agent .sc.w{background:#FEF3E2;color:#9A3412}
+#s-agent .hi{display:block;padding:8px 10px;border-radius:8px;color:#14171C;font-size:13px;line-height:1.5}
+#s-agent .hi:hover{background:#F5F6F8}
+#s-agent .st{display:flex;gap:10px;align-items:flex-start;padding:8px 0;font-size:14px;line-height:1.55}
+#s-agent .dot{flex:0 0 20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;margin-top:1px}
+#s-agent .ib{display:block;padding:10px 12px;border:1px solid #E3E6EB;border-radius:10px;color:#14171C;font-size:13px;line-height:1.55}
+#s-agent .ib:hover{border-color:#B9C4F2}
+#s-agent .sg{font:inherit;font-size:13px;height:auto;padding:8px 12px;border-radius:999px;border:1px solid #DCE3FB;background:#F5F7FF;color:#1D3BA8;cursor:pointer;line-height:1.4;text-align:left}
+#s-agent .rt{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;background:#fff;border:1px solid #E3E6EB;border-radius:12px;overflow:clip}
+#s-agent .rt th,#s-agent .rt td{padding:11px 14px;border-bottom:1px solid #EEF0F3;text-align:left;vertical-align:top;line-height:1.55}
+#s-agent .rt thead th{background:#F7F8FA;font-size:13px;color:#3F4654}
+#s-agent .rt tbody tr:last-child>*{border-bottom:0}
+@media (max-width:720px){#s-agent main aside{max-width:none!important}#s-agent main section[aria-label="與 TW$P 助理的對話"]{order:-1}}
