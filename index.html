@@ -420,6 +420,42 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-sharedgroup ol{margin:12px 0;padding-left:22px;font-size:14px;line-height:1.8}
 #s-sharedgroup .note{margin:24px 0 0;font-size:12px;color:#5B6270;line-height:1.6}
 @media (max-width:760px){#s-sharedgroup .wrap{padding:24px 16px 72px}#s-sharedgroup .cts{grid-template-columns:repeat(2,minmax(0,1fr))}#s-sharedgroup .two{grid-template-columns:minmax(0,1fr);gap:0}#s-sharedgroup .card{padding:18px 16px}}
+#s-story{margin:0;background:#F5F6F8}
+#s-story .wrap{font-family:Inter,'Noto Sans TC',sans-serif;color:#14171C;max-width:1280px;margin:0 auto;padding:32px 32px 72px;box-sizing:border-box}
+#s-story a{color:#2A4FD7;text-decoration:none}
+#s-story a:hover{color:#1D3BA8}
+#s-story .eb{font-size:13px;color:#2A4FD7;font-weight:600}
+#s-story h1{margin:8px 0 0;font-size:28px}
+#s-story h2{margin:0;font-size:18px}
+#s-story .lead{margin:10px 0 0;font-size:15px;line-height:1.7;color:#3F4654;max-width:820px}
+#s-story .p{margin:8px 0 0;font-size:14px;line-height:1.6;color:#5B6270}
+#s-story .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:22px;margin-top:20px;min-width:0;box-sizing:border-box}
+#s-story .hd{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+#s-story .tag{font-size:12px;border-radius:6px;padding:2px 8px}
+#s-story .tag.b{background:#EEF2FF;color:#2A4FD7}
+#s-story .tag.o{background:#FEF3E2;color:#B45309}
+#s-story .tw{margin-top:14px;overflow-x:auto}
+#s-story table{width:100%;min-width:640px;border-collapse:collapse;font-size:14px;line-height:1.6}
+#s-story th,#s-story td{text-align:left;padding:10px 12px;border-bottom:1px solid #EEF0F3;vertical-align:top}
+#s-story thead th{background:#F7F8FA;color:#3F4654;font-weight:600;border-bottom:1px solid #E3E6EB}
+#s-story tbody th{font-weight:600;white-space:nowrap}
+#s-story .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#s-story .card>a{font-size:14px}
+#s-story ol{margin:12px 0;padding-left:22px;font-size:14px;line-height:1.8}
+#s-story .note{margin:24px 0 0;font-size:12px;color:#5B6270;line-height:1.6}
+#s-story .say{margin:18px 0 0;background:#2A4FD7;color:#fff;border-radius:12px;padding:22px 24px;font-size:20px;font-weight:700;line-height:1.6}
+#s-story .st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0 0;padding:0;list-style:none}
+#s-story .st li{background:#F5F7FF;border:1px solid #DCE3FB;border-radius:10px;padding:18px}
+#s-story .st .n{font-size:13px;color:#2A4FD7;font-weight:600}
+#s-story .st h3{margin:4px 0 0;font-size:22px}
+#s-story .st p{margin:8px 0 0;font-size:14px;line-height:1.7;color:#3F4654}
+#s-story .sc{margin:16px 0 0;padding:0;list-style:none}
+#s-story .sc li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid #EEF0F3;font-size:15px;line-height:1.7}
+#s-story .sc li:first-child{border-top:0}
+#s-story .sc .tag{justify-self:start;align-self:start;margin-top:2px}
+#s-story .tag.g{background:#E8F5EC;color:#15803D}
+#s-story .tag.n{background:#F0F2F5;color:#3F4654}
+@media (max-width:760px){#s-story .wrap{padding:24px 16px 72px}#s-story .st{grid-template-columns:minmax(0,1fr)}#s-story .two{grid-template-columns:minmax(0,1fr);gap:0}#s-story .card{padding:18px 16px}#s-story .sc li{grid-template-columns:minmax(0,1fr);gap:6px}}
 #s-onboarding{margin:0;background:#F5F6F8}
 #s-onboarding .wrap{font-family:Inter,'Noto Sans TC',sans-serif;color:#14171C;max-width:1600px;margin:0 auto;padding:32px 32px 72px;box-sizing:border-box}
 #s-onboarding a{color:#2A4FD7;text-decoration:none}
@@ -881,7 +917,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </style>
 </head>
 <body>
-<header class="top"><b>W$ 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-desk"><span>更多服務</span>Support</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>共用群組</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-onboarding"><span>Roadmap</span>上架路徑與首批服務</a><a href="#s-roadmap"><span>Roadmap</span>桌面與 Web 路線</a><a href="#s-sharedgroup"><span>設計說明</span>共用服務與群組</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-philosophy"><span>設計說明</span>Platform Philosophy</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-support"><span>設計說明</span>Support 入口方案</a><a href="#s-agentref"><span>設計說明</span>AI Agent 參考對照</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-uiref"><span>設計說明</span>競品介面對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<header class="top"><b>W$ 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-desk"><span>更多服務</span>Support</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>共用群組</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-story"><span>設計準則</span>平台故事</a><a href="#s-philosophy"><span>設計準則</span>Platform Philosophy</a><a href="#s-onboarding"><span>Roadmap</span>上架路徑與首批服務</a><a href="#s-roadmap"><span>Roadmap</span>桌面與 Web 路線</a><a href="#s-sharedgroup"><span>設計說明</span>共用服務與群組</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-support"><span>設計說明</span>Support 入口方案</a><a href="#s-agentref"><span>設計說明</span>AI Agent 參考對照</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-uiref"><span>設計說明</span>競品介面對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
 <!-- ===== 共用框架：平台 header。全站只有這一份：搜尋、通知、個人選單 ===== -->
 <header id="twsp-head" aria-label="平台 header">
 <label class="hs"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="twsp-q" type="text" aria-label="搜尋或提問" placeholder="搜尋服務、文件、同事，或直接問 TW$P 助理"><kbd>Ctrl K</kbd></label>
@@ -2237,9 +2273,34 @@ body.nt-picking .screen.on{cursor:crosshair}
 </div>
 </div>
 </section>
+<section class="screen" id="s-story" aria-label="平台故事">
+<div class="wrap">
+<div class="eb">設計準則 · 討論稿 v0.1</div>
+<h1>平台故事：先放心，再依賴，然後好用</h1>
+<p class="lead">TW$P 依 Security、Robustness、Functionality 的順序來做，也用同樣的順序來介紹。這一頁說明平台的定位、一個貫穿三層的例子，以及怎麼對回 Roadmap。</p>
+<p class="say">TW$P 是公司內部服務共同的家：權限管得住、底座撐得住，所以每個團隊都敢把服務放上來。</p>
+
+<section class="card" aria-labelledby="sy-a"><h2 id="sy-a">三層的順序</h2>
+<ol class="st"><li><div class="n">1 Security</div><h3>放心</h3><p>該看到的人看得到，不該看到的人看不到。人離開，權限跟著收回。</p></li><li><div class="n">2 Robustness</div><h3>依賴</h3><p>要用的時候就在。出狀況時不丟資料，也恢復得回來。成果以可用率（Availability）衡量。</p></li><li><div class="n">3 Functionality</div><h3>好用</h3><p>聊天、文件、待辦、行事曆在同一個地方完成，不必到處切換。</p></li></ol>
+<p class="p">順序決定的是衝突時誰先，以及上線要過的門檻，不是做完一層才開始下一層。三條線同時進行。</p></section>
+
+<section class="card" aria-labelledby="sy-b"><div class="hd"><h2 id="sy-b">一個案件，走過三層</h2><span class="tag o">目標情境，尚未實現</span></div>
+<ol class="sc"><li><span class="tag n">開場</span><span>新竹三廠的設備出了問題，要製造、廠務、IT 和一家外部廠商一起處理。</span></li><li><span class="tag b">放心</span><span>值班人員開了一個<a href="#s-chat">戰情群組</a>，<b>只設定一次成員</b>，聊天、文件、檔案、待辦、行事曆就都通了。廠商只看得到和他有關的部分。</span></li><li><span class="tag o">依賴</span><span>處理到一半，一個服務中斷了幾分鐘。恢復之後，<b>漏掉的更新自己補了回來</b>。</span></li><li><span class="tag g">好用</span><span>大家只管解決問題：指派待辦、更新文件、約下一班交接。</span></li><li><span class="tag b">放心</span><span>結案後群組封存，<b>廠商的權限同時收回</b>，沒有人需要記得去關。</span></li></ol>
+<p class="p">這個情境就是<a href="#s-sharedgroup">共用群組</a>：一個群組綁定多個服務的資源，成員與角色只管一份。</p></section>
+
+<section class="card" aria-labelledby="sy-c"><h2 id="sy-c">對回 Roadmap</h2><div class="tw"><table><thead><tr><th scope="col">主線</th><th scope="col">先做什麼</th><th scope="col">用什麼證明</th></tr></thead><tbody><tr><th scope="row">Security</th><td>補足 IAM／GAM 的能力，第一個情境是共用群組與它綁定的資源</td><td>加入一次，各服務都生效；離開後，各服務都收回</td></tr><tr><th scope="row">Robustness</th><td>底座的扎實能力：公司 IM 與 NATS 事件，由另一組專家負責</td><td>達到可用率目標；中斷後補得回來，而且演練過</td></tr><tr><th scope="row">Functionality</th><td>首批服務：公告、行事曆，以及包裝既有的待辦與文件</td><td>上線前先過兩道門：權限走平台、穩定度達標</td></tr></tbody></table></div><p class="p">時程見<a href="#s-roadmap">桌面與 Web 路線</a>。Robustness 目前還沒有列在路線圖上，待補。</p></section>
+
+<div class="two">
+<section class="card" aria-labelledby="sy-d"><h2 id="sy-d">對不同的人，從不同的地方講起</h2><div class="tw"><table style="min-width:0"><thead><tr><th scope="col">對象</th><th scope="col">開頭第一句</th></tr></thead><tbody><tr><th scope="row">主管</th><td>先把誰能碰什麼管好，因為之後每個服務都建在這上面。</td></tr><tr><th scope="row">IT 團隊</th><td>權限、稽核、通知都做好了，你只要做自己的業務。</td></tr><tr><th scope="row">一般同仁</th><td>開一個群組，要用的東西就都在裡面。</td></tr></tbody></table></div></section>
+<section class="card" aria-labelledby="sy-e"><h2 id="sy-e">待決定</h2><ol><li>一句話定位與「放心、依賴、好用」要不要採用？</li><li>第一次要講給誰聽？</li><li>離職、轉調、外部協力到期的權限回收，要不要提前到共用群組上線時？</li><li>Robustness 主線的目標與時程。</li></ol></section>
+</div>
+<p class="note">完整討論見<a href="https://github.com/richardcwy/TWSP/blob/main/docs/%E5%B9%B3%E5%8F%B0%E6%95%85%E4%BA%8B%20%E5%AE%9A%E4%BD%8D%E8%88%87%E6%95%98%E4%BA%8B.md" target="_blank" rel="noopener">〈平台故事：TW$P 的定位與敘事〉↗</a>。畫面中的公司與案件皆為示意。</p>
+</div>
+</section>
+
 <section class="screen" id="s-philosophy" aria-label="TW$P Platform Philosophy">
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #14171C; max-width: 1600px; margin: 0 auto; padding: 32px 32px 48px; box-sizing: border-box">
-<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計說明</div>
+<div style="font-size: 13px; color: #2A4FD7; font-weight: 600">設計準則</div>
 <h1 style="margin: 6px 0 0; font-size: 28px; font-weight: 700">TW$P Platform Philosophy</h1>
 <p style="margin: 8px 0 16px; font-size: 15px; color: #3F4654; line-height: 1.7">平台的高層次設計準則與能力總覽；各項能力的細節展開在「能力 N」章節文件。TW$P 平台要搞定的事收斂成 14 項能力，編號固定：大項 1–14，子項如 1-3、5-3。第 1 項 IAM 涵蓋身份、組織、群組政策（GAM）、授權與治理。由下往上依賴：底座 → 開放層 → 共用服務。窄螢幕可左右捲動圖表。</p>
 <div style="overflow-x: auto; border: 1px solid #E3E6EB; border-radius: 12px; background: #F5F6F8">
@@ -3760,6 +3821,7 @@ root.addEventListener('keydown',function(e){if(e.key==='Escape'&&(app.state.pop|
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.24-4',t:'2026-12-24 00:29',topic:'story',title:'頂部導覽新增「設計準則」；新增平台故事',added:['s-story'],changed:['s-philosophy'],note:'頂部導覽新增「設計準則」選單，Platform Philosophy 從「設計說明」移到這裡，只改類別標示，內容不變。新增平台故事（討論稿）：以 Security、Robustness、Functionality 的順序說明平台定位，附一個貫穿三層的案件情境與 Roadmap 對應。'},
  {v:'2026.12.24-3',t:'2026-12-24 00:27',topic:'chat',title:'群組分頁新增「Agent」',added:[],changed:['s-chat'],note:'群組的五項管控條件都符合，擁有者才能加入 Agent；不符合時列出還差哪一項。Agent 只讀群組綁定的服務，改動資料前要確認。'},
  {v:'2026.12.24-2',t:'2026-12-24 00:16',topic:'channel',title:'「專案頻道」併入「共用群組」',added:[],changed:['s-channel','s-orgchannel','s-sharedgroup'],note:'一般專案（例如歲修）不再是獨立類型，歸到共用群組；訊息頁暫時不顯示。跨組織處理問題用戰情群組，廠務與製程問題也先用 SUP 案件編號。'},
  {v:'2026.12.24-1',t:'2026-12-24 00:10',topic:'chat',title:'專案頻道改為戰情群組，附案件流水號',added:[],changed:['s-chat'],note:'訊息頁左側的「專案頻道」改為「戰情群組」：一個案件一個跨單位群組，顯示案件流水號（沿用 Support 的 SUP 編號）與狀態；打開後列出目前值班、下一班、負責團隊與參與單位。組織頻道不變。'},
@@ -3803,6 +3865,9 @@ var LOG=[
  {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
 ];
 var TOPICS=[
+ {id:'story',name:'平台故事：定位與敘事',status:'討論稿 v0.1',sum:'平台怎麼介紹自己：先放心（Security），再依賴（Robustness），然後好用（Functionality），並對回 Roadmap。',
+  screens:[['s-story','一句話定位、三層順序、一個案件走過三層的情境、Roadmap 對應與待決定'],['s-sharedgroup','故事裡「設定一次、各服務都生效」背後的共用群組']],
+  docs:[['平台故事：TW$P 的定位與敘事','docs/平台故事 定位與敘事.md'],['TW$P Philosophy & Framework','docs/philosophy-and-framework.md']]},
  {id:'support',name:'Support 入口方案',status:'討論稿 v0.2',sum:'報案、提交反饋、查詢問題該從哪裡進去：四個入口並排比較，後面共用同一個 Support agent 與同一份案件。',
   screens:[['s-desk','實際操作：問問題、報案，再切到「負責團隊」接手與結案；資料是模擬的'],['s-support','先切換三個情境看四個選項怎麼反應，再看逐項比較、建議順序與六家對照'],['s-uiref','「找支援」情境：六家的支援入口在介面哪裡']],
   docs:[['能力 12 支援：Support 入口方案','docs/能力 12 支援 Support 入口方案.md'],['TW$P Platform Philosophy','docs/TWSP Platform Philosophy.md']]},
@@ -4272,7 +4337,7 @@ document.addEventListener('keydown',function(e){
 (function(){
 /* ===== nav groups：把頂部導覽依類別收進下拉選單 =====
    對照表：導覽連結 <span> 裡的類別 → 下拉選單名稱。沒列到的類別自成一組；DIRECT 裡的類別維持直接顯示。 */
-var MAP={'核心服務':'核心服務','Dashboard':'核心服務','更多服務':'服務目錄','FO':'客群畫面','RD':'客群畫面','HR':'客群畫面','IT':'客群畫面','頻道擁有者':'客群畫面','Roadmap':'Roadmap','設計說明':'設計說明'};
+var MAP={'核心服務':'核心服務','Dashboard':'核心服務','更多服務':'服務目錄','FO':'客群畫面','RD':'客群畫面','HR':'客群畫面','IT':'客群畫面','頻道擁有者':'客群畫面','設計準則':'設計準則','Roadmap':'Roadmap','設計說明':'設計說明'};
 var DIRECT={'導覽':1};
 var nav=document.querySelector('.top nav');if(!nav)return;
 var links=[].slice.call(nav.querySelectorAll(':scope > a'));
