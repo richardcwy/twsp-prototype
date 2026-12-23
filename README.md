@@ -20,6 +20,7 @@ python3 tools/check.py --base origin/main   # 檢查，需要 node
 | 更新紀錄、議題目錄 | `src/data/log.js`、`src/data/topics.js` |
 | 新增畫面 | 新增上面的檔案，並在 `src/index.template.html` 加一行 `@@include 路徑@@` |
 
+- `sdk/` 是 SDK v0.1 的介面、mock 與文件頁，發佈在 `/sdk/`；改完執行 `cd sdk && npm ci && npm test`，`dist/` 一起 commit。
 - CSS 依模板裡的順序合併，順序會影響畫面，不要重排。
 - 合併時 `index.html` 有衝突：先解決 `src/` 的衝突，再重新執行 `build.py`。
 - 這個 repo 是公開的，只放示意資料。

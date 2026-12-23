@@ -23,12 +23,16 @@ jobs:
         env:
           BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: python3 tools/check.py --base "${BEFORE:-HEAD^}"
+      - name: SDK 編譯與測試
+        run: |
+          cd sdk && npm ci && npm test
+          test -z "$(git status --porcelain dist)" || { echo 'sdk/dist 與 src 不一致：請執行 npm test 後一起 commit'; exit 1; }
       - name: 用 Chrome 打開每個畫面
         run: |
           pip install playwright==1.63.0
           python3 tools/smoke.py
       - name: 準備發佈檔
-        run: mkdir _site && cp index.html _site/
+        run: mkdir _site && cp index.html _site/ && git archive HEAD sdk | tar -x -C _site
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

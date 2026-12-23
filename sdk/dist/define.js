@@ -1,0 +1,40 @@
+import { TwspError } from './errors.js';
+export const SCOPES = ['iam.directory.read', 'notify.send', 'notify.high', 'calendar.items.read',
+    'calendar.items.write', 'todo.write', 'announcement.read', 'announcement.publish'];
+export const SURFACES = ['full-page', 'channel-tab', 'card', 'link-unfurl', 'widget', 'todo-item', 'calendar-item', 'ai-tool'];
+const EVENT = /^evt(\.[a-z][a-z0-9-]*){3}$/;
+function need(ok, message, hint) {
+    if (!ok)
+        throw new TwspError('invalid_argument', message, hint);
+}
+function checkScopes(scopes) {
+    for (const s of scopes)
+        need(SCOPES.includes(s), `沒有這個 scope：${s}`, `可用的 scope：${SCOPES.join('、')}`);
+}
+/** 宣告應用清單。寫錯時當場報錯，不用等到上架審查。 */
+export function defineApp(manifest) {
+    need(/^[a-z][a-z0-9-]*$/.test(manifest.app), `服務代號格式不對：${manifest.app}`, '用小寫英數與連字號，例如 shutdown-notice');
+    need(manifest.owner?.trim(), '缺少負責團隊', '填 owner，寫團隊名稱，不要寫個人');
+    need(manifest.support?.trim(), '缺少支援窗口', '填 support，寫使用者出問題時找誰');
+    checkScopes(manifest.scopes);
+    for (const s of manifest.surfaces)
+        need(SURFACES.includes(s), `沒有這個介面位置：${s}`, `可用的位置：${SURFACES.join('、')}`);
+    for (const t of [...(manifest.events?.publishes ?? []), ...(manifest.events?.subscribes ?? [])])
+        need(EVENT.test(t), `事件名稱格式不對：${t}`, '格式是 evt.<領域>.<物件>.<動作過去式>，例如 evt.announce.post.published');
+    return Object.freeze({ ...manifest });
+}
+/** 宣告一個動作。登記後同時成為 API、SDK 方法、自動化步驟與 AI 工具。 */
+export function defineAction(action) {
+    need(/^[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*$/.test(action.id), `動作代號格式不對：${action.id}`, '格式是 <領域>.<動詞>，例如 todo.create');
+    need(action.description?.trim(), `動作 ${action.id} 缺少說明`, '填 description；AI 靠這段決定什麼時候用它');
+    for (const k of action.input.required ?? [])
+        need(action.input.properties[k], `必填欄位沒有定義：${k}`, `在 input.properties 加上 ${k}`);
+    checkScopes(action.scopes);
+    return Object.freeze({ ...action });
+}
+/** 宣告一個 widget。服務只回傳標準形狀的資料，外框由平台畫。 */
+export function defineWidget(widget) {
+    need(widget.sizes.length > 0, `widget ${widget.id} 沒有尺寸`, "至少填一種，例如 sizes: ['M']");
+    checkScopes(widget.scopes);
+    return Object.freeze({ ...widget });
+}

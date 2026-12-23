@@ -1,0 +1,51 @@
+# TW$P SDK v0.1
+
+> TW$P 內部服務的共用 SDK。v0.1 是介面草案與記憶體 mock，不連真實系統，也沒有發佈到任何套件庫。
+> 這是內部套件，不在模型的訓練資料裡。不要猜方法名稱；型別以 dist/types.d.ts 為準。
+
+## 入口
+
+- `@twsp/sdk`：defineApp、defineAction、defineWidget、TwspError 與全部型別
+- `@twsp/sdk/mock`：createMock，現在就能執行
+- `@twsp/sdk/server`：createTwsp，v0.1 呼叫會丟出 not_implemented
+- `@twsp/sdk/react`：只有型別，沒有實作
+
+## 一定要遵守
+
+1. session 只能來自 `await twsp.auth.verify(request)`，不要自己組物件。
+2. 每次讀寫前，在後端呼叫 `authz.check` 或 `authz.checkMany`；前端的 `useCan` 只決定畫面。
+3. `allowed` 是 false 就停止。`allowed` 是 true 時，也要照做 `obligations`（watermark、preview-only、auto-logout）。
+4. 清單用 `checkMany`，不要在迴圈裡呼叫 `check`。
+5. 發給部門或全員前先呼叫 `directory.previewAudience`；`notify.send` 要帶 `onBehalfOf`。
+6. 通知與動作都要給 `idempotencyKey`，同一件事重送時用同一個值。
+7. 通知標題不要放機密內容。
+8. 要用的 scope 與事件，先寫進 `defineApp`。
+9. 不要自己另寫登入、權限、通知或稽核。SDK 沒有的能力，回報給平台團隊，不要繞過。
+10. 出錯時讀 `TwspError` 的 `hint`，它會寫明怎麼改。API 直接回傳 `error.toProblem()`。
+
+## 最小範例
+
+```js
+import { defineApp } from '@twsp/sdk';
+import { createMock } from '@twsp/sdk/mock';
+
+const app = defineApp({
+  app: 'shutdown-notice',
+  title: '歲修通知',
+  owner: '新竹廠 廠務課',
+  support: '廠務服務台',
+  classification: 'department',
+  scopes: ['announcement.read'],
+  surfaces: ['full-page'],
+});
+const twsp = createMock({ app });
+const session = await twsp.auth.verify(twsp.requestAs('ruan'));
+const decision = await twsp.authz.check(session, 'read', 'announcement:1228');
+if (!decision.allowed) throw new Error(decision.message);
+```
+
+## 更多
+
+- [型別定義](dist/types.d.ts)
+- [可執行的範例](examples.js)
+- [mock 的人物與規則](src/mock.ts)

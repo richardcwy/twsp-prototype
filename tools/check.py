@@ -116,6 +116,12 @@ SECRETS = {
 for name, rx in SECRETS.items():
     if re.search(rx, html):
         bad.append(f'發現{name}')  # 不印出內容，避免留在公開的紀錄裡
+    for f in sorted((ROOT / 'sdk').rglob('*')):
+        if f.is_file() and 'node_modules' not in f.parts and re.search(rx, f.read_text('utf-8')):
+            bad.append(f'{f.relative_to(ROOT)} 發現{name}')
+for u in re.findall(r'<(?:script|link|img|iframe)[^>]*(?:src|href)="((?:https?:)?//[^"]+)"', read(ROOT / 'sdk/index.html')):
+    if not re.match(r'https://fonts\.(googleapis|gstatic)\.com', u):
+        bad.append(f'sdk/index.html 有不允許的外部資源：{u}')
 if (ROOT / 'CNAME').exists():
     bad.append('不應該有 CNAME 檔')
 
@@ -163,6 +169,9 @@ if d:
     if '--base' in sys.argv:
         rev = sys.argv[sys.argv.index('--base') + 1]
         r = subprocess.run(['git', 'show', f'{rev}:index.html'], cwd=ROOT, capture_output=True)
+        sdk = subprocess.run(['git', 'diff', '--quiet', rev, '--', 'sdk'], cwd=ROOT).returncode == 1
+        if sdk and not r.returncode and f"v:'{log[0]['v']}'" in r.stdout.decode('utf-8'):
+            bad.append('sdk/ 有變，但沒有新增更新紀錄（src/data/log.js 最前面加一筆）')
         if r.returncode:
             warn.append(f'讀不到 {rev} 的 index.html，略過前後比對')
         else:

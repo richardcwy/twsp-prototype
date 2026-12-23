@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TW$P SDK v0.1</title>
+<meta name="claude:search" content="TW$P SDK v0.1 的開發者文件與試跑頁。可以選範例、改程式、在瀏覽器裡執行 mock，並查看各模組的 TypeScript 介面、給 AI 開發工具的規則與待決定事項。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;600;700&display=swap">
+<style>
+:root{--ink:#14171C;--ink2:#3F4654;--muted:#5B6270;--line:#E3E6EB;--bg:#F5F6F8;--soft:#F0F2F5;--accent:#2A4FD7;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:116px;color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 Inter,'Noto Sans TC',sans-serif}
+a{color:var(--accent)}
+code{font:.92em var(--mono);overflow-wrap:anywhere}
+.top{position:sticky;top:0;z-index:5;background:#14171C;color:#fff}
+.bar,main{max-width:1200px;margin:0 auto;padding:0 32px}
+.bar{display:flex;align-items:center;gap:12px;min-height:52px}
+.logo{width:40px;height:40px;border-radius:10px;background:var(--accent);display:grid;place-items:center;font:700 11px Inter,sans-serif}
+.bar b{font-size:15px}.bar a{margin-left:auto;color:#C9CED8;font-size:13px;padding:12px 0}
+.sec{background:#fff;border-bottom:1px solid var(--line);overflow-x:auto}
+.sec div{max-width:1200px;margin:0 auto;padding:0 24px;display:flex}
+.sec a{flex:none;color:var(--ink2);text-decoration:none;font-size:14px;padding:10px 8px;min-height:44px}
+.sec a:hover{color:var(--accent)}
+h1{font-size:32px;line-height:1.2;margin:32px 0 8px}
+h2{font-size:22px;line-height:1.35;margin:48px 0 8px}
+h3{font-size:17px;margin:24px 0 4px}
+p{margin:0 0 12px;color:var(--ink2);max-width:46em}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;padding:16px}
+button{font:600 14px Inter,'Noto Sans TC',sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tabs button[aria-pressed=true]{background:#E9EEFC;border-color:var(--accent);color:var(--accent)}
+.go{background:var(--accent);border-color:var(--accent);color:#fff}
+.note{padding:0 16px 12px;margin:0;max-width:none}
+.run{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);border-top:1px solid var(--line)}
+textarea{display:block;width:100%;min-height:320px;border:0;padding:16px;font:13px/1.65 var(--mono);color:var(--ink);background:#fff;resize:vertical;border-radius:0 0 0 12px;tab-size:2}
+.out{border-left:1px solid var(--line);background:var(--bg);border-radius:0 0 12px 0;padding:16px;overflow-x:auto}
+.out h3{margin:0 0 6px;font-size:14px}.out h3+*{margin-bottom:20px}
+.out pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 20px}
+pre{font:13px/1.65 var(--mono);margin:0;overflow-x:auto}
+.act{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--line);flex-wrap:wrap}
+.err{color:#A8321F}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+tr:last-child td,tr:last-child th{border-bottom:0}thead th{color:var(--muted);font-weight:600;font-size:13px}
+.audit{font-size:13px}.audit td{padding:6px 10px 6px 0}.audit td:nth-child(2){white-space:nowrap}
+details{border-bottom:1px solid var(--line)}details:last-child{border:0}
+summary{cursor:pointer;padding:14px 16px;min-height:44px}
+summary code{font-weight:600}summary span{color:var(--ink2);margin-left:8px}
+.body{padding:0 16px 16px}.body pre,.code{background:var(--soft);border-radius:8px;padding:14px}
+.code{margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.chip{display:inline-block;font-size:12px;font-weight:600;line-height:22px;padding:0 8px;border-radius:6px;background:var(--soft);color:var(--ink2);margin:0!important}
+.chip.ok{background:#E5F4EC;color:#17693F}
+ol,ul{padding-left:1.4em;color:var(--ink2);max-width:46em}li{margin:4px 0}
+.foot{font-size:13px;color:var(--muted);max-width:none}
+footer{padding:24px 0 48px;color:var(--muted);font-size:13px}
+@media(max-width:800px){.bar,main{padding:0 16px}.sec div{padding:0 8px}h1{font-size:26px;margin-top:24px}.run{grid-template-columns:minmax(0,1fr)}textarea{font-size:16px;line-height:1.5;border-radius:0}.out{border-left:0;border-top:1px solid var(--line);border-radius:0}
+.act{border-top:0;border-bottom:1px solid var(--line);position:static}
+.stack thead{display:none}.stack tr{display:block;padding:10px 14px;border-bottom:1px solid var(--line)}.stack tr:last-child{border:0}.stack th,.stack td{display:block;border:0;padding:2px 0}.stack td[data-l]::before{content:attr(data-l) "：";color:var(--muted)}summary span{display:block;margin:0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar"><span class="logo" aria-hidden="true">TW$P</span><b>TW$P SDK</b><a href="https://richardcwy.github.io/twsp-prototype/">回到介面設計方案</a></div></header>
+<nav class="sec" aria-label="本頁章節"><div><a href="#try">試跑</a><a href="#modules">模組</a><a href="#install">怎麼接</a><a href="#ai">給 AI 用</a><a href="#decisions">設計決定</a><a href="#open">待決定</a><a href="#sources">出處</a></div></nav>
+<main>
+<h1>一個套件，接上 TW$P 的共用能力</h1>
+<p>登入、權限、通知、行事曆、自動化與 widget 都收在 <code>@twsp/sdk</code>。v0.1 是討論稿：介面已經寫成 TypeScript，並附一份可以執行的 mock。它不連任何真實系統，人名、部門與數字都是示意。</p>
+
+<h2 id="try">試跑</h2>
+<p>選一個情境，直接改程式再執行。程式只在你的瀏覽器裡跑，每次執行都從頭開始。</p>
+<div class="card">
+<div class="tabs" id="tabs" role="group" aria-label="情境"></div>
+<p class="note" id="hint"></p>
+<div class="run"><div><textarea id="code" aria-label="範例程式" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<div class="act"><button class="go" id="go">執行</button><button id="reset">還原範例</button></div></div>
+<div class="out" aria-live="polite"><h3>輸出</h3><pre id="out">載入中…</pre><h3>平台留下的紀錄</h3><table class="audit"><tbody id="audit"></tbody></table></div></div>
+</div>
+
+<h2 id="modules">模組</h2>
+<p>展開可以看完整介面，內容直接讀自 <a href="src/types.ts">src/types.ts</a>。時間沿用專案文件的建議排程，尚未定案。[1][2]</p>
+<div class="card" id="mods"></div>
+
+<h2 id="install">怎麼接</h2>
+<div class="card"><table class="stack"><thead><tr><th scope="col">入口</th><th scope="col">用途</th><th scope="col">v0.1 狀態</th></tr></thead><tbody>
+<tr><th scope="row"><code>@twsp/sdk</code></th><td>宣告應用、動作、widget；錯誤與全部型別</td><td><span class="chip ok">可執行</span></td></tr>
+<tr><th scope="row"><code>@twsp/sdk/mock</code></th><td>記憶體裡的 mock，介面和正式版相同</td><td><span class="chip ok">可執行</span></td></tr>
+<tr><th scope="row"><code>@twsp/sdk/server</code></th><td>正式版入口，連接平台後端</td><td><span class="chip">只有介面</span></td></tr>
+<tr><th scope="row"><code>@twsp/sdk/react</code></th><td>前端 hooks 與元件的型別</td><td><span class="chip">只有介面</span></td></tr>
+</tbody></table></div>
+<h3>在自己的電腦上試</h3>
+<p>套件沒有發佈到 npm。先取得原始碼，再從本機安裝：</p>
+<pre class="code">git clone https://github.com/richardcwy/twsp-prototype
+cd 你的專案
+npm install ../twsp-prototype/sdk</pre>
+<h3>前端會長什麼樣子</h3>
+<p>以下是介面示意，還不能執行。前端的判斷只決定畫面，後端仍要再檢查一次。</p>
+<pre class="code">const { allowed, message } = useCan('download', 'announcement:1228');
+return &lt;button disabled={!allowed} title={message}&gt;下載停電區域圖&lt;/button&gt;;</pre>
+
+<h2 id="ai">給 AI 用</h2>
+<p>這是內部套件，語言模型沒有學過，所以要把規則交給它。<a href="llms.txt">llms.txt</a> 寫了十條規則與一個最小範例；範例和上面的試跑一樣，每次更新都會自動執行，確認沒有過期。</p>
+<p>可以用這段話比較「有 SDK」與「沒有 SDK」時，AI 做同一件事的差別：</p>
+<pre class="code" id="prompt">先讀 https://richardcwy.github.io/twsp-prototype/sdk/llms.txt 與 https://richardcwy.github.io/twsp-prototype/sdk/dist/types.d.ts。
+用 TW$P SDK 的 mock 做一個「最新公告」widget：只列出目前使用者看得到的公告，附上能不能下載附件。
+寫三個測試：新竹廠員工用公司電腦、同一個人在外網用個人手機、財務部員工。
+不要自己實作登入或權限判斷；SDK 沒有的能力請列出來，不要自行補上。</pre>
+<button id="copy">複製這段話</button>
+
+<h2 id="decisions">這一版做的設計決定</h2>
+<p>都是建議，歡迎推翻。</p>
+<ol>
+<li><b>收成一個套件、四個入口。</b>先前草案分成登入、權限判斷、目錄與群組三個套件；[2] 改成一個，是為了讓人與 AI 都只有一個地方要找。內部仍分模組，可以分批交付。</li>
+<li><b>權限判斷收 session，不收 user。</b>網路與裝置會改變結果，[3] 只傳使用者就少了一半的資訊。session 只能由 <code>auth.verify()</code> 產生。</li>
+<li><b>判斷結果不只准或不准。</b>回傳原因、可以直接顯示的說明，以及浮水印、只能預覽等附帶條件。</li>
+<li><b>發給部門或全員時，必須指明是誰發的。</b>否則服務可以用自己的身分繞過發布者的管理範圍。</li>
+<li><b>錯誤都附上下一步怎麼改。</b>格式依能力 4 採用的 RFC 9457。[4]</li>
+<li><b>程式裡叫 actions，不叫 hooks。</b>避開 React Hooks，內部討論仍可稱 Hooks。[5]</li>
+</ol>
+
+<h2 id="open">待決定</h2>
+<div class="card"><table class="stack"><thead><tr><th scope="col">問題</th><th scope="col">要問誰</th><th scope="col">影響</th></tr></thead><tbody>
+<tr><td>後端先支援哪一種語言？v0.1 用 TypeScript 寫介面，不代表已選定</td><td data-l="要問誰">各服務團隊、J</td><td data-l="影響">正式版的第一個實作</td></tr>
+<tr><td>三個套件合併成一個，是否同意？</td><td data-l="要問誰">J、SP</td><td data-l="影響">版本與維護方式</td></tr>
+<tr><td>依部門發送的資料來源與即時更新</td><td data-l="要問誰">GAM 團隊</td><td data-l="影響"><code>directory</code>、<code>notify</code></td></tr>
+<tr><td>桌面 IM 能否提供系統通知接口？</td><td data-l="要問誰">IM 團隊</td><td data-l="影響"><code>notify</code></td></tr>
+<tr><td>授權結果可以快取多久？v0.1 不快取</td><td data-l="要問誰">資安單位</td><td data-l="影響"><code>authz</code></td></tr>
+<tr><td>動作的正式名稱</td><td data-l="要問誰">Richard、J</td><td data-l="影響"><code>actions</code></td></tr>
+</tbody></table></div>
+
+<h2 id="sources">附錄：註腳與出處</h2>
+<ol class="foot">
+<li>〈SDK 前後端能力：六家對照〉，<code>notes/SDK 前後端能力 五家對照.md</code>，第三、四節：後端能力的順序與時間。widget 的五種形狀與時間項目契約見〈SDK 萃取與 Widget 框架〉，<code>notes/SDK 萃取與 Widget 框架.md</code>。</li>
+<li>〈IAM SDK 各家對照與 TW$P 設計〉，<code>notes/IAM SDK 各家對照與 TWSP 設計.md</code>，第三節：三個套件、四條規則、分段交付。</li>
+<li>〈公告服務權限情境〉，<code>notes/公告服務權限情境.md</code>，第三節：情境表。mock 的授權規則與測試都依這張表。行事曆的「忙碌」規則見〈行事曆服務權限情境〉第三節。</li>
+<li>〈能力 4 開放 API〉，<code>notes/能力 4 開放 API 安全閘道與共同貢獻.md</code>；IETF，<a href="https://www.rfc-editor.org/rfc/rfc9457.html">RFC 9457</a>。</li>
+<li>〈能力 4-2 Hooks〉，<code>notes/能力 4-2 Hooks 可掛載的自動化機制.md</code>，第三、五、七節：四個出口、無限迴圈、命名。</li>
+</ol>
+<footer>v0.1 討論稿，2026-12-24。畫面中的人名與數字皆為示意。</footer>
+</main>
+<script type="module">
+import * as sdk from './dist/index.js';
+import { createMock } from './dist/mock.js';
+import { examples } from './examples.js';
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+const MODS = [
+  ['應用清單', 'defineApp', '宣告負責團隊、權限範圍、事件與出現的位置', '2027 Q1'],
+  ['登入 auth', 'twsp.auth', '驗證請求，取得使用者與情境', '2027 Q1'],
+  ['權限判斷 authz', 'twsp.authz', '這個人現在能不能做這件事', '2027 上半年'],
+  ['目錄與對象 directory', 'twsp.directory', '查人、預估對象與管理範圍', '查人 2027 上半年；依部門要等 GAM'],
+  ['通知 notify', 'twsp.notify', '說明通知誰、什麼事，是否彈窗由平台決定', '2027 Q2'],
+  ['行事曆時間項目 calendar', 'twsp.calendar', '把其他服務的時段放上行事曆，權限跟著來源', '隨行事曆服務'],
+  ['事件 events', 'twsp.events', '發布與訂閱平台事件', '2027 Q2'],
+  ['動作與自動化 actions', 'twsp.actions', '登記一次，成為 API、SDK、自動化步驟與 AI 工具', '2027 下半年試做'],
+  ['Widget', 'defineWidget', '回傳五種標準形狀，外框由平台畫', '2027 Q2'],
+];
+$('mods').innerHTML = MODS.map((m, i) => `<details data-i="${i}"><summary><code>${m[1]}</code><span>${m[2]}</span></summary><div class="body"><p>建議時間：${m[3]}</p><pre>載入中…</pre></div></details>`).join('');
+fetch('src/types.ts').then(r => r.ok ? r.text() : Promise.reject()).then(t => {
+  const parts = t.split(/^\/\/ ───────── /m).slice(1);
+  document.querySelectorAll('#mods details').forEach(d => {
+    const p = parts.find(x => x.startsWith(MODS[d.dataset.i][0]));
+    d.querySelector('pre').textContent = p ? p.slice(p.indexOf('\n')).trim() : '找不到這一段，請看 src/types.ts';
+  });
+}).catch(() => document.querySelectorAll('#mods pre').forEach(p => { p.textContent = '讀不到介面檔，請直接打開 src/types.ts'; }));
+
+const show = v => typeof v === 'string' || typeof v === 'number' ? String(v) : JSON.stringify(v, null, 2);
+let cur = examples[0], n = 0;
+function run() {
+  const id = ++n, lines = [];
+  let mock;
+  const alive = () => id === n;
+  const paint = () => {
+    if (!alive()) return;
+    $('out').innerHTML = lines.map(l => `<div${l.e ? ' class="err"' : ''}>${esc(l.t)}</div>`).join('') || '沒有輸出。用 print() 印出結果。';
+    $('audit').innerHTML = (mock?.audit ?? []).map(a => `<tr><td>${esc(a.what)}</td><td>${esc(a.who)}</td><td>${esc(a.result)}</td></tr>`).join('') || '<tr><td>沒有紀錄</td></tr>';
+  };
+  const fail = e => { lines.push({ e: 1, t: `${e.code ? e.code + '：' : ''}${e.message}${e.hint ? '\n怎麼改：' + e.hint : ''}` }); paint(); };
+  const syntax = e => { e.preventDefault(); fail({ message: '程式有語法錯誤：' + e.message }); };
+  window.__twspRun = f => f({ ...sdk, createMock: o => (mock = createMock(o)), print: (...a) => lines.push({ t: a.map(show).join('  ') }) }).then(paint, fail);
+  // 用行內 script 執行，語法錯誤才抓得到
+  const s = document.createElement('script');
+  s.textContent = `__twspRun(async ({ defineApp, defineAction, defineWidget, TwspError, createMock, print }) => {\n${$('code').value}\n})`;
+  window.addEventListener('error', syntax);
+  document.body.append(s); s.remove();
+  window.removeEventListener('error', syntax);
+}
+function pick(e) {
+  cur = e; $('code').value = e.code; $('hint').textContent = e.note;
+  document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === e.id));
+  fit(); run();
+}
+const fit = () => { $('code').style.height = 'auto'; $('code').style.height = $('code').scrollHeight + 8 + 'px'; };
+$('code').oninput = fit;
+addEventListener('resize', fit);
+$('tabs').innerHTML = examples.map(e => `<button data-id="${e.id}">${esc(e.title.split('：')[0])}</button>`).join('');
+$('tabs').onclick = ev => { const b = ev.target.closest('button'); if (b) pick(examples.find(e => e.id === b.dataset.id)); };
+$('go').onclick = run;
+$('reset').onclick = () => pick(cur);
+$('copy').onclick = async () => {
+  try { await navigator.clipboard.writeText($('prompt').textContent); $('copy').textContent = '已複製'; }
+  catch { $('copy').textContent = '無法複製，請手動選取'; }
+  setTimeout(() => { $('copy').textContent = '複製這段話'; }, 2000);
+};
+pick(cur);
+</script>
+</body>
+</html>
