@@ -6,7 +6,7 @@ var ME={'s-rd':['翰','柏翰','研發一處'],'s-hr':['人','人資專員','人
 document.querySelector('#twsp-me .av').textContent=ME[0];[['#twsp-me .nm b',1],['#twsp-me .nm small',2],['#twsp-me-p .mn',1],['#twsp-me-p .md',2]].forEach(function(x){document.querySelector(x[0]).textContent=ME[x[1]]});
 document.getElementById('twsp-me').setAttribute('aria-label','個人選單：'+ME[1]);
 /* 側欄標示目前位置：RAIL 把沒有自己一格的畫面歸到所屬服務；設計說明、導覽與 FO 手機版不標示 */
-var RAIL={'s-widgets':'s-main','s-channel':'s-chat','s-orgchannel':'s-chat','s-servicedetail':'s-catalog','s-itconsole':'s-catalog'};
+var RAIL={'s-widgets':'s-main','s-channel':'s-chat','s-orgchannel':'s-chat','s-servicedetail':'s-catalog','s-team':'s-catalog','s-itconsole':'s-catalog'};
 document.querySelectorAll('#twsp-rail .nav').forEach(function(a){if(a.getAttribute('href')==='#'+(RAIL[id]||id)){a.setAttribute('aria-current','page');var r=a.parentNode;if(r.scrollWidth>r.clientWidth)r.scrollLeft=a.offsetLeft-r.clientWidth/2+34}else a.removeAttribute('aria-current')});
 setTimeout(function(){window.scrollTo(0,0)},0);}
 window.addEventListener('hashchange',show);show();

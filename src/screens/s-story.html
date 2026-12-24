@@ -1,11 +1,21 @@
 <section class="screen" id="s-story" aria-label="平台故事">
 <div class="wrap">
-<div class="eb">設計準則 · 討論稿 v0.2</div>
-<h1>平台故事：先放心，再依賴，然後好用</h1>
-<p class="lead">TW$P 依 Security、Robustness、Functionality 的順序來做，也用同樣的順序來介紹。這一頁說明平台的定位、一個貫穿三層的例子，以及怎麼對回 Roadmap。</p>
-<p class="say">TW$P 是公司內部服務共同的家：權限管得住、底座撐得住，所以每個團隊都敢把服務放上來。</p>
+<div class="eb">設計準則 · 討論稿 v0.6</div>
+<h1>平台故事：你的服務還是你的</h1>
+<p class="lead">先說為什麼值得上來：服務、成績和步調都留在你手上。再說這個平台靠不靠得住：先放心，再依賴，然後好用。</p>
+<p class="say">我們先做給你看，做完把零件留下。你的服務還是你的。</p>
 
-<section class="card" aria-labelledby="sy-a"><h2 id="sy-a">三層的順序</h2>
+<section class="card" aria-labelledby="sy-f"><div class="hd"><h2 id="sy-f">三個承諾，用三步做給你看</h2><span class="tag o">建議，尚未定案</span></div>
+<p class="p">上架不只要省事，也要讓服務團隊保有自己的產品、成績和步調。</p>
+<ol class="st"><li><div class="n">成績</div><h3>掛你的名字</h3><p>服務頁頭標示負責團隊，團隊自己的頁面列出所有服務與零件。平台只報底座與上架流程。</p></li><li><div class="n">團隊</div><h3>做自己的領域</h3><p>登入、權限、通知用現成的零件，同一批人可以多做自己領域的功能。</p></li><li><div class="n">掌控</div><h3>步調你決定</h3><p>零件可以分開採用，介面有版本，不相容變更會先公告。身分與稽核等必須共用的能力除外。</p></li></ol>
+<div class="tw"><table><thead><tr><th scope="col">示範步驟</th><th scope="col">做什麼</th><th scope="col">留下什麼</th><th scope="col">怎樣算成功</th></tr></thead><tbody><tr><th scope="row">1 公告</th><td>只用公開介面，不開後門</td><td>對象選擇、權限判斷、通知的第一版</td><td>別人看得到介面，照著能做</td></tr><tr><th scope="row">2 行事曆</th><td>直接用公告留下的零件</td><td>搬進 <a href="sdk/">SDK</a>，兩個服務共用同一版</td><td>不必改動公告的程式</td></tr><tr><th scope="row">3 第一個外部團隊</th><td>用同一批零件，上架自己的服務</td><td>上架時間與卡關紀錄</td><td>團隊自己完成，成績掛在自己名下</td></tr></tbody></table></div><p class="p">前兩步證明零件可用，第三步才證明別的團隊願意用。</p></section>
+
+<section class="card" aria-labelledby="sy-g"><div class="hd"><h2 id="sy-g">三方撐起平台，每一方的貢獻都看得見</h2><span class="tag o">討論稿</span></div>
+<ol class="st"><li><div class="n">提供底座</div><h3>平台方</h3><p>身分、權限、稽核、通知、殼層與 SDK，由多個團隊一起負責。成績看有多少服務靠它運作，以及可用率。</p></li><li><div class="n">提供零件</div><h3>開發者生態</h3><p>系統連接器、流程步驟、元件範本，給其他團隊重複使用。成績看有多少個服務在用、穩不穩。</p></li><li><div class="n">提供服務</div><h3>服務運營方</h3><p>給同仁用的服務，從開發、上架到日常運營。成績看使用人數、滿意度，以及流程縮短多少。</p></li></ol>
+<p class="p">看產出，不看部門：同一個團隊可以既是服務運營方，也參與開發者生態。服務裡做得好的那一塊，有第二個團隊要用，就能成為掛你名字的零件。</p>
+<p class="p">服務註冊時就登記是誰的，上線後在<a href="#s-servicedetail">服務詳情</a>查得到；每個團隊也有<a href="#s-team">自己的一頁</a>，列出運營的服務與維護的零件。三方對應 1st／2nd／3rd party，定義與審查規則見<a href="#s-devtiers">開發者分層</a>。</p></section>
+
+<section class="card" aria-labelledby="sy-a"><h2 id="sy-a">平台靠不靠得住：先放心，再依賴，然後好用</h2>
 <ol class="st"><li><div class="n">1 Security</div><h3>放心</h3><p>該看到的人看得到，不該看到的人看不到。人離開，權限跟著收回。</p></li><li><div class="n">2 Robustness</div><h3>依賴</h3><p>要用的時候就在。出狀況時不丟資料，也恢復得回來。成果以可用率（Availability）衡量。</p></li><li><div class="n">3 Functionality</div><h3>好用</h3><p>聊天、文件、待辦、行事曆在同一個地方完成，不必到處切換。</p></li></ol>
 <p class="p">順序決定的是衝突時誰先，以及上線要過的門檻，不是做完一層才開始下一層。三條線同時進行。</p></section>
 
@@ -15,15 +25,10 @@
 
 <section class="card" aria-labelledby="sy-c"><h2 id="sy-c">對回 Roadmap</h2><div class="tw"><table><thead><tr><th scope="col">主線</th><th scope="col">先做什麼</th><th scope="col">用什麼證明</th></tr></thead><tbody><tr><th scope="row">Security</th><td>補足 IAM／GAM 的能力，第一個情境是共用群組與它綁定的資源</td><td>加入一次，各服務都生效；離開後，各服務都收回</td></tr><tr><th scope="row">Robustness</th><td>底座的扎實能力：公司 IM 與 NATS 事件，由另一組專家負責</td><td>達到可用率目標；中斷後補得回來，而且演練過</td></tr><tr><th scope="row">Functionality</th><td>首批服務：公告、行事曆，以及包裝既有的待辦與文件</td><td>上線前先過兩道門：權限走平台、穩定度達標</td></tr></tbody></table></div><p class="p">時程見<a href="#s-roadmap">桌面與 Web 路線</a>。Robustness 目前還沒有列在路線圖上，待補。</p></section>
 
-<section class="card" aria-labelledby="sy-f"><div class="hd"><h2 id="sy-f">服務還是你的：我們先做給你看，再把零件留下</h2><span class="tag o">建議，尚未定案</span></div>
-<p class="p">上架不只要省事，也要讓服務團隊保有自己的產品、成績和步調。</p>
-<ol class="st"><li><div class="n">成績</div><h3>掛你的名字</h3><p>服務頁頭標示負責團隊，用量與成績列在該團隊名下。平台只報底座與上架流程。</p></li><li><div class="n">團隊</div><h3>做自己的領域</h3><p>登入、權限、通知用現成的模組，同一批人可以多做自己領域的功能。</p></li><li><div class="n">掌控</div><h3>步調你決定</h3><p>模組可以分開採用，介面有版本，不相容變更會先公告。身分與稽核等必須共用的能力除外。</p></li></ol>
-<div class="tw"><table><thead><tr><th scope="col">示範步驟</th><th scope="col">做什麼</th><th scope="col">留下什麼</th><th scope="col">怎樣算成功</th></tr></thead><tbody><tr><th scope="row">1 公告</th><td>只用公開介面，不開後門</td><td>對象選擇、權限判斷、通知的第一版</td><td>別人看得到介面，照著能做</td></tr><tr><th scope="row">2 行事曆</th><td>直接用公告留下的模組</td><td>搬進 <a href="sdk/">SDK</a>，兩個服務共用同一版</td><td>不必改動公告的程式</td></tr><tr><th scope="row">3 第一個外部團隊</th><td>用同一批模組，上架自己的服務</td><td>上架時間與卡關紀錄</td><td>團隊自己完成，成績掛在自己名下</td></tr></tbody></table></div><p class="p">前兩步證明模組可用，第三步才證明別的團隊願意用。</p></section>
-
 <div class="two">
-<section class="card" aria-labelledby="sy-d"><h2 id="sy-d">對不同的人，從不同的地方講起</h2><div class="tw"><table style="min-width:0"><thead><tr><th scope="col">對象</th><th scope="col">開頭第一句</th></tr></thead><tbody><tr><th scope="row">主管</th><td>先把誰能碰什麼管好，因為之後每個服務都建在這上面。</td></tr><tr><th scope="row">IT 團隊</th><td>我們先做給你看，做完把零件留下。你的服務還是你的。</td></tr><tr><th scope="row">一般同仁</th><td>開一個群組，要用的東西就都在裡面。</td></tr></tbody></table></div></section>
-<section class="card" aria-labelledby="sy-e"><h2 id="sy-e">待決定</h2><ol><li>一句話定位與「放心、依賴、好用」要不要採用？</li><li>示範期間，哪一個模組交給平台以外的團隊負責？</li><li>離職、轉調、外部協力到期的權限回收，要不要提前到共用群組上線時？</li><li>Robustness 主線的目標與時程。</li></ol></section>
+<section class="card" aria-labelledby="sy-d"><h2 id="sy-d">對不同的人，從不同的地方講起</h2><div class="tw"><table style="min-width:0"><thead><tr><th scope="col">對象</th><th scope="col">開頭第一句</th></tr></thead><tbody><tr><th scope="row">高階主管</th><td>先把誰能碰什麼管好，因為之後每個服務都建在這上面。</td></tr><tr><th scope="row">IT 團隊</th><td>我們先做給你看，做完把零件留下。你的服務還是你的。</td></tr><tr><th scope="row">一般同仁</th><td>開一個群組，要用的東西就都在裡面。</td></tr></tbody></table></div></section>
+<section class="card" aria-labelledby="sy-e"><h2 id="sy-e">待決定</h2><ol><li>「放心、依賴、好用」要不要採用？</li><li>示範期間，哪一個零件交給平台以外的團隊負責？</li><li>離職、轉調、外部協力到期的權限回收，要不要提前到共用群組上線時？</li><li>Robustness 主線的目標與時程。</li></ol></section>
 </div>
-<p class="note">完整討論見<a href="https://github.com/richardcwy/TWSP/blob/main/docs/%E5%B9%B3%E5%8F%B0%E6%95%85%E4%BA%8B%20%E5%AE%9A%E4%BD%8D%E8%88%87%E6%95%98%E4%BA%8B.md" target="_blank" rel="noopener">〈平台故事：TW$P 的定位與敘事〉↗</a>。畫面中的公司與案件皆為示意。</p>
+<p class="note">完整討論見<a href="https://github.com/richardcwy/TWSP/blob/main/docs/%E5%B9%B3%E5%8F%B0%E6%95%85%E4%BA%8B%20%E5%AE%9A%E4%BD%8D%E8%88%87%E6%95%98%E4%BA%8B.md" target="_blank" rel="noopener">〈平台故事：TW$P 的定位、敘事與說服〉↗</a>。畫面中的公司與案件皆為示意。</p>
 </div>
 </section>
