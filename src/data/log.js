@@ -1,4 +1,5 @@
 var LOG=[
+ {v:'2026.12.24-14',t:'2026-12-24 10:10',topic:'capabilities',title:'Platform Philosophy 改稱「平台哲學」',added:[],changed:['s-philosophy'],note:'畫面標題、架構圖、頂部導覽與議題名稱都改成「平台哲學」；文件改名為〈TW$P 平台哲學〉，網址 #s-philosophy 不變。'},
  {v:'2026.12.24-13',t:'2026-12-24 10:07',topic:'backlog',title:'新增 Backlog：未確認的想法與需求',added:['s-backlog'],changed:[],note:'頂部導覽新增「Backlog」類別，收還沒決定要不要做的想法與需求。第一項是 B-01 類似 Airtable 的多維表格服務，狀態為待評估。既有畫面沒有改動。'},
  {v:'2026.12.24-12',t:'2026-12-24 10:05',topic:'sdk',title:'更正 SDK 紀錄的時間',added:[],changed:[],note:'「core 由 NATS 與 IM 團隊負責」這筆的時間一度誤改，已還原為 09:51。畫面內容沒有改動。'},
  {v:'2026.12.24-11',t:'2026-12-24 09:56',topic:'serviceinfo',title:'新增團隊頁；服務詳情加上「關於這個服務」；平台故事改以說服為主',added:['s-team'],changed:['s-servicedetail','s-story','s-devcredit'],note:'誰做的、誰維護，改在服務註冊時登記，上線後在服務詳情與團隊頁查得到，做法參考 App Store。平台故事先講服務團隊為什麼值得上來，並加入平台方、開發者生態、服務運營方三方。功勞與能見度頁配合更新用詞。內容為討論稿，尚未定案。'},
