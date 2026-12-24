@@ -81,11 +81,11 @@ footer{padding:24px 0 48px;color:var(--muted);font-size:13px}
 
 <h2 id="arch">架構與分工</h2>
 <p>開發者使用的東西統稱 SDK，內部依能力分成五段，每個團隊負責一整欄，從 SDK 到背後的平台服務。下一版會照這個切法改；v0.1 的程式仍是單一套件。[6]</p>
-<div class="card pic"><img src="architecture.svg" width="1600" height="1004" alt="架構圖。左右五段：身分與權限 iam、前端框架 shell、Widget widget、通知 notify、Hooks automation；上下依序為服務、SDK、API 閘道、平台服務與底座。橫跨五段的 core 負責團隊待指定。其他四段都要先有 iam。"></div>
+<div class="card pic"><img src="architecture.svg" width="1600" height="1004" alt="架構圖。左右五段：身分與權限 iam、前端框架 shell、Widget widget、通知 notify、Hooks automation；上下依序為服務、SDK、API 閘道、平台服務與底座。橫跨五段的 core 由 NATS 與 IM 團隊負責。其他四段都要先有 iam。"></div>
 <p class="foot">窄螢幕可左右捲動，或<a href="architecture.svg">單獨打開架構圖</a>。團隊名稱為代稱，切分為建議，尚未定案。</p>
 <ul>
 <li><b>身分與權限最先交付介面。</b>其他四段都要先有它；介面與 mock 先定，各團隊就能同時開工。</li>
-<li><b><code>core</code> 要有人負責。</b>應用清單、錯誤格式與版本橫跨五段，沒有人管，就會變成五套 SDK。</li>
+<li><b><code>core</code> 由 NATS 與 IM 團隊展開。</b>它橫跨五段，沒有人管，就會變成五套 SDK；實際範圍待與兩個團隊確認。</li>
 <li><b>兩個交界要先講清楚。</b>前端框架管怎麼載入、放在哪裡，widget 管資料長什麼樣子；通知送給人，Hooks 觸發程式。</li>
 </ul>
 
@@ -133,7 +133,7 @@ return &lt;button disabled={!allowed} title={message}&gt;下載停電區域圖&l
 <h2 id="open">待決定</h2>
 <div class="card"><table class="stack"><thead><tr><th scope="col">問題</th><th scope="col">要問誰</th><th scope="col">影響</th></tr></thead><tbody>
 <tr><td>後端先支援哪一種語言？v0.1 用 TypeScript 寫介面，不代表已選定</td><td data-l="要問誰">各服務團隊、J</td><td data-l="影響">正式版的第一個實作</td></tr>
-<tr><td><code>core</code> 由誰負責？</td><td data-l="要問誰">SP 與各主管</td><td data-l="影響">五段能否維持同一套版本與格式</td></tr>
+<tr><td><code>core</code> 的範圍到哪裡？應用清單與版本發佈也由 NATS 與 IM 團隊負責嗎？意見不同時誰決定？</td><td data-l="要問誰">NATS 與 IM 團隊、SP</td><td data-l="影響">五段能否維持同一套版本與格式</td></tr>
 <tr><td>五段與 API 閘道各由哪個團隊負責？</td><td data-l="要問誰">SP 與各主管</td><td data-l="影響">交付順序與交界</td></tr>
 <tr><td>依部門發送的資料來源與即時更新</td><td data-l="要問誰">GAM 團隊</td><td data-l="影響"><code>directory</code>、<code>notify</code></td></tr>
 <tr><td>桌面 IM 能否提供系統通知接口？</td><td data-l="要問誰">IM 團隊</td><td data-l="影響"><code>notify</code></td></tr>
