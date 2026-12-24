@@ -81,7 +81,7 @@ function decide(s: Session, { action, object, audience }: CheckInput, ceiling: C
   const owner = r?.owner === user.id;
   // 物件不存在與沒有權限回同一個結果，避免被用來探測有哪些物件
   if (!r || !(owner || within(user.departmentId, r.viewers))) return deny('no_relation', '你沒有權限看這份內容', `/access-request?object=${object}`);
-  if (RANK[r.classification] > RANK[ceiling]) return deny('app_classification', '這個服務沒有申請處理這個保密等級的內容');
+  if (RANK[r.classification] > RANK[ceiling]) return deny('app_classification', '這個應用/服務沒有申請處理這個保密等級的內容');
   if (action === 'edit') return owner ? allow() : deny('no_relation', '只有擁有者可以編輯');
   if (r.classification === 'public') return allow();
   const secret = r.classification === 'confidential';
@@ -103,7 +103,7 @@ export interface MockOptions {
   app: AppManifest;
   /** 模擬授權服務中斷，用來確認你的程式會預設拒絕。 */
   authzDown?: boolean;
-  /** 每個應用可以發幾則通知，預設 100。 */
+  /** 每個應用/服務可以發幾則通知，預設 100。 */
   notifyLimit?: number;
 }
 export interface MockTwsp extends Twsp {
@@ -122,7 +122,7 @@ export function createMock({ app, authzDown = false, notifyLimit = 100 }: MockOp
   let seq = 0;
   const log = (what: string, who: string, result: string) => { audit.push({ what, who, result }); };
   const scope = (s: Scope) => {
-    if (!app.scopes.includes(s)) throw new TwspError('missing_scope', `應用 ${app.app} 沒有 ${s}`, `在 defineApp 的 scopes 加上 '${s}'，並重新送審`);
+    if (!app.scopes.includes(s)) throw new TwspError('missing_scope', `應用/服務 ${app.app} 沒有 ${s}`, `在 defineApp 的 scopes 加上 '${s}'，並重新送審`);
   };
   const real = (s: Session) => {
     if (!s || !sessions.has(s)) throw new TwspError('unauthenticated', '這不是平台驗證過的身分', '用 await twsp.auth.verify(request) 取得 session，不要自己組物件');

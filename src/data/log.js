@@ -1,4 +1,5 @@
 var LOG=[
+ {v:'2026.12.24-17',t:'2026-12-24 13:45',topic:'meta',title:'用詞統一為「應用/服務」',added:[],changed:['s-onboarding','s-philosophy','s-support'],note:'「應用清單」改稱「應用/服務清單」，「應用註冊」改稱「應用/服務註冊」，SDK 頁同步。描述其他平台產品的「應用」保留原詞；內容沒有改動。'},
  {v:'2026.12.24-16',t:'2026-12-24 11:51',topic:'meta',title:'公開頁面改用角色稱呼',added:[],changed:['s-onboarding','s-navrules','s-support','s-philosophy','s-devcredit','s-reference'],note:'頁面上的人名縮寫一律改為 PM、EM，舊的更新紀錄也只改稱呼。內容與結論沒有改動。'},
  {v:'2026.12.24-15',t:'2026-12-24 10:18',topic:'sdk',title:'SDK：修正 mock 的授權漏洞，改用角色稱呼',added:[],changed:[],note:'發通知與發布改用同一套規則：平台自己估算人數、檢查管理範圍，超過 5,000 人要先完成多因素驗證。SDK 頁與範例不再出現人名，一律用角色。架構圖標出 core 與身分與權限一起最先交付、API 閘道負責團隊待指定。另修正選單藍點：沒有動到畫面的更新，不再讓藍點消失。'},
  {v:'2026.12.24-14',t:'2026-12-24 10:10',topic:'capabilities',title:'Platform Philosophy 改稱「平台哲學」',added:[],changed:['s-philosophy'],note:'畫面標題、架構圖、頂部導覽與議題名稱都改成「平台哲學」；文件改名為〈TW$P 平台哲學〉，網址 #s-philosophy 不變。'},

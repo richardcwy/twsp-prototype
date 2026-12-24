@@ -6,7 +6,7 @@
 export type Classification = 'public' | 'department' | 'confidential';
 /** 物件代號，格式 `<類型>:<編號>`，例如 `announcement:1228`。 */
 export type ObjectRef = `${string}:${string}`;
-/** 應用可以申請的權限範圍。清單由平台核定，不能自創。 */
+/** 應用/服務可以申請的權限範圍。清單由平台核定，不能自創。 */
 export type Scope = 'iam.directory.read' | 'notify.send' | 'notify.high' | 'calendar.items.read' | 'calendar.items.write' | 'todo.write' | 'announcement.read' | 'announcement.publish';
 /** 服務可以出現在平台的哪些位置。 */
 export type Surface = 'full-page' | 'channel-tab' | 'card' | 'link-unfurl' | 'widget' | 'todo-item' | 'calendar-item' | 'ai-tool';
@@ -163,7 +163,7 @@ export interface CalendarApi {
 export interface PlatformEvent<T = unknown> {
     id: string;
     type: string;
-    /** 事件由哪個應用發出。 */
+    /** 事件由哪個應用/服務發出。 */
     source: string;
     time: string;
     /** 只放 ID 與摘要，要細節時再呼叫 API。 */

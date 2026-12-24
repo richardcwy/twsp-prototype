@@ -34,7 +34,7 @@
 <text x="40" y="380" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">使用的介面</text>
 <rect x="188" y="304" width="1378" height="52" rx="8" fill="#FFF6E8" stroke="#C98A2B" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="206" y="336" font-size="17" font-weight="600" fill="#8A5A0B" text-anchor="start" font-family="JetBrains Mono, monospace">core</text>
-<text x="268" y="336" font-size="16" font-weight="600" fill="#14171C" text-anchor="start">應用清單、共用型別、錯誤格式、版本一起發佈</text>
+<text x="268" y="336" font-size="16" font-weight="600" fill="#14171C" text-anchor="start">應用/服務清單、共用型別、錯誤格式、版本一起發佈</text>
 <text x="1548" y="336" font-size="16" font-weight="700" fill="#8A5A0B" text-anchor="end">負責：NATS 與 IM 團隊</text>
 <text x="214" y="392" font-size="20" font-weight="600" fill="#2A4FD7" text-anchor="start" font-family="JetBrains Mono, monospace">iam</text>
 <text x="214" y="422" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">登入、取得身分</text>

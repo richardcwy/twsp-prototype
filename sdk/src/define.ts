@@ -13,7 +13,7 @@ function checkScopes(scopes: readonly string[]) {
   for (const s of scopes) need((SCOPES as readonly string[]).includes(s), `沒有這個 scope：${s}`, `可用的 scope：${SCOPES.join('、')}`);
 }
 
-/** 宣告應用清單。寫錯時當場報錯，不用等到上架審查。 */
+/** 宣告應用/服務清單。寫錯時當場報錯，不用等到上架審查。 */
 export function defineApp(manifest: AppManifest): AppManifest {
   need(/^[a-z][a-z0-9-]*$/.test(manifest.app), `服務代號格式不對：${manifest.app}`, '用小寫英數與連字號，例如 shutdown-notice');
   need(manifest.owner?.trim(), '缺少負責團隊', '填 owner，寫團隊名稱，不要寫個人');

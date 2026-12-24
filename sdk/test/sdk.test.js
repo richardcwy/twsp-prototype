@@ -64,7 +64,7 @@ test('通知與發布用同一套規則：超過 5,000 人要 MFA', async () => 
   await assert.rejects(t.notify.send({ ...n, onBehalfOf: await as(t, 'facility-admin') }), code('mfa_required'));
   assert.equal((await t.notify.send({ ...n, onBehalfOf: await as(t, 'facility-admin', { authStrength: 'mfa' }) })).acceptedCount, 8000);
 });
-test('應用不能處理超過自己等級的內容', async () => {
+test('應用/服務不能處理超過自己等級的內容', async () => {
   const t = make({}, { classification: 'department' });
   assert.equal((await t.authz.check(await as(t, 'finance-staff'), 'read', 'announcement:0900')).reason, 'app_classification');
 });

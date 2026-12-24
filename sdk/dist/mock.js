@@ -80,7 +80,7 @@ function decide(s, { action, object, audience }, ceiling) {
     if (!r || !(owner || within(user.departmentId, r.viewers)))
         return deny('no_relation', '你沒有權限看這份內容', `/access-request?object=${object}`);
     if (RANK[r.classification] > RANK[ceiling])
-        return deny('app_classification', '這個服務沒有申請處理這個保密等級的內容');
+        return deny('app_classification', '這個應用/服務沒有申請處理這個保密等級的內容');
     if (action === 'edit')
         return owner ? allow() : deny('no_relation', '只有擁有者可以編輯');
     if (r.classification === 'public')
@@ -114,7 +114,7 @@ export function createMock({ app, authzDown = false, notifyLimit = 100 }) {
     const log = (what, who, result) => { audit.push({ what, who, result }); };
     const scope = (s) => {
         if (!app.scopes.includes(s))
-            throw new TwspError('missing_scope', `應用 ${app.app} 沒有 ${s}`, `在 defineApp 的 scopes 加上 '${s}'，並重新送審`);
+            throw new TwspError('missing_scope', `應用/服務 ${app.app} 沒有 ${s}`, `在 defineApp 的 scopes 加上 '${s}'，並重新送審`);
     };
     const real = (s) => {
         if (!s || !sessions.has(s))

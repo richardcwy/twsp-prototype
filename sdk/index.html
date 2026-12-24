@@ -95,7 +95,7 @@ footer{padding:24px 0 48px;color:var(--muted);font-size:13px}
 
 <h2 id="install">怎麼接</h2>
 <div class="card"><table class="stack"><thead><tr><th scope="col">入口</th><th scope="col">用途</th><th scope="col">v0.1 狀態</th></tr></thead><tbody>
-<tr><th scope="row"><code>@twsp/sdk</code></th><td>宣告應用、動作、widget；錯誤與全部型別</td><td><span class="chip ok">可執行</span></td></tr>
+<tr><th scope="row"><code>@twsp/sdk</code></th><td>宣告應用/服務、動作、widget；錯誤與全部型別</td><td><span class="chip ok">可執行</span></td></tr>
 <tr><th scope="row"><code>@twsp/sdk/mock</code></th><td>記憶體裡的 mock，介面和正式版相同</td><td><span class="chip ok">可執行</span></td></tr>
 <tr><th scope="row"><code>@twsp/sdk/server</code></th><td>正式版入口，連接平台後端</td><td><span class="chip">只有介面</span></td></tr>
 <tr><th scope="row"><code>@twsp/sdk/react</code></th><td>前端 hooks 與元件的型別</td><td><span class="chip">只有介面</span></td></tr>
@@ -133,7 +133,7 @@ return &lt;button disabled={!allowed} title={message}&gt;下載停電區域圖&l
 <h2 id="open">待決定</h2>
 <div class="card"><table class="stack"><thead><tr><th scope="col">問題</th><th scope="col">要問誰</th><th scope="col">影響</th></tr></thead><tbody>
 <tr><td>後端先支援哪一種語言？v0.1 用 TypeScript 寫介面，不代表已選定</td><td data-l="要問誰">各服務團隊、EM</td><td data-l="影響">正式版的第一個實作</td></tr>
-<tr><td><code>core</code> 的範圍到哪裡？應用清單與版本發佈也由 NATS 與 IM 團隊負責嗎？意見不同時誰決定？</td><td data-l="要問誰">NATS 與 IM 團隊、EM</td><td data-l="影響">五段能否維持同一套版本與格式</td></tr>
+<tr><td><code>core</code> 的範圍到哪裡？應用/服務清單與版本發佈也由 NATS 與 IM 團隊負責嗎？意見不同時誰決定？</td><td data-l="要問誰">NATS 與 IM 團隊、EM</td><td data-l="影響">五段能否維持同一套版本與格式</td></tr>
 <tr><td>五段與 API 閘道各由哪個團隊負責？</td><td data-l="要問誰">EM 與各主管</td><td data-l="影響">交付順序與交界</td></tr>
 <tr><td>依部門發送的資料來源與即時更新</td><td data-l="要問誰">GAM 團隊</td><td data-l="影響"><code>directory</code>、<code>notify</code></td></tr>
 <tr><td>桌面 IM 能否提供系統通知接口？</td><td data-l="要問誰">IM 團隊</td><td data-l="影響"><code>notify</code></td></tr>
@@ -160,7 +160,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 const MODS = [
-  ['應用清單', 'defineApp', '宣告負責團隊、權限範圍、事件與出現的位置', '2027 Q1'],
+  ['應用/服務清單', 'defineApp', '宣告負責團隊、權限範圍、事件與出現的位置', '2027 Q1'],
   ['登入 auth', 'twsp.auth', '驗證請求，取得使用者與情境', '2027 Q1'],
   ['權限判斷 authz', 'twsp.authz', '這個人現在能不能做這件事', '2027 上半年'],
   ['目錄與對象 directory', 'twsp.directory', '查人、預估對象與管理範圍', '查人 2027 上半年；依部門要等 GAM'],
