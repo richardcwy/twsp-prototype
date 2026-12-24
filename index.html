@@ -2275,7 +2275,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </section>
 <section class="screen" id="s-story" aria-label="平台故事">
 <div class="wrap">
-<div class="eb">設計準則 · 討論稿 v0.1</div>
+<div class="eb">設計準則 · 討論稿 v0.2</div>
 <h1>平台故事：先放心，再依賴，然後好用</h1>
 <p class="lead">TW$P 依 Security、Robustness、Functionality 的順序來做，也用同樣的順序來介紹。這一頁說明平台的定位、一個貫穿三層的例子，以及怎麼對回 Roadmap。</p>
 <p class="say">TW$P 是公司內部服務共同的家：權限管得住、底座撐得住，所以每個團隊都敢把服務放上來。</p>
@@ -2290,9 +2290,14 @@ body.nt-picking .screen.on{cursor:crosshair}
 
 <section class="card" aria-labelledby="sy-c"><h2 id="sy-c">對回 Roadmap</h2><div class="tw"><table><thead><tr><th scope="col">主線</th><th scope="col">先做什麼</th><th scope="col">用什麼證明</th></tr></thead><tbody><tr><th scope="row">Security</th><td>補足 IAM／GAM 的能力，第一個情境是共用群組與它綁定的資源</td><td>加入一次，各服務都生效；離開後，各服務都收回</td></tr><tr><th scope="row">Robustness</th><td>底座的扎實能力：公司 IM 與 NATS 事件，由另一組專家負責</td><td>達到可用率目標；中斷後補得回來，而且演練過</td></tr><tr><th scope="row">Functionality</th><td>首批服務：公告、行事曆，以及包裝既有的待辦與文件</td><td>上線前先過兩道門：權限走平台、穩定度達標</td></tr></tbody></table></div><p class="p">時程見<a href="#s-roadmap">桌面與 Web 路線</a>。Robustness 目前還沒有列在路線圖上，待補。</p></section>
 
+<section class="card" aria-labelledby="sy-f"><div class="hd"><h2 id="sy-f">服務還是你的：我們先做給你看，再把零件留下</h2><span class="tag o">建議，尚未定案</span></div>
+<p class="p">上架不只要省事，也要讓服務團隊保有自己的產品、成績和步調。</p>
+<ol class="st"><li><div class="n">成績</div><h3>掛你的名字</h3><p>服務頁頭標示負責團隊，用量與成績列在該團隊名下。平台只報底座與上架流程。</p></li><li><div class="n">團隊</div><h3>做自己的領域</h3><p>登入、權限、通知用現成的模組，同一批人可以多做自己領域的功能。</p></li><li><div class="n">掌控</div><h3>步調你決定</h3><p>模組可以分開採用，介面有版本，不相容變更會先公告。身分與稽核等必須共用的能力除外。</p></li></ol>
+<div class="tw"><table><thead><tr><th scope="col">示範步驟</th><th scope="col">做什麼</th><th scope="col">留下什麼</th><th scope="col">怎樣算成功</th></tr></thead><tbody><tr><th scope="row">1 公告</th><td>只用公開介面，不開後門</td><td>對象選擇、權限判斷、通知的第一版</td><td>別人看得到介面，照著能做</td></tr><tr><th scope="row">2 行事曆</th><td>直接用公告留下的模組</td><td>搬進 <a href="sdk/">SDK</a>，兩個服務共用同一版</td><td>不必改動公告的程式</td></tr><tr><th scope="row">3 第一個外部團隊</th><td>用同一批模組，上架自己的服務</td><td>上架時間與卡關紀錄</td><td>團隊自己完成，成績掛在自己名下</td></tr></tbody></table></div><p class="p">前兩步證明模組可用，第三步才證明別的團隊願意用。</p></section>
+
 <div class="two">
-<section class="card" aria-labelledby="sy-d"><h2 id="sy-d">對不同的人，從不同的地方講起</h2><div class="tw"><table style="min-width:0"><thead><tr><th scope="col">對象</th><th scope="col">開頭第一句</th></tr></thead><tbody><tr><th scope="row">主管</th><td>先把誰能碰什麼管好，因為之後每個服務都建在這上面。</td></tr><tr><th scope="row">IT 團隊</th><td>權限、稽核、通知都做好了，你只要做自己的業務。</td></tr><tr><th scope="row">一般同仁</th><td>開一個群組，要用的東西就都在裡面。</td></tr></tbody></table></div></section>
-<section class="card" aria-labelledby="sy-e"><h2 id="sy-e">待決定</h2><ol><li>一句話定位與「放心、依賴、好用」要不要採用？</li><li>第一次要講給誰聽？</li><li>離職、轉調、外部協力到期的權限回收，要不要提前到共用群組上線時？</li><li>Robustness 主線的目標與時程。</li></ol></section>
+<section class="card" aria-labelledby="sy-d"><h2 id="sy-d">對不同的人，從不同的地方講起</h2><div class="tw"><table style="min-width:0"><thead><tr><th scope="col">對象</th><th scope="col">開頭第一句</th></tr></thead><tbody><tr><th scope="row">主管</th><td>先把誰能碰什麼管好，因為之後每個服務都建在這上面。</td></tr><tr><th scope="row">IT 團隊</th><td>我們先做給你看，做完把零件留下。你的服務還是你的。</td></tr><tr><th scope="row">一般同仁</th><td>開一個群組，要用的東西就都在裡面。</td></tr></tbody></table></div></section>
+<section class="card" aria-labelledby="sy-e"><h2 id="sy-e">待決定</h2><ol><li>一句話定位與「放心、依賴、好用」要不要採用？</li><li>示範期間，哪一個模組交給平台以外的團隊負責？</li><li>離職、轉調、外部協力到期的權限回收，要不要提前到共用群組上線時？</li><li>Robustness 主線的目標與時程。</li></ol></section>
 </div>
 <p class="note">完整討論見<a href="https://github.com/richardcwy/TWSP/blob/main/docs/%E5%B9%B3%E5%8F%B0%E6%95%85%E4%BA%8B%20%E5%AE%9A%E4%BD%8D%E8%88%87%E6%95%98%E4%BA%8B.md" target="_blank" rel="noopener">〈平台故事：TW$P 的定位與敘事〉↗</a>。畫面中的公司與案件皆為示意。</p>
 </div>
@@ -3821,6 +3826,7 @@ root.addEventListener('keydown',function(e){if(e.key==='Escape'&&(app.state.pop|
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.24-6',t:'2026-12-24 08:11',topic:'story',title:'平台故事新增「服務還是你的」與示範步驟',added:[],changed:['s-story'],note:'新增服務團隊保有成績、團隊與步調的三個承諾，以及公告、行事曆、第一個外部團隊的三步示範：做服務的同時留下共用模組。對 IT 團隊的開頭改掉「都做好了」的說法。內容為建議，尚未定案。'},
  {v:'2026.12.24-5',t:'2026-12-24 07:51',topic:'sdk',title:'新增 /sdk：SDK v0.1 的介面與 mock',added:[],changed:[],note:'網址後面加 /sdk/ 就能打開，頂部「設計說明」選單也有入口。登入、權限、通知、行事曆、自動化與 widget 收成一個套件，介面以 TypeScript 撰寫；五個情境可以在網頁上改程式並執行，另附給 AI 開發工具讀的規則。mock 不連任何真實系統，既有畫面沒有改動。'},
  {v:'2026.12.24-4',t:'2026-12-24 00:29',topic:'story',title:'頂部導覽新增「設計準則」；新增平台故事',added:['s-story'],changed:['s-philosophy'],note:'頂部導覽新增「設計準則」選單，Platform Philosophy 從「設計說明」移到這裡，只改類別標示，內容不變。新增平台故事（討論稿）：以 Security、Robustness、Functionality 的順序說明平台定位，附一個貫穿三層的案件情境與 Roadmap 對應。'},
  {v:'2026.12.24-3',t:'2026-12-24 00:27',topic:'chat',title:'群組分頁新增「Agent」',added:[],changed:['s-chat'],note:'群組的五項管控條件都符合，擁有者才能加入 Agent；不符合時列出還差哪一項。Agent 只讀群組綁定的服務，改動資料前要確認。'},
@@ -3869,8 +3875,8 @@ var TOPICS=[
  {id:'sdk',name:'SDK v0.1：介面與 mock',status:'討論稿 v0.1',sum:'把共用能力收成一個套件，讓人和 AI 都走同一條路。從頂部「設計說明」選單的「SDK v0.1（可試跑）」進入。',
   screens:[['s-devtiers','誰會用 SDK：1st、2nd、3rd party 三層開發者'],['s-onboarding','SDK 各項能力在上架路徑與時程裡的位置'],['s-announce','SDK 第一批範例取自公告的權限情境']],
   docs:[['設計更新：SDK v0.1','docs/design/2026-12-24-sdk-v0.1.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md'],['能力 4-2 Hooks','docs/能力 4-2 Hooks 可掛載的自動化機制.md']]},
- {id:'story',name:'平台故事：定位與敘事',status:'討論稿 v0.1',sum:'平台怎麼介紹自己：先放心（Security），再依賴（Robustness），然後好用（Functionality），並對回 Roadmap。',
-  screens:[['s-story','一句話定位、三層順序、一個案件走過三層的情境、Roadmap 對應與待決定'],['s-sharedgroup','故事裡「設定一次、各服務都生效」背後的共用群組']],
+ {id:'story',name:'平台故事：定位與敘事',status:'討論稿 v0.2',sum:'平台怎麼介紹自己：先放心（Security），再依賴（Robustness），然後好用（Functionality），並對回 Roadmap。',
+  screens:[['s-story','一句話定位、三層順序、一個案件走過三層的情境、Roadmap 對應、給服務團隊的三個承諾與示範步驟'],['s-sharedgroup','故事裡「設定一次、各服務都生效」背後的共用群組']],
   docs:[['平台故事：TW$P 的定位與敘事','docs/平台故事 定位與敘事.md'],['TW$P Philosophy & Framework','docs/philosophy-and-framework.md']]},
  {id:'support',name:'Support 入口方案',status:'討論稿 v0.2',sum:'報案、提交反饋、查詢問題該從哪裡進去：四個入口並排比較，後面共用同一個 Support agent 與同一份案件。',
   screens:[['s-desk','實際操作：問問題、報案，再切到「負責團隊」接手與結案；資料是模擬的'],['s-support','先切換三個情境看四個選項怎麼反應，再看逐項比較、建議順序與六家對照'],['s-uiref','「找支援」情境：六家的支援入口在介面哪裡']],
