@@ -1,4 +1,5 @@
 var LOG=[
+ {v:'2026.12.24-19',t:'2026-12-24 14:45',topic:'meta',title:'網站加上 $ 圖示',added:[],changed:[],note:'瀏覽器分頁與書籤改用藍底白字的 $ 圖示，主頁與 SDK 頁相同。畫面內容沒有改動。'},
  {v:'2026.12.24-18',t:'2026-12-24 14:00',topic:'weekly',title:'新增週會：每週一份的進度報告',added:['s-weekly','s-weekly-20261228'],changed:[],note:'頂部導覽新增「週會」類別，一週一份。第一份是 2026-12-28 當週：用一個歲修停電的案例，說明 Dashboard、行事曆、頻道資源三個推動重點。既有畫面沒有改動。'},
  {v:'2026.12.24-17',t:'2026-12-24 13:45',topic:'meta',title:'用詞統一為「應用/服務」',added:[],changed:['s-onboarding','s-philosophy','s-support'],note:'「應用清單」改稱「應用/服務清單」，「應用註冊」改稱「應用/服務註冊」，SDK 頁同步。描述其他平台產品的「應用」保留原詞；內容沒有改動。'},
  {v:'2026.12.24-16',t:'2026-12-24 11:51',topic:'meta',title:'公開頁面改用角色稱呼',added:[],changed:['s-onboarding','s-navrules','s-support','s-philosophy','s-devcredit','s-reference'],note:'頁面上的人名縮寫一律改為 PM、EM，舊的更新紀錄也只改稱呼。內容與結論沒有改動。'},
