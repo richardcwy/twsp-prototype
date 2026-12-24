@@ -1,4 +1,7 @@
 var TOPICS=[
+ {id:'weekly',name:'週會：每週進度報告',status:'每週更新',sum:'每週要報告或討論的題目，一週一份，最新的在最上面。',
+  screens:[['s-weekly','每週目錄'],['s-weekly-20261228','2026-12-28 當週：先看圖，再看三個重點各自要討論的問題']],
+  docs:[]},
  {id:'backlog',name:'Backlog：未確認的想法與需求',status:'持續更新',sum:'還沒決定要不要做的想法與需求，每項有固定編號與狀態；列在這裡不代表要做。',
   screens:[['s-backlog','先看清單與狀態，再看 B-01 多維表格服務的初步整理與評估前要回答的問題']],
   docs:[['Backlog：未確認的想法與需求','docs/Backlog 未確認的想法與需求.md']]},

@@ -1,7 +1,7 @@
 (function(){
 /* ===== nav groups：把頂部導覽依類別收進下拉選單 =====
    對照表：導覽連結 <span> 裡的類別 → 下拉選單名稱。沒列到的類別自成一組；DIRECT 裡的類別維持直接顯示。 */
-var MAP={'核心服務':'核心服務','Dashboard':'核心服務','更多服務':'服務目錄','FO':'客群畫面','RD':'客群畫面','HR':'客群畫面','IT':'客群畫面','頻道擁有者':'客群畫面','設計準則':'設計準則','Roadmap':'Roadmap','Backlog':'Backlog','設計說明':'設計說明'};
+var MAP={'核心服務':'核心服務','Dashboard':'核心服務','更多服務':'服務目錄','FO':'客群畫面','RD':'客群畫面','HR':'客群畫面','IT':'客群畫面','頻道擁有者':'客群畫面','設計準則':'設計準則','Roadmap':'Roadmap','Backlog':'Backlog','週會':'週會','設計說明':'設計說明'};
 var DIRECT={'導覽':1};
 var nav=document.querySelector('.top nav');if(!nav)return;
 var links=[].slice.call(nav.querySelectorAll(':scope > a'));
