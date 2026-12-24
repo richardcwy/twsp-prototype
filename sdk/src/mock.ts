@@ -122,7 +122,7 @@ export function createMock({ app, authzDown = false, notifyLimit = 100 }: MockOp
   let seq = 0;
   const log = (what: string, who: string, result: string) => { audit.push({ what, who, result }); };
   const scope = (s: Scope) => {
-    if (!app.scopes.includes(s)) throw new TwspError('missing_scope', `應用/服務 ${app.app} 沒有 ${s}`, `在 defineApp 的 scopes 加上 '${s}'，並重新送審`);
+    if (!app.scopes[s]) throw new TwspError('missing_scope', `應用/服務 ${app.app} 沒有 ${s}`, `在 defineApp 的 scopes 加上 '${s}' 與用途，並重新送審`);
   };
   const real = (s: Session) => {
     if (!s || !sessions.has(s)) throw new TwspError('unauthenticated', '這不是平台驗證過的身分', '用 await twsp.auth.verify(request) 取得 session，不要自己組物件');

@@ -5,8 +5,14 @@ const APP = `const app = defineApp({
   summary: '歲修停電的時間、範圍與注意事項',
   owner: { unit: 'U-30112', maintainers: ['E-100231', 'E-100587'], support: '廠務服務台' },
   classification: 'department',
-  scopes: ['iam.directory.read', 'notify.send', 'announcement.read',
-    'calendar.items.read', 'calendar.items.write', 'todo.write'],
+  scopes: {
+    'iam.directory.read': '確認通知會發給哪些部門',
+    'notify.send': '停電前通知受影響的同仁',
+    'announcement.read': '顯示你看得到的歲修公告',
+    'calendar.items.read': '顯示同時段的其他行程',
+    'calendar.items.write': '把停電時段放上行事曆',
+    'todo.write': '建立停電前的檢查待辦',
+  },
   surfaces: ['full-page', 'widget', 'calendar-item'],
   events: {
     publishes: ['evt.announce.post.published'],

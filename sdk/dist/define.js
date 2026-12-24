@@ -24,12 +24,15 @@ export function defineApp(manifest) {
         need(STAFF.test(m), `員工編號格式不對：${m}`, 'owner.maintainers 填員工編號，例如 E-100231，不要寫姓名');
     need(new Set(o.maintainers).size >= 2, '維護者至少要兩位', '在 owner.maintainers 加上另一位；同一個人只算一位');
     need(o.support?.trim(), '缺少支援窗口', '填 owner.support，寫使用者出問題時找哪個窗口');
-    checkScopes(manifest.scopes);
+    need(manifest.scopes && typeof manifest.scopes === 'object' && !Array.isArray(manifest.scopes), '權限要附上用途', "scopes 寫成 { 權限: 用途 }，例如 { 'notify.send': '停電前通知受影響的同仁' }；不需要權限就填 {}");
+    checkScopes(Object.keys(manifest.scopes));
+    for (const [s, why] of Object.entries(manifest.scopes))
+        need(typeof why === 'string' && why.trim(), `沒有寫 ${s} 的用途`, '用一句話寫清楚拿來做什麼，使用者會直接看到這段文字');
     for (const s of manifest.surfaces)
         need(SURFACES.includes(s), `沒有這個介面位置：${s}`, `可用的位置：${SURFACES.join('、')}`);
     for (const t of [...(manifest.events?.publishes ?? []), ...(manifest.events?.subscribes ?? [])])
         need(EVENT.test(t), `事件名稱格式不對：${t}`, '格式是 evt.<領域>.<物件>.<動作過去式>，例如 evt.announce.post.published');
-    return Object.freeze({ ...manifest, owner: Object.freeze({ ...o }) });
+    return Object.freeze({ ...manifest, owner: Object.freeze({ ...o }), scopes: Object.freeze({ ...manifest.scopes }) });
 }
 /** 宣告一個動作。登記後同時成為 API、SDK 方法、自動化步驟與 AI 工具。 */
 export function defineAction(action) {

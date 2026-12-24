@@ -6,7 +6,7 @@ import { createMock } from '@twsp/sdk/mock';
 import { createTwsp } from '@twsp/sdk/server';
 import { examples } from '../examples.js';
 
-const ALL = { app: 'demo', title: '示範', summary: '測試用', owner: { unit: 'U-10020', maintainers: ['E-100045', 'E-100302'], support: '服務台' }, classification: 'confidential', scopes: sdk.SCOPES,
+const ALL = { app: 'demo', title: '示範', summary: '測試用', owner: { unit: 'U-10020', maintainers: ['E-100045', 'E-100302'], support: '服務台' }, classification: 'confidential', scopes: Object.fromEntries(sdk.SCOPES.map(s => [s, '測試用'])),
   surfaces: ['full-page'], events: { publishes: ['evt.demo.post.published'], subscribes: ['evt.demo.post.published', 'evt.todo.action.completed'] } };
 const make = (o = {}, app = {}) => createMock({ app: sdk.defineApp({ ...ALL, ...app }), ...o });
 const as = (t, id, c) => t.auth.verify(t.requestAs(id, c));
@@ -82,7 +82,7 @@ test('通知：範圍、scope、重送、上限', async () => {
   await assert.rejects(t.notify.send({ ...n, idempotencyKey: 'b' }), code('rate_limited'));
   await assert.rejects(t.notify.send({ ...n, to: { kind: 'everyone' } }), code('outside_managed_range'));
   await assert.rejects(t.notify.send({ ...n, onBehalfOf: undefined }), code('invalid_argument'));
-  const u = make({}, { scopes: ['notify.send'] });
+  const u = make({}, { scopes: { 'notify.send': '測試用' } });
   await assert.rejects(u.notify.send({ to: { kind: 'users', ids: ['facility-admin'] }, title: 'x', link: 'x', idempotencyKey: 'a', importance: 'high' }), code('missing_scope'));
 });
 test('動作：欄位檢查、重送只執行一次', async () => {
@@ -106,7 +106,7 @@ test('SDK 裡只用角色稱呼，不寫人名', () => {
     assert.doesNotMatch(readFileSync(new URL('../' + f, import.meta.url), 'utf8'), /Richard|\bSP\b|\bJ\b|林雅婷|阮氏芳|王小明|許文雯/, f);
 });
 test('清單寫錯當場報錯；正式版入口尚未完成', () => {
-  for (const x of [{ app: 'Bad Name' }, { summary: '' }, { scopes: ['nope'] }, { events: { publishes: ['posted'] } }])
+  for (const x of [{ app: 'Bad Name' }, { summary: '' }, { scopes: { nope: '測試用' } }, { scopes: ['notify.send'] }, { scopes: undefined }, { scopes: { 'notify.send': ' ' } }, { events: { publishes: ['posted'] } }])
     assert.throws(() => sdk.defineApp({ ...ALL, ...x }), code('invalid_argument'));
   assert.throws(() => createTwsp({ app: ALL }), code('not_implemented'));
 });

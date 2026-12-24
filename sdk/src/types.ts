@@ -49,7 +49,8 @@ export interface AppManifest {
   owner: AppOwner;
   /** 服務會處理的最高保密等級。 */
   classification: Classification;
-  scopes: readonly Scope[];
+  /** 要用的權限與用途，例如 `{ 'notify.send': '停電前通知受影響的同仁' }`。用途就是使用者與審查者看到的文字。 */
+  scopes: Readonly<Partial<Record<Scope, string>>>;
   surfaces: readonly Surface[];
   events?: {
     /** 只能發布自己領域的事件：`evt.<領域>.<物件>.<動作過去式>`。 */

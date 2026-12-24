@@ -19,7 +19,7 @@
 5. 發給部門或全員前先呼叫 `directory.previewAudience`；`notify.send` 要帶 `onBehalfOf`；超過 5,000 人時，這個人要先完成多因素驗證。判斷能不能發布時，用 `authz.check(session, 'publish', object, { audience })`。
 6. 通知與動作都要給 `idempotencyKey`，同一件事重送時用同一個值，內容不同就換一個。
 7. 通知標題不要放機密內容。
-8. 要用的 scope 與事件，先寫進 `defineApp`。`owner` 填單位代碼、至少兩位維護者的員工編號與支援窗口；不知道代碼就問使用者，不要自己編。
+8. 要用的 scope 與事件，先寫進 `defineApp`；每個 scope 都要寫一句用途，使用者會直接看到。`owner` 填單位代碼、至少兩位維護者的員工編號與支援窗口；不知道代碼就問使用者，不要自己編。
 9. 不要自己另寫登入、權限、通知或稽核。SDK 沒有的能力，回報給平台團隊，不要繞過。
 10. 出錯時讀 `TwspError` 的 `hint`，它會寫明怎麼改。API 直接回傳 `error.toProblem()`。
 
@@ -35,7 +35,7 @@ const app = defineApp({
   summary: '歲修停電的時間、範圍與注意事項',
   owner: { unit: 'U-30112', maintainers: ['E-100231', 'E-100587'], support: '廠務服務台' },
   classification: 'department',
-  scopes: ['announcement.read'],
+  scopes: { 'announcement.read': '顯示你看得到的歲修公告' },
   surfaces: ['full-page'],
 });
 const twsp = createMock({ app });
