@@ -11,4 +11,8 @@
 
 `index.html` 有合併衝突時，只解決 `src/` 的衝突，再重新執行 `build.py`。
 
+`sdk/` 是另一頁（`/sdk/`），不經過 `build.py`：改完執行 `cd sdk && npm ci && npm test`，`dist/` 一起 commit，也要加一筆更新紀錄。SDK 裡一律用角色稱呼（PM、EM、廠務行政），不寫人名。架構圖是 `sdk/architecture.svg`。
+
+檢查沒過就不要推。推送要和檢查分開執行，不要串在同一個指令裡。更新紀錄的時間用當下的台北時間。
+
 不要新增 `CNAME`，不要把 Pages 的 Source 改回 branch。這個 repo 是公開的，只放示意資料。

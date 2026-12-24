@@ -1,4 +1,4 @@
-export type ErrorCode = 'unauthenticated' | 'missing_scope' | 'outside_managed_range' | 'invalid_argument' | 'not_found' | 'rate_limited' | 'not_implemented';
+export type ErrorCode = 'unauthenticated' | 'missing_scope' | 'mfa_required' | 'outside_managed_range' | 'invalid_argument' | 'not_found' | 'rate_limited' | 'not_implemented';
 /** SDK 只丟這一種錯誤。`hint` 直接寫下一步怎麼改，給人看，也給 AI 看。 */
 export declare class TwspError extends Error {
     readonly code: ErrorCode;

@@ -1,5 +1,5 @@
 import type { AppManifest, RequestContext, Twsp, User } from './types.js';
-/** 示意人物。 */
+/** 示意角色，不是真實人物。 */
 export declare const MOCK_USERS: readonly User[];
 export interface AuditEntry {
     what: string;

@@ -18,7 +18,7 @@ function lastFor(id){var x=LAST[id];if(ALL&&(!x||ALL.t>x.t))return ALL;return x}
 function ids(s){return [].concat(s[0])}
 TOPICS.forEach(function(t){t.screens.forEach(function(s){ids(s).forEach(function(id){(TOP[id]=TOP[id]||[]).indexOf(t.id)<0&&TOP[id].push(t.id)})})});
 /* 頂部導覽：最近一次（不含本輔助資訊）更新動到的畫面加藍點 */
-var latest=LOG.filter(function(x){return x.topic!=='meta'})[0];
+var latest=LOG.filter(function(x){return x.topic!=='meta'&&x.added.length+x.changed.length})[0];
 var fresh={};if(latest)latest.added.concat(latest.changed).forEach(function(id){fresh[id]=1});
 document.querySelectorAll('.top nav a').forEach(function(a){var id=(a.getAttribute('href')||'').slice(1);if(fresh[id]){var d=document.createElement('i');d.className='mt-dot';d.title='最近更新：'+latest.t;a.appendChild(d)}});
 /* 議題目錄 */

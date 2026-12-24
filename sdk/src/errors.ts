@@ -1,6 +1,7 @@
 export type ErrorCode =
   | 'unauthenticated'
   | 'missing_scope'
+  | 'mfa_required'
   | 'outside_managed_range'
   | 'invalid_argument'
   | 'not_found'
@@ -8,7 +9,7 @@ export type ErrorCode =
   | 'not_implemented';
 
 const STATUS: Record<ErrorCode, number> = {
-  unauthenticated: 401, missing_scope: 403, outside_managed_range: 403, invalid_argument: 400,
+  unauthenticated: 401, missing_scope: 403, mfa_required: 403, outside_managed_range: 403, invalid_argument: 400,
   not_found: 404, rate_limited: 429, not_implemented: 501,
 };
 

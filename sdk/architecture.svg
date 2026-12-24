@@ -60,7 +60,7 @@
 <text x="40" y="574" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">都要經過</text>
 <rect x="188" y="512" width="1378" height="52" rx="8" fill="#14171C" stroke="#14171C" stroke-width="1"/>
 <text x="206" y="544" font-size="16" font-weight="600" fill="#fff" text-anchor="start">檢查身分、權限範圍與流量，並留下稽核紀錄</text>
-<text x="1548" y="544" font-size="16" font-weight="400" fill="#fff" text-anchor="end">不用 SDK 也繞不過去</text>
+<text x="1548" y="544" font-size="16" font-weight="400" fill="#fff" text-anchor="end">不用 SDK 也繞不過去　　負責團隊：待指定</text>
 <text x="40" y="620" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">平台服務</text>
 <text x="40" y="644" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">在背後執行，</text>
 <text x="40" y="664" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">可以更換實作</text>
@@ -68,7 +68,7 @@
 <text x="222" y="622" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">SSO、授權服務</text>
 <text x="222" y="650" font-size="15.5" font-weight="400" fill="#3F4654" text-anchor="start">中斷時一律拒絕</text>
 <text x="214" y="714" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">要先有</text>
-<text x="214" y="742" font-size="17" font-weight="700" fill="#2A4FD7" text-anchor="start">不等別欄，最先交付</text>
+<text x="214" y="742" font-size="17" font-weight="700" fill="#2A4FD7" text-anchor="start">和 core 一起最先交付</text>
 <rect x="483" y="586" width="238" height="92" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
 <text x="497" y="622" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">平台殼層</text>
 <text x="497" y="650" font-size="15.5" font-weight="400" fill="#3F4654" text-anchor="start">側欄、header、頁面載入</text>
@@ -90,11 +90,11 @@
 <text x="1314" y="714" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">要先有</text>
 <text x="1314" y="742" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">iam、API 閘道、NATS</text>
 <text x="40" y="714" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">先後依賴</text>
-<text x="40" y="738" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">需要別人先</text>
-<text x="40" y="758" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">交付的介面</text>
+<text x="40" y="738" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">五段都要先有</text>
+<text x="40" y="758" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">core，另外還要</text>
 <text x="40" y="828" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">底座</text>
-<text x="40" y="852" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">由其他專責</text>
-<text x="40" y="872" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">團隊提供</text>
+<text x="40" y="852" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">專責團隊提供；NATS</text>
+<text x="40" y="872" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">與 IM 也負責 core</text>
 <rect x="196" y="796" width="262" height="84" rx="12" fill="#fff" stroke="#9AA5BD" stroke-width="1" stroke-dasharray="5 4"/>
 <text x="214" y="832" font-size="17" font-weight="600" fill="#14171C" text-anchor="start">公司 IdP</text>
 <text x="214" y="858" font-size="17" font-weight="600" fill="#14171C" text-anchor="start">GAM</text>

@@ -1,5 +1,5 @@
 const STATUS = {
-    unauthenticated: 401, missing_scope: 403, outside_managed_range: 403, invalid_argument: 400,
+    unauthenticated: 401, missing_scope: 403, mfa_required: 403, outside_managed_range: 403, invalid_argument: 400,
     not_found: 404, rate_limited: 429, not_implemented: 501,
 };
 /** SDK 只丟這一種錯誤。`hint` 直接寫下一步怎麼改，給人看，也給 AI 看。 */

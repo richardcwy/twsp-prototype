@@ -16,8 +16,8 @@
 2. 每次讀寫前，在後端呼叫 `authz.check` 或 `authz.checkMany`；前端的 `useCan` 只決定畫面。
 3. `allowed` 是 false 就停止。`allowed` 是 true 時，也要照做 `obligations`（watermark、preview-only、auto-logout）。
 4. 清單用 `checkMany`，不要在迴圈裡呼叫 `check`。
-5. 發給部門或全員前先呼叫 `directory.previewAudience`；`notify.send` 要帶 `onBehalfOf`。
-6. 通知與動作都要給 `idempotencyKey`，同一件事重送時用同一個值。
+5. 發給部門或全員前先呼叫 `directory.previewAudience`；`notify.send` 要帶 `onBehalfOf`；超過 5,000 人時，這個人要先完成多因素驗證。判斷能不能發布時，用 `authz.check(session, 'publish', object, { audience })`。
+6. 通知與動作都要給 `idempotencyKey`，同一件事重送時用同一個值，內容不同就換一個。
 7. 通知標題不要放機密內容。
 8. 要用的 scope 與事件，先寫進 `defineApp`。
 9. 不要自己另寫登入、權限、通知或稽核。SDK 沒有的能力，回報給平台團隊，不要繞過。
@@ -39,7 +39,7 @@ const app = defineApp({
   surfaces: ['full-page'],
 });
 const twsp = createMock({ app });
-const session = await twsp.auth.verify(twsp.requestAs('ruan'));
+const session = await twsp.auth.verify(twsp.requestAs('operator'));
 const decision = await twsp.authz.check(session, 'read', 'announcement:1228');
 if (!decision.allowed) throw new Error(decision.message);
 ```
@@ -48,4 +48,4 @@ if (!decision.allowed) throw new Error(decision.message);
 
 - [型別定義](dist/types.d.ts)
 - [可執行的範例](examples.js)
-- [mock 的人物與規則](src/mock.ts)
+- [mock 的角色與規則](src/mock.ts)

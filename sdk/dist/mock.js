@@ -1,33 +1,34 @@
 /**
  * 記憶體裡的 mock。不連任何真實系統，重新建立就還原。
- * 授權規則照〈公告服務權限情境〉的情境表；人名、部門與數字都是示意。
+ * 授權規則照〈公告服務權限情境〉的情境表；角色、部門與數字都是示意。
  */
 import { defineAction } from './define.js';
 import { TwspError } from './errors.js';
+/** `count` 含子部門，`own` 只算直屬；沒寫 `own` 代表沒有子部門。 */
 const DEPTS = {
-    all: { name: '全公司', count: 100000 },
-    hsinchu: { name: '新竹廠', parent: 'all', count: 8000 },
+    all: { name: '全公司', count: 100000, own: 50 },
+    hsinchu: { name: '新竹廠', parent: 'all', count: 8000, own: 120 },
     'hsinchu-facility': { name: '新竹廠 廠務課', parent: 'hsinchu', count: 60 },
     'hsinchu-fab3': { name: '新竹三廠 B 線', parent: 'hsinchu', count: 320 },
     taichung: { name: '台中廠', parent: 'all', count: 6500 },
-    hq: { name: '台北總部', parent: 'all', count: 1800 },
+    hq: { name: '台北總部', parent: 'all', count: 1800, own: 40 },
     finance: { name: '財務部', parent: 'hq', count: 140 },
     comms: { name: '企業溝通部', parent: 'hq', count: 25 },
 };
 const person = (id, name, departmentId) => ({ id, name, departmentId, departmentName: DEPTS[departmentId].name, active: true });
-/** 示意人物。 */
+/** 示意角色，不是真實人物。 */
 export const MOCK_USERS = [
-    person('lin', '林雅婷', 'hsinchu-facility'),
-    person('ruan', '阮氏芳', 'hsinchu-fab3'),
-    person('wang', '王小明', 'finance'),
-    person('hsu', '許文雯', 'comms'),
+    person('facility-admin', '廠務行政', 'hsinchu-facility'),
+    person('operator', '產線同仁', 'hsinchu-fab3'),
+    person('finance-staff', '財務同仁', 'finance'),
+    person('comms-admin', '企業溝通管理員', 'comms'),
 ];
 /** 誰能發給哪個範圍。 */
-const MANAGES = { lin: 'hsinchu', hsu: 'all' };
+const MANAGES = { 'facility-admin': 'hsinchu', 'comms-admin': 'all' };
 const RESOURCES = {
-    'announcement:1228': { title: '12/28 新竹二廠歲修停電通知', classification: 'department', owner: 'lin', viewers: 'hsinchu' },
-    'announcement:0101': { title: '2027 年行事曆公告', classification: 'public', owner: 'hsu', viewers: 'all' },
-    'announcement:0900': { title: '年度預算調整說明', classification: 'confidential', owner: 'hsu', viewers: 'hq' },
+    'announcement:1228': { title: '12/28 新竹二廠歲修停電通知', classification: 'department', owner: 'facility-admin', viewers: 'hsinchu' },
+    'announcement:0101': { title: '2027 年行事曆公告', classification: 'public', owner: 'comms-admin', viewers: 'all' },
+    'announcement:0900': { title: '年度預算調整說明', classification: 'confidential', owner: 'comms-admin', viewers: 'hq' },
 };
 const MFA_THRESHOLD = 5000;
 const MAX_DEPTH = 5;
@@ -39,15 +40,38 @@ const within = (dept, root) => {
 };
 const deny = (reason, message, requestAccessUrl) => ({ allowed: false, reason, message, obligations: [], ...(requestAccessUrl ? { requestAccessUrl } : {}) });
 const allow = (...obligations) => ({ allowed: true, reason: 'allowed', message: '允許', obligations });
-function decide(s, { action, object, recipientCount }) {
+const RANK = { public: 0, department: 1, confidential: 2 };
+/** 能不能發給這些人、大約幾人。通知與發布都用這一支，規則才不會各寫各的。 */
+function audienceOf(user, a) {
+    if (a.kind === 'users') {
+        const missing = a.ids.filter(i => !MOCK_USERS.some(u => u.id === i));
+        return missing.length || !a.ids.length
+            ? { allowed: false, estimatedCount: 0, label: '指定人員', message: missing.length ? `查無此人：${missing.join('、')}` : '沒有指定任何人' }
+            : { allowed: true, estimatedCount: new Set(a.ids).size, label: '指定人員', message: '可以發送' };
+    }
+    const id = a.kind === 'everyone' ? 'all' : a.id, d = DEPTS[id];
+    if (!d)
+        return { allowed: false, estimatedCount: 0, label: id, message: `沒有這個部門：${id}` };
+    const root = user && MANAGES[user.id], ok = !!root && within(id, root);
+    const n = a.kind === 'department' && !a.includeChildren ? d.own ?? d.count : d.count;
+    return { allowed: ok, estimatedCount: n, label: d.name, message: ok ? '可以發送' : `${d.name}不在你的管理範圍內` };
+}
+const needsMfa = (count, c) => count > MFA_THRESHOLD && c.authStrength !== 'mfa';
+const MFA_MESSAGE = `發給超過 ${MFA_THRESHOLD.toLocaleString('en-US')} 人，需要先完成多因素驗證`;
+function decide(s, { action, object, audience }, ceiling) {
     const { user, context: c } = s;
     if (c.network === 'unknown' || c.device === 'unknown')
         return deny('context_unknown', '無法確認你的網路或裝置，所以先不開放');
     if (action === 'publish') {
         if (!MANAGES[user.id])
             return deny('no_relation', '你沒有發布公告的權限');
-        if ((recipientCount ?? 0) > MFA_THRESHOLD && c.authStrength !== 'mfa')
-            return deny('mfa_required', `發給超過 ${MFA_THRESHOLD.toLocaleString('en-US')} 人，需要先完成多因素驗證`);
+        if (!audience)
+            return deny('audience_required', '要先指明發給誰，才能判斷');
+        const a = audienceOf(user, audience);
+        if (!a.allowed)
+            return deny('outside_managed_range', a.message);
+        if (needsMfa(a.estimatedCount, c))
+            return deny('mfa_required', MFA_MESSAGE);
         return allow();
     }
     const r = RESOURCES[object];
@@ -55,6 +79,8 @@ function decide(s, { action, object, recipientCount }) {
     // 物件不存在與沒有權限回同一個結果，避免被用來探測有哪些物件
     if (!r || !(owner || within(user.departmentId, r.viewers)))
         return deny('no_relation', '你沒有權限看這份內容', `/access-request?object=${object}`);
+    if (RANK[r.classification] > RANK[ceiling])
+        return deny('app_classification', '這個服務沒有申請處理這個保密等級的內容');
     if (action === 'edit')
         return owner ? allow() : deny('no_relation', '只有擁有者可以編輯');
     if (r.classification === 'public')
@@ -95,19 +121,6 @@ export function createMock({ app, authzDown = false, notifyLimit = 100 }) {
             throw new TwspError('unauthenticated', '這不是平台驗證過的身分', '用 await twsp.auth.verify(request) 取得 session，不要自己組物件');
     };
     const bad = (m, h) => new TwspError('invalid_argument', m, h);
-    const preview = (s, a) => {
-        if (a.kind === 'users') {
-            const missing = a.ids.filter(i => !MOCK_USERS.some(u => u.id === i));
-            return missing.length || !a.ids.length
-                ? { allowed: false, estimatedCount: 0, label: '指定人員', message: missing.length ? `查無此人：${missing.join('、')}` : '沒有指定任何人' }
-                : { allowed: true, estimatedCount: new Set(a.ids).size, label: '指定人員', message: '可以發送' };
-        }
-        const id = a.kind === 'everyone' ? 'all' : a.id, d = DEPTS[id];
-        if (!d)
-            return { allowed: false, estimatedCount: 0, label: id, message: `沒有這個部門：${id}` };
-        const root = MANAGES[s.user.id], ok = !!root && within(id, root);
-        return { allowed: ok, estimatedCount: d.count, label: d.name, message: ok ? '可以發送' : `${d.name}不在你的管理範圍內` };
-    };
     const emit = async (type, data, depth, source = app.app) => {
         const e = { id: `evt-${++seq}`, type, source, time: new Date().toISOString(), data, depth };
         log(`事件 ${type}`, source, `第 ${depth} 層`);
@@ -146,13 +159,15 @@ export function createMock({ app, authzDown = false, notifyLimit = 100 }) {
             if (typeof v !== p.type)
                 throw bad(`欄位 ${k} 應該是 ${p.type}`, p.description);
         }
-        const slot = `${id}|${key}`;
-        if (done.has(slot)) {
+        const slot = `${id}|${key}`, same = JSON.stringify(input), old = done.get(slot);
+        if (old && old.same !== same)
+            throw bad('這個 idempotencyKey 已經用在不同的輸入', '輸入不同時，換一個值');
+        if (old) {
             log(`動作 ${id}`, app.app, '重送，沒有再執行');
-            return done.get(slot);
+            return old.out;
         }
         const out = await a.run(input, { idempotencyKey: key });
-        done.set(slot, out);
+        done.set(slot, { same, out });
         log(`動作 ${id}`, app.app, '完成');
         await emit(`evt.${id.split('.')[0]}.action.completed`, { action: id }, depth + 1, 'platform');
         return out;
@@ -176,7 +191,7 @@ export function createMock({ app, authzDown = false, notifyLimit = 100 }) {
             async checkMany(s, inputs) {
                 real(s);
                 return inputs.map(i => {
-                    const d = authzDown ? deny('authz_unavailable', '目前無法確認權限，請稍後再試') : decide(s, i);
+                    const d = authzDown ? deny('authz_unavailable', '目前無法確認權限，請稍後再試') : decide(s, i, app.classification);
                     log(`權限 ${i.action} ${i.object}`, s.user.name, d.allowed ? ['允許', ...d.obligations].join('，') : `拒絕（${d.reason}）`);
                     return d;
                 });
@@ -192,7 +207,7 @@ export function createMock({ app, authzDown = false, notifyLimit = 100 }) {
                 return u;
             },
             async searchUsers(s, q) { real(s); scope('iam.directory.read'); return MOCK_USERS.filter(u => u.name.includes(q) || u.departmentName.includes(q)); },
-            async previewAudience(s, a) { real(s); scope('iam.directory.read'); return preview(s, a); },
+            async previewAudience(s, a) { real(s); scope('iam.directory.read'); return audienceOf(s.user, a); },
         },
         notify: {
             async send(n) {
@@ -205,21 +220,28 @@ export function createMock({ app, authzDown = false, notifyLimit = 100 }) {
                     real(n.onBehalfOf);
                 if (n.to.kind !== 'users' && !n.onBehalfOf)
                     throw bad('發給部門或全員時要指明是誰發的', '加上 onBehalfOf: session，平台會檢查他的管理範圍');
-                const p = preview(n.onBehalfOf, n.to);
+                const p = audienceOf(n.onBehalfOf?.user, n.to);
                 if (!p.allowed) {
                     log(`通知「${n.title}」`, n.onBehalfOf?.user.name ?? app.app, `拒絕：${p.message}`);
                     throw n.to.kind === 'users' ? bad(p.message, '先用 directory.searchUsers 找到代號')
                         : new TwspError('outside_managed_range', p.message, '改選範圍內的對象，或先用 directory.previewAudience 確認');
                 }
+                if (n.onBehalfOf && needsMfa(p.estimatedCount, n.onBehalfOf.context)) {
+                    log(`通知「${n.title}」`, n.onBehalfOf.user.name, '拒絕：需要多因素驗證');
+                    throw new TwspError('mfa_required', MFA_MESSAGE, '請使用者完成多因素驗證，再用新的 session 重送');
+                }
+                const { onBehalfOf: _who, idempotencyKey: _key, ...content } = n, same = JSON.stringify(content);
                 const old = sent.get(n.idempotencyKey);
+                if (old && old.same !== same)
+                    throw bad('這個 idempotencyKey 已經用在另一則通知', '內容或對象不同時，換一個值');
                 if (old) {
                     log(`通知「${n.title}」`, app.app, '重送，沒有再發');
-                    return { ...old, duplicate: true };
+                    return { id: old.id, acceptedCount: old.acceptedCount, duplicate: true };
                 }
                 if (sent.size >= notifyLimit)
                     throw new TwspError('rate_limited', '通知超過上限，這一則沒有送出', '合併成摘要再發，或申請提高上限');
                 const r = { id: `ntf-${++seq}`, acceptedCount: p.estimatedCount };
-                sent.set(n.idempotencyKey, r);
+                sent.set(n.idempotencyKey, { ...r, same });
                 log(`通知「${n.title}」`, n.onBehalfOf?.user.name ?? app.app, `已受理，約 ${p.estimatedCount.toLocaleString('en-US')} 人`);
                 return { ...r, duplicate: false };
             },

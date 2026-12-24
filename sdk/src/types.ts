@@ -90,6 +90,9 @@ export type DecisionReason =
   | 'classification_policy'
   | 'context_policy'
   | 'context_unknown'
+  | 'app_classification'
+  | 'outside_managed_range'
+  | 'audience_required'
   | 'mfa_required'
   | 'authz_unavailable';
 
@@ -106,8 +109,8 @@ export interface Decision {
 export interface CheckInput {
   action: AuthzAction;
   object: ObjectRef;
-  /** 發布時的接收人數，超過門檻會要求 MFA。 */
-  recipientCount?: number;
+  /** `publish` 必填。平台自己估算人數並檢查管理範圍，不採信呼叫端給的數字。 */
+  audience?: Audience;
 }
 
 export interface AuthzApi {
@@ -115,7 +118,7 @@ export interface AuthzApi {
    * 這個人現在能不能對這個物件做這件事。
    * 不允許時回傳 `allowed: false`，不丟錯；授權服務沒回應時也回傳不允許。
    */
-  check(session: Session, action: AuthzAction, object: ObjectRef, options?: { recipientCount?: number }): Promise<Decision>;
+  check(session: Session, action: AuthzAction, object: ObjectRef, options?: { audience?: Audience }): Promise<Decision>;
   /** 一次判斷多筆，結果順序與輸入相同。清單畫面一律用這支，不要在迴圈裡呼叫 `check`。 */
   checkMany(session: Session, inputs: readonly CheckInput[]): Promise<Decision[]>;
 }
@@ -154,9 +157,9 @@ export interface NotificationInput {
   /** 只表達重要程度；要不要彈窗由平台與使用者設定決定。`high` 需要 `notify.high`。 */
   importance?: 'normal' | 'high';
   link: string;
-  /** 同一件事重送時用同一個值，使用者只會收到一次。 */
+  /** 同一件事重送時用同一個值，使用者只會收到一次。內容或對象不同時不能共用，會丟錯。 */
   idempotencyKey: string;
-  /** 對象是部門或全員時必填，用來檢查管理範圍。 */
+  /** 對象是部門或全員時必填，用來檢查管理範圍；超過 5,000 人時，這個人還要先完成多因素驗證。 */
   onBehalfOf?: Session;
 }
 
