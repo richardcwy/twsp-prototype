@@ -29,7 +29,7 @@ var TOPICS=[
  {id:'rd-home',name:'RD 首頁：半導體研發情境',status:'設計稿',sum:'RD 是半導體製造的研發人員：首頁集中量測、實驗、論文與研究成果，並把資料分級寫在畫面上。',
   screens:[['s-rd','側欄釘選「研發」（燒瓶圖示）；待辦（量測判讀、DOE 審查、對外發表審查、機台預約）、我的實驗、最新量測表（機密標籤）、論文與研究成果、研發常用、用程式分析量測資料']],
   docs:[['設計更新：RD 首頁半導體研發情境','docs/design/2026-12-20-rd-semiconductor.md']]},
- {id:'capabilities',name:'Platform Philosophy',status:'討論稿 v0.15',sum:'TW$P 平台的高層次設計準則：15 項能力、編號與依賴順序；細節展開在各能力章節。',
+ {id:'capabilities',name:'Platform Philosophy',status:'討論稿 v0.16',sum:'TW$P 平台的高層次設計準則：15 項能力、編號與依賴順序；細節展開在各能力章節。',
   screens:[['s-philosophy','15 項能力的分層（底座 → 開放層 → 共用服務）、橫跨各層的 8、12–15，以及 3-1／3-2、4-1／4-2 的拆分']],
   docs:[['TW$P Platform Philosophy','docs/TWSP Platform Philosophy.md'],['能力 2 事件：NATS 導入與混用準則','docs/能力 2 事件 NATS 導入與混用準則.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md'],['能力 4 開放 API（4-1）：安全閘道與共同貢獻','docs/能力 4 開放 API 安全閘道與共同貢獻.md'],['能力 4-2 Hooks：可掛載的自動化機制','docs/能力 4-2 Hooks 可掛載的自動化機制.md'],['能力 15 框架體驗：一致性與六家對照','docs/能力 15 框架體驗 一致性與六家對照.md']]},
  {id:'devtiers',name:'開發者分層（1st／2nd／3rd party）',status:'討論稿',sum:'誰在 TW$P 上開發、產出什麼、審查多嚴。',
