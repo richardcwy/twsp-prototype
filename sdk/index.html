@@ -122,7 +122,7 @@ return &lt;button disabled={!allowed} title={message}&gt;下載停電區域圖&l
 <button id="copy">複製這段話</button>
 
 <h2 id="decisions">這一版做的設計決定</h2>
-<p>都是建議，歡迎推翻。</p>
+<p>除標明「已定」者，都是建議，歡迎推翻。</p>
 <ol>
 <li><b>收成一個套件、四個入口（下一版會改）。</b>先前草案分成登入、權限判斷、目錄與群組三個套件；[2] v0.1 收成一個，讓人與 AI 都只有一個地方要找。討論後改為對外統稱 SDK、內部依能力分五段，見<a href="#arch">架構與分工</a>。</li>
 <li><b>權限判斷收 session，不收 user。</b>網路與裝置會改變結果，[3] 只傳使用者就少了一半的資訊。session 只能由 <code>auth.verify()</code> 產生。</li>
@@ -130,12 +130,14 @@ return &lt;button disabled={!allowed} title={message}&gt;下載停電區域圖&l
 <li><b>發給部門或全員時，必須指明是誰發的。</b>否則服務可以用自己的身分繞過發布者的管理範圍。通知與發布用同一套規則：超過 5,000 人，發送者要先完成多因素驗證。[3]</li>
 <li><b>錯誤都附上下一步怎麼改。</b>格式依能力 4 採用的 RFC 9457。[4]</li>
 <li><b>程式裡叫 actions，不叫 hooks。</b>避開 React Hooks，內部討論仍可稱 Hooks。[5]</li>
+<li><b>清單的負責團隊欄位，和服務註冊用同一份（已定）。</b>填單位代碼、至少兩位維護者與支援窗口。單位名稱由平台帶入，改組時不用改清單。[7]</li>
 </ol>
 
 <h2 id="open">待決定</h2>
 <div class="card"><table class="stack"><thead><tr><th scope="col">問題</th><th scope="col">要問誰</th><th scope="col">影響</th></tr></thead><tbody>
 <tr><td>後端先支援哪一種語言？v0.1 用 TypeScript 寫介面，不代表已選定</td><td data-l="要問誰">各服務團隊、EM</td><td data-l="影響">正式版的第一個實作</td></tr>
 <tr><td><code>core</code> 的範圍到哪裡？應用/服務清單與版本發佈也由 NATS 與 IM 團隊負責嗎？意見不同時誰決定？</td><td data-l="要問誰">NATS 與 IM 團隊、EM</td><td data-l="影響">五段能否維持同一套版本與格式</td></tr>
+<tr><td>跨部門專案小組沒有單位代碼，怎麼註冊？目前要先掛在其中一個單位</td><td data-l="要問誰">EM、GAM 團隊</td><td data-l="影響"><code>defineApp</code></td></tr>
 <tr><td>五段與 API 閘道各由哪個團隊負責？</td><td data-l="要問誰">EM 與各主管</td><td data-l="影響">交付順序與交界</td></tr>
 <tr><td>依部門發送的資料來源與即時更新</td><td data-l="要問誰">GAM 團隊</td><td data-l="影響"><code>directory</code>、<code>notify</code></td></tr>
 <tr><td>桌面 IM 能否提供系統通知接口？</td><td data-l="要問誰">IM 團隊</td><td data-l="影響"><code>notify</code></td></tr>
@@ -151,6 +153,7 @@ return &lt;button disabled={!allowed} title={message}&gt;下載停電區域圖&l
 <li>〈能力 4 開放 API〉，<code>notes/能力 4 開放 API 安全閘道與共同貢獻.md</code>；IETF，<a href="https://www.rfc-editor.org/rfc/rfc9457.html">RFC 9457</a>。</li>
 <li>〈能力 4-2 Hooks〉，<code>notes/能力 4-2 Hooks 可掛載的自動化機制.md</code>，第三、五、七節：四個出口、無限迴圈、命名。</li>
 <li>〈SDK 架構：上下分層，左右分團隊〉，<code>notes/SDK 架構 分層與團隊切分.md</code>。五段切分由 PM 於 2026-12-24 提出，套件名稱與交界為建議。</li>
+<li>〈設計更新：服務資訊與團隊揭露〉，<code>notes/設計更新 service-info.md</code>，三個時間點之一「註冊：交什麼」。2026-12-24 由 PM 定案採用。</li>
 </ol>
 <footer>v0.1 討論稿，2026-12-24。畫面中的角色與數字皆為示意。</footer>
 </main>
@@ -162,7 +165,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 const MODS = [
-  ['應用/服務清單', 'defineApp', '宣告負責團隊、權限範圍、事件與出現的位置', '2027 Q1'],
+  ['應用/服務清單', 'defineApp', '宣告負責單位、維護者、支援窗口、權限範圍、事件與出現的位置', '2027 Q1'],
   ['登入 auth', 'twsp.auth', '驗證請求，取得使用者與情境', '2027 Q1'],
   ['權限判斷 authz', 'twsp.authz', '這個人現在能不能做這件事', '2027 上半年'],
   ['目錄與對象 directory', 'twsp.directory', '查人、預估對象與管理範圍', '查人 2027 上半年；依部門要等 GAM'],

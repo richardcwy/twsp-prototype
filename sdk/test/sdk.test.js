@@ -6,7 +6,7 @@ import { createMock } from '@twsp/sdk/mock';
 import { createTwsp } from '@twsp/sdk/server';
 import { examples } from '../examples.js';
 
-const ALL = { app: 'demo', title: '示範', owner: '平台團隊', support: '服務台', classification: 'confidential', scopes: sdk.SCOPES,
+const ALL = { app: 'demo', title: '示範', summary: '測試用', owner: { unit: 'U-10020', maintainers: ['E-100045', 'E-100302'], support: '服務台' }, classification: 'confidential', scopes: sdk.SCOPES,
   surfaces: ['full-page'], events: { publishes: ['evt.demo.post.published'], subscribes: ['evt.demo.post.published', 'evt.todo.action.completed'] } };
 const make = (o = {}, app = {}) => createMock({ app: sdk.defineApp({ ...ALL, ...app }), ...o });
 const as = (t, id, c) => t.auth.verify(t.requestAs(id, c));
@@ -106,9 +106,17 @@ test('SDK 裡只用角色稱呼，不寫人名', () => {
     assert.doesNotMatch(readFileSync(new URL('../' + f, import.meta.url), 'utf8'), /Richard|\bSP\b|\bJ\b|林雅婷|阮氏芳|王小明|許文雯/, f);
 });
 test('清單寫錯當場報錯；正式版入口尚未完成', () => {
-  for (const x of [{ app: 'Bad Name' }, { owner: '' }, { scopes: ['nope'] }, { events: { publishes: ['posted'] } }])
+  for (const x of [{ app: 'Bad Name' }, { summary: '' }, { scopes: ['nope'] }, { events: { publishes: ['posted'] } }])
     assert.throws(() => sdk.defineApp({ ...ALL, ...x }), code('invalid_argument'));
   assert.throws(() => createTwsp({ app: ALL }), code('not_implemented'));
+});
+
+test('負責團隊：單位代碼、至少兩位維護者、支援窗口，缺一不可', () => {
+  const bad = o => assert.throws(() => sdk.defineApp({ ...ALL, owner: o }), code('invalid_argument'));
+  for (const o of [undefined, '平台團隊', {}]) bad(o);
+  for (const x of [{ unit: '平台團隊' }, { unit: undefined }, { maintainers: undefined }, { maintainers: 'E-100045' }, { maintainers: [] }, { maintainers: ['E-100045'] },
+    { maintainers: ['E-100045', 'E-100045'] }, { maintainers: ['E-100045', '某人'] }, { support: ' ' }]) bad({ ...ALL.owner, ...x });
+  assert.equal(sdk.defineApp(ALL).owner.unit, 'U-10020');
 });
 
 const Async = (async () => {}).constructor;

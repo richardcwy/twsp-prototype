@@ -4,6 +4,7 @@ import type { ActionDefinition, AppManifest, Scope, Surface, WidgetDefinition, W
 export const SCOPES: readonly Scope[] = ['iam.directory.read', 'notify.send', 'notify.high', 'calendar.items.read',
   'calendar.items.write', 'todo.write', 'announcement.read', 'announcement.publish'];
 export const SURFACES: readonly Surface[] = ['full-page', 'channel-tab', 'card', 'link-unfurl', 'widget', 'todo-item', 'calendar-item', 'ai-tool'];
+const UNIT = /^U-\d{5}$/, STAFF = /^E-\d{6}$/;
 const EVENT = /^evt(\.[a-z][a-z0-9-]*){3}$/;
 
 function need(ok: unknown, message: string, hint: string): asserts ok {
@@ -16,13 +17,19 @@ function checkScopes(scopes: readonly string[]) {
 /** 宣告應用/服務清單。寫錯時當場報錯，不用等到上架審查。 */
 export function defineApp(manifest: AppManifest): AppManifest {
   need(/^[a-z][a-z0-9-]*$/.test(manifest.app), `服務代號格式不對：${manifest.app}`, '用小寫英數與連字號，例如 shutdown-notice');
-  need(manifest.owner?.trim(), '缺少負責團隊', '填 owner，寫團隊名稱，不要寫個人');
-  need(manifest.support?.trim(), '缺少支援窗口', '填 support，寫使用者出問題時找誰');
+  need(manifest.summary?.trim(), '缺少一句話說明', '填 summary，會顯示在服務目錄');
+  const o = manifest.owner;
+  need(o && typeof o === 'object', '缺少負責團隊', "owner 要寫成 { unit, maintainers, support }，例如 { unit: 'U-20418', maintainers: ['E-100231', 'E-100587'], support: '廠務服務台' }");
+  need(UNIT.test(o.unit), `單位代碼格式不對：${o.unit}`, '填 owner.unit，用組織目錄裡的單位代碼，例如 U-20418，不要寫團隊名稱');
+  need(Array.isArray(o.maintainers), '缺少維護者', '填 owner.maintainers，至少兩位的員工編號');
+  for (const m of o.maintainers) need(STAFF.test(m), `員工編號格式不對：${m}`, 'owner.maintainers 填員工編號，例如 E-100231，不要寫姓名');
+  need(new Set(o.maintainers).size >= 2, '維護者至少要兩位', '在 owner.maintainers 加上另一位；同一個人只算一位');
+  need(o.support?.trim(), '缺少支援窗口', '填 owner.support，寫使用者出問題時找哪個窗口');
   checkScopes(manifest.scopes);
   for (const s of manifest.surfaces) need(SURFACES.includes(s), `沒有這個介面位置：${s}`, `可用的位置：${SURFACES.join('、')}`);
   for (const t of [...(manifest.events?.publishes ?? []), ...(manifest.events?.subscribes ?? [])])
     need(EVENT.test(t), `事件名稱格式不對：${t}`, '格式是 evt.<領域>.<物件>.<動作過去式>，例如 evt.announce.post.published');
-  return Object.freeze({ ...manifest });
+  return Object.freeze({ ...manifest, owner: Object.freeze({ ...o }) });
 }
 
 /** 宣告一個動作。登記後同時成為 API、SDK 方法、自動化步驟與 AI 工具。 */

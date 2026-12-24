@@ -27,16 +27,26 @@ export type Surface = 'full-page' | 'channel-tab' | 'card' | 'link-unfurl' | 'wi
 
 // ───────── 應用/服務清單 ─────────
 
+/** 誰負責這個應用/服務。欄位與註冊、審查、服務詳情共用同一份。 */
+export interface AppOwner {
+  /** 單位代碼，例如 `U-20418`，從組織目錄選。名稱由平台帶入，改組時自動更新。 */
+  unit: string;
+  /** 維護者的員工編號，例如 `E-100231`。至少兩位，才不會有人離開就沒人管。只給平台與內部查詢，不顯示給使用者。 */
+  maintainers: readonly [string, string, ...string[]];
+  /** 使用者出問題時找誰。寫窗口，不寫個人。 */
+  support: string;
+}
+
 /** 一份清單宣告服務是誰做的、要什麼權限、出現在哪裡。用 `defineApp()` 建立。 */
 export interface AppManifest {
   /** 服務代號，小寫英數與連字號。 */
   app: string;
   /** 顯示名稱。 */
   title: string;
-  /** 負責團隊。不能填個人。 */
-  owner: string;
-  /** 出問題時找誰。 */
-  support: string;
+  /** 一句話說明，會顯示在服務目錄。 */
+  summary: string;
+  /** 負責團隊。 */
+  owner: AppOwner;
   /** 服務會處理的最高保密等級。 */
   classification: Classification;
   scopes: readonly Scope[];

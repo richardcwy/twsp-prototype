@@ -2,8 +2,8 @@
 const APP = `const app = defineApp({
   app: 'shutdown-notice',
   title: '歲修通知',
-  owner: '新竹廠 廠務課',
-  support: '廠務服務台',
+  summary: '歲修停電的時間、範圍與注意事項',
+  owner: { unit: 'U-30112', maintainers: ['E-100231', 'E-100587'], support: '廠務服務台' },
   classification: 'department',
   scopes: ['iam.directory.read', 'notify.send', 'announcement.read',
     'calendar.items.read', 'calendar.items.write', 'todo.write'],
