@@ -22,7 +22,7 @@ var TOPICS=[
   docs:[['設計更新：行事曆','docs/design/2026-12-23-calendar.md'],['行事曆服務權限情境','docs/行事曆服務權限情境.md']]},
  {id:'onboarding',name:'Roadmap：共用服務上架路徑與首批服務',status:'討論稿 v0.1',sum:'新服務依同一條路上架；先做公告與最小版 Bug Report，用它們驗證這條路。',
   screens:[['s-onboarding','五個時段的平台交付、上架項目、首批服務與檢查點；三個候選服務的比較、公告第一版範圍與待決定']],
-  docs:[['Roadmap：共用服務上架路徑與首批服務','docs/Roadmap 共用服務上架路徑與首批服務.md'],['SP 平台架構文件','docs/SP 平台架構文件.md']]},
+  docs:[['Roadmap：共用服務上架路徑與首批服務','docs/Roadmap 共用服務上架路徑與首批服務.md'],['EM 平台架構文件','docs/SP 平台架構文件.md']]},
  {id:'ai-agent',name:'AI Agent 介面與確認規則',status:'設計稿',sum:'agent 每一步做了什麼都看得到，交辦的工作有地方追；確認規則依影響範圍分四級，由平台統一訂。',
   screens:[['s-agent','執行過程、交辦中的工作、最近對話與排程任務，以及「什麼時候要你確認」四級規則'],['s-agentref','五家 agent 在入口、背景工作、確認、治理四方面的對照，TW$P 借用與不借用的做法，附出處']],
   docs:[['AI Agent 各家對照與 TW$P 設計','docs/research/ai-agent-comparison.md'],['設計更新：AI Agent 參考各家改版','docs/design/2026-12-21-ai-agent.md']]},
