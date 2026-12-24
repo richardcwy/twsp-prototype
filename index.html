@@ -512,6 +512,32 @@ body{font-family:Inter,'Noto Sans TC',sans-serif;background:#F5F6F8;color:#14171
 #s-onboarding .fig{overflow-x:auto;border:1px solid #E3E6EB;border-radius:12px;background:#F5F6F8;margin-top:20px}
 #s-onboarding ul{margin:12px 0 0;padding-left:20px;font-size:14px;line-height:1.8;color:#3F4654}
 @media (max-width:760px){#s-onboarding .wrap{padding:24px 16px 72px}#s-onboarding .two{grid-template-columns:minmax(0,1fr);gap:0}#s-onboarding .card{padding:18px 16px}}
+#s-backlog{margin:0;background:#F5F6F8}
+#s-backlog .wrap{font-family:Inter,'Noto Sans TC',sans-serif;color:#14171C;max-width:1280px;margin:0 auto;padding:32px 32px 72px;box-sizing:border-box}
+#s-backlog a{color:#2A4FD7;text-decoration:none}
+#s-backlog a:hover{color:#1D3BA8}
+#s-backlog .eb{font-size:13px;color:#2A4FD7;font-weight:600}
+#s-backlog h1{margin:8px 0 0;font-size:28px}
+#s-backlog h2{margin:0;font-size:18px}
+#s-backlog .lead{margin:10px 0 0;font-size:15px;line-height:1.7;color:#3F4654;max-width:820px}
+#s-backlog .p{margin:8px 0 0;font-size:14px;line-height:1.6;color:#5B6270}
+#s-backlog .card{background:#fff;border:1px solid #E3E6EB;border-radius:12px;padding:22px;margin-top:20px;min-width:0;box-sizing:border-box}
+#s-backlog .hd{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+#s-backlog .tag{font-size:12px;border-radius:6px;padding:2px 8px}
+#s-backlog .tag.o{background:#FEF3E2;color:#B45309}
+#s-backlog .tw{margin-top:14px;overflow-x:auto}
+#s-backlog table{width:100%;min-width:640px;border-collapse:collapse;font-size:14px;line-height:1.6}
+#s-backlog th,#s-backlog td{text-align:left;padding:10px 12px;border-bottom:1px solid #EEF0F3;vertical-align:top}
+#s-backlog thead th{background:#F7F8FA;color:#3F4654;font-weight:600;border-bottom:1px solid #E3E6EB}
+#s-backlog tbody th{font-weight:600;white-space:nowrap}
+#s-backlog .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#s-backlog .card>a{font-size:14px}
+#s-backlog ol{margin:12px 0;padding-left:22px;font-size:14px;line-height:1.8}
+#s-backlog .note{margin:24px 0 0;font-size:12px;color:#5B6270;line-height:1.6}
+#s-backlog .tag.n{background:#F0F2F5;color:#3F4654}
+#s-backlog h3{margin:20px 0 0;font-size:15px}
+#s-backlog ul{margin:8px 0 0;padding-left:22px;font-size:14px;line-height:1.8}
+@media (max-width:760px){#s-backlog .wrap{padding:24px 16px 72px}#s-backlog .two{grid-template-columns:minmax(0,1fr);gap:0}#s-backlog .card{padding:18px 16px}}
 #s-orgchannel{margin:0;background:#F5F6F8}
 #s-orgchannel a{color:#2A4FD7;text-decoration:none}
 #s-orgchannel a:hover{color:#1D3BA8}
@@ -951,7 +977,7 @@ body.nt-picking .screen.on{cursor:crosshair}
 </style>
 </head>
 <body>
-<header class="top"><b>W$ 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-desk"><span>更多服務</span>Support</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-team"><span>更多服務</span>團隊頁</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>共用群組</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-story"><span>設計準則</span>平台故事</a><a href="#s-philosophy"><span>設計準則</span>Platform Philosophy</a><a href="#s-onboarding"><span>Roadmap</span>上架路徑與首批服務</a><a href="#s-roadmap"><span>Roadmap</span>桌面與 Web 路線</a><a href="#s-sharedgroup"><span>設計說明</span>共用服務與群組</a><a href="sdk/"><span>設計說明</span>SDK v0.1（可試跑）</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-support"><span>設計說明</span>Support 入口方案</a><a href="#s-agentref"><span>設計說明</span>AI Agent 參考對照</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-uiref"><span>設計說明</span>競品介面對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
+<header class="top"><b>W$ 介面設計方案</b><nav aria-label="畫面"><a href="#s-agent"><span>核心服務</span>AI Agent</a><a href="#s-main"><span>核心服務</span>Dashboard</a><a href="#s-approval"><span>核心服務</span>簽核</a><a href="#s-task"><span>核心服務</span>待辦</a><a href="#s-chat"><span>核心服務</span>訊息</a><a href="#s-km"><span>核心服務</span>文件</a><a href="#s-drive"><span>核心服務</span>檔案</a><a href="#s-announce"><span>核心服務</span>公告</a><a href="#s-calendar"><span>核心服務</span>行事曆</a><a href="#s-widgets"><span>Dashboard</span>新增 widget</a><a href="#s-catalog"><span>更多服務</span>服務目錄</a><a href="#s-desk"><span>更多服務</span>Support</a><a href="#s-servicedetail"><span>更多服務</span>服務詳情與授權</a><a href="#s-team"><span>更多服務</span>團隊頁</a><a href="#s-fo"><span>FO</span>現場版（手機）</a><a href="#s-rd"><span>RD</span>RD 首頁</a><a href="#s-hr"><span>HR</span>人事異動</a><a href="#s-itconsole"><span>IT</span>服務上架主控台</a><a href="#s-channel"><span>頻道擁有者</span>共用群組</a><a href="#s-orgchannel"><span>頻道擁有者</span>組織頻道</a><a href="#s-story"><span>設計準則</span>平台故事</a><a href="#s-philosophy"><span>設計準則</span>Platform Philosophy</a><a href="#s-onboarding"><span>Roadmap</span>上架路徑與首批服務</a><a href="#s-roadmap"><span>Roadmap</span>桌面與 Web 路線</a><a href="#s-backlog"><span>Backlog</span>未確認的想法與需求</a><a href="#s-sharedgroup"><span>設計說明</span>共用服務與群組</a><a href="sdk/"><span>設計說明</span>SDK v0.1（可試跑）</a><a href="#s-devtiers"><span>設計說明</span>開發者分層</a><a href="#s-devcredit"><span>設計說明</span>功勞與能見度</a><a href="#s-navrules"><span>設計說明</span>側欄規則</a><a href="#s-support"><span>設計說明</span>Support 入口方案</a><a href="#s-agentref"><span>設計說明</span>AI Agent 參考對照</a><a href="#s-reference"><span>設計說明</span>參考對照</a><a href="#s-uiref"><span>設計說明</span>競品介面對照</a><a href="#s-topics"><span>導覽</span>議題目錄</a><a href="#s-changelog"><span>導覽</span>更新紀錄</a></nav><span class="note">畫面中的人名與數字皆為示意</span></header>
 <!-- ===== 共用框架：平台 header。全站只有這一份：搜尋、通知、個人選單 ===== -->
 <header id="twsp-head" aria-label="平台 header">
 <label class="hs"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="twsp-q" type="text" aria-label="搜尋或提問" placeholder="搜尋服務、文件、同事，或直接問 TW$P 助理"><kbd>Ctrl K</kbd></label>
@@ -3197,6 +3223,31 @@ body.nt-picking .screen.on{cursor:crosshair}
 <p style="margin:16px 0 0;font-size:12px;color:#5B6270">出處：〈桌面與 Web 發展策略〉討論稿 v0.2（2026-12-23），各項理由與參考來源見該文件的註腳。</p>
 </div>
 </section>
+<section class="screen" id="s-backlog" aria-label="Backlog">
+<div class="wrap">
+<div class="eb">Backlog · 持續更新</div>
+<h1>Backlog：未確認的想法與需求</h1>
+<p class="lead">有人提過、值得記下來的想法都收在這裡。列在這裡不代表要做，也不代表排進時程。</p>
+
+<section class="card" aria-labelledby="bl-a"><div class="hd"><h2 id="bl-a">清單</h2><span class="tag n">目前 1 項</span></div>
+<div class="tw"><table><thead><tr><th scope="col">編號</th><th scope="col">想法或需求</th><th scope="col">相關能力</th><th scope="col">提出日期</th><th scope="col">狀態</th></tr></thead><tbody><tr><th scope="row">B-01</th><td>類似 Airtable 的多維表格服務</td><td>5 共用服務、1-4 授權、4-2 Hooks、5-5 流程與表單</td><td>2026-12-24</td><td><span class="tag o">待評估</span></td></tr></tbody></table></div>
+<p class="p">狀態有四種：待評估、評估中、已採納、不做。已採納與不做的項目也留在清單裡，方便日後查原因。</p></section>
+
+<section class="card" aria-labelledby="bl-b"><div class="hd"><h2 id="bl-b">B-01 類似 Airtable 的多維表格服務</h2><span class="tag o">初步整理，尚未確認</span></div>
+<p class="p"><b>原始想法：</b>行事曆的事件、待辦的 task、申請單、公告，其實都是某種資料記載。平台是不是可以發展一個類似 Airtable 的服務？</p>
+<p class="p"><b>建議定位：</b>接住長尾需求的一項共用服務，不當行事曆、待辦、簽核、公告的共同底層。這些服務的資料長得像，難的地方各不相同。</p>
+<div class="two">
+<div><h3>可能的價值</h3><ul><li>接住不值得單獨開發的需求，例如設備借用、訪客登記、盤點清單</li><li>不用寫程式，就能沿用平台的登入、權限與稽核</li><li>同一種表被很多部門重複建立，就是該做成正式服務的訊號</li></ul></div>
+<div><h3>主要風險</h3><ul><li>自由建表後沒有人管：需要負責群組、保密等級、閒置封存</li><li>長大之後，要有轉成正式服務的門檻</li><li>欄位級與列級權限最難做，要先確認授權服務支援得了</li></ul></div>
+</div>
+<h3>放進 TW$P 的樣子</h3><ul><li>資料庫 → 資料表 → 紀錄，由<a href="#s-sharedgroup">共用群組</a>啟用，也能開在頻道分頁</li><li>紀錄異動接 Hooks，要核准送<a href="#s-approval">簽核</a>，要人做事就建<a href="#s-task">待辦</a></li><li>行事曆與待辦的資料可以引用進來看，不複製，權限由來源服務判斷</li></ul>
+<h3>評估前要回答</h3><ol><li>有哪些真實需求？先收集 3 到 5 張部門正在用的 Excel。</li><li>自建，還是採用現成產品？</li><li>和表單引擎的分界在哪裡？</li><li>何時做？建議排在 IAM 與 Hooks 之後。</li></ol></section>
+
+<section class="card" aria-labelledby="bl-c"><h2 id="bl-c">和其他頁面的分工</h2>
+<div class="tw"><table><thead><tr><th scope="col">放哪裡</th><th scope="col">收什麼</th></tr></thead><tbody><tr><th scope="row">Backlog</th><td>還沒決定要不要做的想法與需求</td></tr><tr><th scope="row"><a href="#s-philosophy">Platform Philosophy</a></th><td>已列入平台能力；做法還沒定的，記在文件的待決定事項</td></tr><tr><th scope="row"><a href="#s-onboarding">Roadmap</a></th><td>已經決定要做、正在排順序的項目</td></tr></tbody></table></div></section>
+<p class="note">完整內容與出處見<a href="https://github.com/richardcwy/TWSP/blob/main/docs/Backlog%20%E6%9C%AA%E7%A2%BA%E8%AA%8D%E7%9A%84%E6%83%B3%E6%B3%95%E8%88%87%E9%9C%80%E6%B1%82.md" target="_blank" rel="noopener">〈Backlog：未確認的想法與需求〉↗</a>（需要文件庫權限）。</p>
+</div>
+</section>
 <section class="screen" id="s-desk" aria-label="Support">
 <div class="dk">
 <div class="bar"><h1>Support<small>查詢、報案、提建議</small></h1><div class="seg" role="group" aria-label="切換視角"><button type="button" data-view="me" aria-pressed="true">我</button><button type="button" data-view="team" aria-pressed="false">負責團隊（示範）</button></div></div>
@@ -3900,6 +3951,7 @@ root.addEventListener('keydown',function(e){if(e.key==='Escape'&&(app.state.pop|
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.24-13',t:'2026-12-24 10:07',topic:'backlog',title:'新增 Backlog：未確認的想法與需求',added:['s-backlog'],changed:[],note:'頂部導覽新增「Backlog」類別，收還沒決定要不要做的想法與需求。第一項是 B-01 類似 Airtable 的多維表格服務，狀態為待評估。既有畫面沒有改動。'},
  {v:'2026.12.24-12',t:'2026-12-24 10:05',topic:'sdk',title:'更正 SDK 紀錄的時間',added:[],changed:[],note:'「core 由 NATS 與 IM 團隊負責」這筆的時間一度誤改，已還原為 09:51。畫面內容沒有改動。'},
  {v:'2026.12.24-11',t:'2026-12-24 09:56',topic:'serviceinfo',title:'新增團隊頁；服務詳情加上「關於這個服務」；平台故事改以說服為主',added:['s-team'],changed:['s-servicedetail','s-story','s-devcredit'],note:'誰做的、誰維護，改在服務註冊時登記，上線後在服務詳情與團隊頁查得到，做法參考 App Store。平台故事先講服務團隊為什麼值得上來，並加入平台方、開發者生態、服務運營方三方。功勞與能見度頁配合更新用詞。內容為討論稿，尚未定案。'},
  {v:'2026.12.24-10',t:'2026-12-24 09:56',topic:'capabilities',title:'能力 15 的三項決定',added:[],changed:['s-philosophy'],note:'子項固定為 15-1 體驗原則、15-2 共用框架、15-3 客群情境、15-4 六家對照；3-2 資訊架構維持在能力 3；不成立設計小組或委員會，改用開發套件的元件、範本與自動檢查引導。'},
@@ -3952,6 +4004,9 @@ var LOG=[
  {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
 ];
 var TOPICS=[
+ {id:'backlog',name:'Backlog：未確認的想法與需求',status:'持續更新',sum:'還沒決定要不要做的想法與需求，每項有固定編號與狀態；列在這裡不代表要做。',
+  screens:[['s-backlog','先看清單與狀態，再看 B-01 多維表格服務的初步整理與評估前要回答的問題']],
+  docs:[['Backlog：未確認的想法與需求','docs/Backlog 未確認的想法與需求.md']]},
  {id:'serviceinfo',name:'服務資訊與團隊揭露',status:'設計稿 v0.2',sum:'誰做的、誰維護、找誰，在服務註冊時登記，上線後在服務詳情與團隊頁查得到。',
   screens:[['s-servicedetail','右側「關於這個服務」：服務運營方、窗口、版本，展開看使用的共用零件'],['s-team','一個團隊的服務窗口、運營的服務與維護的零件']],
   docs:[['設計更新：服務資訊與團隊揭露','docs/design/2026-12-24-service-info.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md']]},
@@ -4430,7 +4485,7 @@ document.addEventListener('keydown',function(e){
 (function(){
 /* ===== nav groups：把頂部導覽依類別收進下拉選單 =====
    對照表：導覽連結 <span> 裡的類別 → 下拉選單名稱。沒列到的類別自成一組；DIRECT 裡的類別維持直接顯示。 */
-var MAP={'核心服務':'核心服務','Dashboard':'核心服務','更多服務':'服務目錄','FO':'客群畫面','RD':'客群畫面','HR':'客群畫面','IT':'客群畫面','頻道擁有者':'客群畫面','設計準則':'設計準則','Roadmap':'Roadmap','設計說明':'設計說明'};
+var MAP={'核心服務':'核心服務','Dashboard':'核心服務','更多服務':'服務目錄','FO':'客群畫面','RD':'客群畫面','HR':'客群畫面','IT':'客群畫面','頻道擁有者':'客群畫面','設計準則':'設計準則','Roadmap':'Roadmap','Backlog':'Backlog','設計說明':'設計說明'};
 var DIRECT={'導覽':1};
 var nav=document.querySelector('.top nav');if(!nav)return;
 var links=[].slice.call(nav.querySelectorAll(':scope > a'));
