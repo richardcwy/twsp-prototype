@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1004" font-family="Inter, 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif"><title>TW$P SDK 架構：上下分層，左右分團隊</title><rect width="1600" height="1004" fill="#F5F6F8"/><text x="40" y="62" font-size="32" font-weight="700" fill="#14171C" text-anchor="start">TW$P SDK 架構：上下分層，左右分團隊</text>
+<text x="40" y="96" font-size="17" font-weight="400" fill="#3F4654" text-anchor="start">每個團隊負責一整欄，從開發者使用的 SDK 到背後的平台服務。三條橫線由大家共用：core、API 閘道、底座。</text>
+<text x="40" y="152" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">服務</text>
+<text x="40" y="176" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">業務邏輯、資料</text>
+<text x="40" y="196" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">與技術自己決定</text>
+<rect x="196" y="126" width="1362" height="76" rx="12" fill="#fff" stroke="#E3E6EB" stroke-width="1"/>
+<rect x="208" y="142" width="238" height="44" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="327.0" y="170" font-size="17" font-weight="600" fill="#14171C" text-anchor="middle">公告</text>
+<rect x="483" y="142" width="238" height="44" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="602.0" y="170" font-size="17" font-weight="600" fill="#14171C" text-anchor="middle">行事曆</text>
+<rect x="758" y="142" width="238" height="44" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="877.0" y="170" font-size="17" font-weight="600" fill="#14171C" text-anchor="middle">待辦</text>
+<rect x="1033" y="142" width="238" height="44" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="1152.0" y="170" font-size="17" font-weight="600" fill="#14171C" text-anchor="middle">文件</text>
+<rect x="1308" y="142" width="238" height="44" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="1427.0" y="170" font-size="17" font-weight="600" fill="#14171C" text-anchor="middle">其他團隊的服務</text>
+<rect x="196" y="226" width="262" height="544" rx="14" fill="#F4F7FF" stroke="#2A4FD7" stroke-width="2"/>
+<text x="214" y="260" font-size="21" font-weight="700" fill="#2A4FD7" text-anchor="start">身分與權限</text>
+<text x="214" y="284" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">負責：IAM 團隊</text>
+<rect x="471" y="226" width="262" height="544" rx="14" fill="#fff" stroke="#9AA5BD" stroke-width="2"/>
+<text x="489" y="260" font-size="21" font-weight="700" fill="#14171C" text-anchor="start">前端框架</text>
+<text x="489" y="284" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">負責：前端框架團隊</text>
+<rect x="746" y="226" width="262" height="544" rx="14" fill="#fff" stroke="#9AA5BD" stroke-width="2"/>
+<text x="764" y="260" font-size="21" font-weight="700" fill="#14171C" text-anchor="start">Widget</text>
+<text x="764" y="284" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">負責：Widget 團隊</text>
+<rect x="1021" y="226" width="262" height="544" rx="14" fill="#fff" stroke="#9AA5BD" stroke-width="2"/>
+<text x="1039" y="260" font-size="21" font-weight="700" fill="#14171C" text-anchor="start">通知</text>
+<text x="1039" y="284" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">負責：通知團隊</text>
+<rect x="1296" y="226" width="262" height="544" rx="14" fill="#fff" stroke="#9AA5BD" stroke-width="2"/>
+<text x="1314" y="260" font-size="21" font-weight="700" fill="#14171C" text-anchor="start">Hooks</text>
+<text x="1314" y="284" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">負責：Hooks 團隊</text>
+<text x="40" y="336" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">SDK</text>
+<text x="40" y="360" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">開發者直接</text>
+<text x="40" y="380" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">使用的介面</text>
+<rect x="188" y="304" width="1378" height="52" rx="8" fill="#FFF6E8" stroke="#C98A2B" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="206" y="336" font-size="17" font-weight="600" fill="#8A5A0B" text-anchor="start" font-family="JetBrains Mono, monospace">core</text>
+<text x="268" y="336" font-size="16" font-weight="600" fill="#14171C" text-anchor="start">應用清單、共用型別、錯誤格式、版本一起發佈</text>
+<text x="1548" y="336" font-size="16" font-weight="700" fill="#8A5A0B" text-anchor="end">負責團隊：待指定</text>
+<text x="214" y="392" font-size="20" font-weight="600" fill="#2A4FD7" text-anchor="start" font-family="JetBrains Mono, monospace">iam</text>
+<text x="214" y="422" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">登入、取得身分</text>
+<text x="214" y="447" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">權限判斷</text>
+<text x="214" y="472" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">查人與部門</text>
+<text x="489" y="392" font-size="20" font-weight="600" fill="#14171C" text-anchor="start" font-family="JetBrains Mono, monospace">shell</text>
+<text x="489" y="422" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">React＋Module Federation</text>
+<text x="489" y="447" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">把服務頁面載入殼層</text>
+<text x="489" y="472" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">深連結、共用元件</text>
+<text x="764" y="392" font-size="20" font-weight="600" fill="#14171C" text-anchor="start" font-family="JetBrains Mono, monospace">widget</text>
+<text x="764" y="422" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">宣告 widget</text>
+<text x="764" y="447" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">五種標準資料形狀</text>
+<text x="764" y="472" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">本機預覽</text>
+<text x="1039" y="392" font-size="20" font-weight="600" fill="#14171C" text-anchor="start" font-family="JetBrains Mono, monospace">notify</text>
+<text x="1039" y="422" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">說明通知誰、什麼事</text>
+<text x="1039" y="447" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">多重要、連到哪裡</text>
+<text x="1314" y="392" font-size="20" font-weight="600" fill="#14171C" text-anchor="start" font-family="JetBrains Mono, monospace">automation</text>
+<text x="1314" y="422" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">宣告動作、訂閱事件</text>
+<text x="1314" y="447" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">一次登記，成為 API、</text>
+<text x="1314" y="472" font-size="16" font-weight="400" fill="#3F4654" text-anchor="start">SDK、自動化與 AI 工具</text>
+<text x="40" y="530" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">API 閘道</text>
+<text x="40" y="554" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">所有後端呼叫</text>
+<text x="40" y="574" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">都要經過</text>
+<rect x="188" y="512" width="1378" height="52" rx="8" fill="#14171C" stroke="#14171C" stroke-width="1"/>
+<text x="206" y="544" font-size="16" font-weight="600" fill="#fff" text-anchor="start">檢查身分、權限範圍與流量，並留下稽核紀錄</text>
+<text x="1548" y="544" font-size="16" font-weight="400" fill="#fff" text-anchor="end">不用 SDK 也繞不過去</text>
+<text x="40" y="620" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">平台服務</text>
+<text x="40" y="644" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">在背後執行，</text>
+<text x="40" y="664" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">可以更換實作</text>
+<rect x="208" y="586" width="238" height="92" rx="8" fill="#E4EBFD" stroke="none" stroke-width="1"/>
+<text x="222" y="622" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">SSO、授權服務</text>
+<text x="222" y="650" font-size="15.5" font-weight="400" fill="#3F4654" text-anchor="start">中斷時一律拒絕</text>
+<text x="214" y="714" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">要先有</text>
+<text x="214" y="742" font-size="17" font-weight="700" fill="#2A4FD7" text-anchor="start">不等別欄，最先交付</text>
+<rect x="483" y="586" width="238" height="92" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="497" y="622" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">平台殼層</text>
+<text x="497" y="650" font-size="15.5" font-weight="400" fill="#3F4654" text-anchor="start">側欄、header、頁面載入</text>
+<text x="489" y="714" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">要先有</text>
+<text x="489" y="742" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">iam</text>
+<rect x="758" y="586" width="238" height="92" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="772" y="622" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">Dashboard</text>
+<text x="772" y="650" font-size="15.5" font-weight="400" fill="#3F4654" text-anchor="start">外框、排版、AI 彙整</text>
+<text x="764" y="714" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">要先有</text>
+<text x="764" y="742" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">iam、shell</text>
+<rect x="1033" y="586" width="238" height="92" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="1047" y="622" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">通知中心</text>
+<text x="1047" y="650" font-size="15.5" font-weight="400" fill="#3F4654" text-anchor="start">限流、免打擾、去除重複</text>
+<text x="1039" y="714" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">要先有</text>
+<text x="1039" y="742" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">iam、IM 團隊</text>
+<rect x="1308" y="586" width="238" height="92" rx="8" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+<text x="1322" y="622" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">Hooks 執行器</text>
+<text x="1322" y="650" font-size="15.5" font-weight="400" fill="#3F4654" text-anchor="start">重試、防止無限迴圈</text>
+<text x="1314" y="714" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">要先有</text>
+<text x="1314" y="742" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">iam、API 閘道、NATS</text>
+<text x="40" y="714" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">先後依賴</text>
+<text x="40" y="738" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">需要別人先</text>
+<text x="40" y="758" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">交付的介面</text>
+<text x="40" y="828" font-size="18" font-weight="700" fill="#14171C" text-anchor="start">底座</text>
+<text x="40" y="852" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">由其他專責</text>
+<text x="40" y="872" font-size="14" font-weight="400" fill="#5B6270" text-anchor="start">團隊提供</text>
+<rect x="196" y="796" width="262" height="84" rx="12" fill="#fff" stroke="#9AA5BD" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="214" y="832" font-size="17" font-weight="600" fill="#14171C" text-anchor="start">公司 IdP</text>
+<text x="214" y="858" font-size="17" font-weight="600" fill="#14171C" text-anchor="start">GAM</text>
+<rect x="471" y="796" width="262" height="84" rx="12" fill="#fff" stroke="#9AA5BD" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="489" y="832" font-size="17" font-weight="600" fill="#14171C" text-anchor="start">公司 IM 桌面程式</text>
+<text x="489" y="858" font-size="15" font-weight="400" fill="#5B6270" text-anchor="start">（2027 下半年加上 Web）</text>
+<rect x="746" y="796" width="262" height="84" rx="12" fill="#fff" stroke="#9AA5BD" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="764" y="844" font-size="17" font-weight="600" fill="#14171C" text-anchor="start">沿用殼層</text>
+<rect x="1021" y="796" width="262" height="84" rx="12" fill="#fff" stroke="#9AA5BD" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="1039" y="832" font-size="17" font-weight="600" fill="#14171C" text-anchor="start">公司 IM</text>
+<text x="1039" y="858" font-size="15" font-weight="400" fill="#5B6270" text-anchor="start">（系統彈窗由它送出）</text>
+<rect x="1296" y="796" width="262" height="84" rx="12" fill="#fff" stroke="#9AA5BD" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="1314" y="844" font-size="17" font-weight="600" fill="#14171C" text-anchor="start">NATS</text>
+<rect x="40" y="906" width="1520" height="74" rx="12" fill="#fff" stroke="#E3E6EB" stroke-width="1"/>
+<text x="60" y="937" font-size="17" font-weight="700" fill="#14171C" text-anchor="start">交界要先講清楚</text>
+<text x="214" y="937" font-size="15.5" font-weight="400" fill="#3F4654" text-anchor="start">shell 管「怎麼載入與放在哪裡」，widget 管「資料長什麼樣子」。notify 送給人，automation 觸發程式；「事件發生後通知某人」是 automation 呼叫 notify。</text>
+<text x="214" y="963" font-size="14.5" font-weight="400" fill="#5B6270" text-anchor="start">團隊名稱為代稱，切分為建議，尚未定案。2026-12-24 討論稿</text></svg>

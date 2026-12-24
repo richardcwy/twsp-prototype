@@ -3826,6 +3826,7 @@ root.addEventListener('keydown',function(e){if(e.key==='Escape'&&(app.state.pop|
    之後每次更新 prototype：在 LOG 最前面加一筆；新議題加到 TOPICS。畫面本身不用改。 */
 var REPO='https://github.com/richardcwy/TWSP/blob/main/';
 var LOG=[
+ {v:'2026.12.24-7',t:'2026-12-24 09:43',topic:'sdk',title:'SDK 頁新增架構圖：上下分層，左右分團隊',added:[],changed:[],note:'SDK 依能力分成五段：身分與權限、前端框架、widget、通知、Hooks，每個團隊負責一整欄；core 的負責團隊待指定。圖在 /sdk/ 的「架構與分工」。切分為建議，尚未定案；v0.1 的程式沒有改動，既有畫面也沒有改動。'},
  {v:'2026.12.24-6',t:'2026-12-24 08:11',topic:'story',title:'平台故事新增「服務還是你的」與示範步驟',added:[],changed:['s-story'],note:'新增服務團隊保有成績、團隊與步調的三個承諾，以及公告、行事曆、第一個外部團隊的三步示範：做服務的同時留下共用模組。對 IT 團隊的開頭改掉「都做好了」的說法。內容為建議，尚未定案。'},
  {v:'2026.12.24-5',t:'2026-12-24 07:51',topic:'sdk',title:'新增 /sdk：SDK v0.1 的介面與 mock',added:[],changed:[],note:'網址後面加 /sdk/ 就能打開，頂部「設計說明」選單也有入口。登入、權限、通知、行事曆、自動化與 widget 收成一個套件，介面以 TypeScript 撰寫；五個情境可以在網頁上改程式並執行，另附給 AI 開發工具讀的規則。mock 不連任何真實系統，既有畫面沒有改動。'},
  {v:'2026.12.24-4',t:'2026-12-24 00:29',topic:'story',title:'頂部導覽新增「設計準則」；新增平台故事',added:['s-story'],changed:['s-philosophy'],note:'頂部導覽新增「設計準則」選單，Platform Philosophy 從「設計說明」移到這裡，只改類別標示，內容不變。新增平台故事（討論稿）：以 Security、Robustness、Functionality 的順序說明平台定位，附一個貫穿三層的案件情境與 Roadmap 對應。'},
@@ -3872,9 +3873,9 @@ var LOG=[
  {v:'2026.12.19-1',t:'2026-12-19 18:31',topic:'base',title:'初版上線',added:['s-main','s-catalog','s-servicedetail','s-approval','s-fo','s-rd','s-hr','s-itconsole','s-reference'],changed:[],note:'首頁工作台、服務目錄、服務詳情與授權、簽核詳情、四個客群畫面與參考對照，共 9 個畫面。'}
 ];
 var TOPICS=[
- {id:'sdk',name:'SDK v0.1：介面與 mock',status:'討論稿 v0.1',sum:'把共用能力收成一個套件，讓人和 AI 都走同一條路。從頂部「設計說明」選單的「SDK v0.1（可試跑）」進入。',
+ {id:'sdk',name:'SDK v0.1：介面與 mock',status:'討論稿 v0.1',sum:'對外統稱 SDK，內部依能力分成五段、各由一個團隊負責，讓人和 AI 都走同一條路。從頂部「設計說明」選單的「SDK v0.1（可試跑）」進入，架構圖也在那裡。',
   screens:[['s-devtiers','誰會用 SDK：1st、2nd、3rd party 三層開發者'],['s-onboarding','SDK 各項能力在上架路徑與時程裡的位置'],['s-announce','SDK 第一批範例取自公告的權限情境']],
-  docs:[['設計更新：SDK v0.1','docs/design/2026-12-24-sdk-v0.1.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md'],['能力 4-2 Hooks','docs/能力 4-2 Hooks 可掛載的自動化機制.md']]},
+  docs:[['SDK 架構：上下分層，左右分團隊','docs/SDK 架構 分層與團隊切分.md'],['設計更新：SDK v0.1','docs/design/2026-12-24-sdk-v0.1.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md'],['能力 4-2 Hooks','docs/能力 4-2 Hooks 可掛載的自動化機制.md']]},
  {id:'story',name:'平台故事：定位與敘事',status:'討論稿 v0.2',sum:'平台怎麼介紹自己：先放心（Security），再依賴（Robustness），然後好用（Functionality），並對回 Roadmap。',
   screens:[['s-story','一句話定位、三層順序、一個案件走過三層的情境、Roadmap 對應、給服務團隊的三個承諾與示範步驟'],['s-sharedgroup','故事裡「設定一次、各服務都生效」背後的共用群組']],
   docs:[['平台故事：TW$P 的定位與敘事','docs/平台故事 定位與敘事.md'],['TW$P Philosophy & Framework','docs/philosophy-and-framework.md']]},

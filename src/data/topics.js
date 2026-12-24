@@ -1,7 +1,7 @@
 var TOPICS=[
- {id:'sdk',name:'SDK v0.1：介面與 mock',status:'討論稿 v0.1',sum:'把共用能力收成一個套件，讓人和 AI 都走同一條路。從頂部「設計說明」選單的「SDK v0.1（可試跑）」進入。',
+ {id:'sdk',name:'SDK v0.1：介面與 mock',status:'討論稿 v0.1',sum:'對外統稱 SDK，內部依能力分成五段、各由一個團隊負責，讓人和 AI 都走同一條路。從頂部「設計說明」選單的「SDK v0.1（可試跑）」進入，架構圖也在那裡。',
   screens:[['s-devtiers','誰會用 SDK：1st、2nd、3rd party 三層開發者'],['s-onboarding','SDK 各項能力在上架路徑與時程裡的位置'],['s-announce','SDK 第一批範例取自公告的權限情境']],
-  docs:[['設計更新：SDK v0.1','docs/design/2026-12-24-sdk-v0.1.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md'],['能力 4-2 Hooks','docs/能力 4-2 Hooks 可掛載的自動化機制.md']]},
+  docs:[['SDK 架構：上下分層，左右分團隊','docs/SDK 架構 分層與團隊切分.md'],['設計更新：SDK v0.1','docs/design/2026-12-24-sdk-v0.1.md'],['能力 3 應用平台：共同開發框架與資訊架構','docs/能力 3 應用平台 共同開發框架與資訊架構.md'],['能力 4-2 Hooks','docs/能力 4-2 Hooks 可掛載的自動化機制.md']]},
  {id:'story',name:'平台故事：定位與敘事',status:'討論稿 v0.2',sum:'平台怎麼介紹自己：先放心（Security），再依賴（Robustness），然後好用（Functionality），並對回 Roadmap。',
   screens:[['s-story','一句話定位、三層順序、一個案件走過三層的情境、Roadmap 對應、給服務團隊的三個承諾與示範步驟'],['s-sharedgroup','故事裡「設定一次、各服務都生效」背後的共用群組']],
   docs:[['平台故事：TW$P 的定位與敘事','docs/平台故事 定位與敘事.md'],['TW$P Philosophy & Framework','docs/philosophy-and-framework.md']]},

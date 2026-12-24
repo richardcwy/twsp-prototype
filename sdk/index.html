@@ -54,6 +54,7 @@ summary code{font-weight:600}summary span{color:var(--ink2);margin-left:8px}
 .chip{display:inline-block;font-size:12px;font-weight:600;line-height:22px;padding:0 8px;border-radius:6px;background:var(--soft);color:var(--ink2);margin:0!important}
 .chip.ok{background:#E5F4EC;color:#17693F}
 ol,ul{padding-left:1.4em;color:var(--ink2);max-width:46em}li{margin:4px 0}
+.pic{overflow-x:auto}.pic img{display:block;width:100%;height:auto;min-width:1000px;border-radius:12px}
 .foot{font-size:13px;color:var(--muted);max-width:none}
 footer{padding:24px 0 48px;color:var(--muted);font-size:13px}
 @media(max-width:800px){.bar,main{padding:0 16px}.sec div{padding:0 8px}h1{font-size:26px;margin-top:24px}.run{grid-template-columns:minmax(0,1fr)}textarea{font-size:16px;line-height:1.5;border-radius:0}.out{border-left:0;border-top:1px solid var(--line);border-radius:0}
@@ -63,7 +64,7 @@ footer{padding:24px 0 48px;color:var(--muted);font-size:13px}
 </head>
 <body>
 <header class="top"><div class="bar"><span class="logo" aria-hidden="true">TW$P</span><b>TW$P SDK</b><a href="https://richardcwy.github.io/twsp-prototype/">回到介面設計方案</a></div></header>
-<nav class="sec" aria-label="本頁章節"><div><a href="#try">試跑</a><a href="#modules">模組</a><a href="#install">怎麼接</a><a href="#ai">給 AI 用</a><a href="#decisions">設計決定</a><a href="#open">待決定</a><a href="#sources">出處</a></div></nav>
+<nav class="sec" aria-label="本頁章節"><div><a href="#try">試跑</a><a href="#arch">架構</a><a href="#modules">模組</a><a href="#install">怎麼接</a><a href="#ai">給 AI 用</a><a href="#decisions">設計決定</a><a href="#open">待決定</a><a href="#sources">出處</a></div></nav>
 <main>
 <h1>一個套件，接上 TW$P 的共用能力</h1>
 <p>登入、權限、通知、行事曆、自動化與 widget 都收在 <code>@twsp/sdk</code>。v0.1 是討論稿：介面已經寫成 TypeScript，並附一份可以執行的 mock。它不連任何真實系統，人名、部門與數字都是示意。</p>
@@ -77,6 +78,16 @@ footer{padding:24px 0 48px;color:var(--muted);font-size:13px}
 <div class="act"><button class="go" id="go">執行</button><button id="reset">還原範例</button></div></div>
 <div class="out" aria-live="polite"><h3>輸出</h3><pre id="out">載入中…</pre><h3>平台留下的紀錄</h3><table class="audit"><tbody id="audit"></tbody></table></div></div>
 </div>
+
+<h2 id="arch">架構與分工</h2>
+<p>開發者使用的東西統稱 SDK，內部依能力分成五段，每個團隊負責一整欄，從 SDK 到背後的平台服務。下一版會照這個切法改；v0.1 的程式仍是單一套件。[6]</p>
+<div class="card pic"><img src="architecture.svg" width="1600" height="1004" alt="架構圖。左右五段：身分與權限 iam、前端框架 shell、Widget widget、通知 notify、Hooks automation；上下依序為服務、SDK、API 閘道、平台服務與底座。橫跨五段的 core 負責團隊待指定。其他四段都要先有 iam。"></div>
+<p class="foot">窄螢幕可左右捲動，或<a href="architecture.svg">單獨打開架構圖</a>。團隊名稱為代稱，切分為建議，尚未定案。</p>
+<ul>
+<li><b>身分與權限最先交付介面。</b>其他四段都要先有它；介面與 mock 先定，各團隊就能同時開工。</li>
+<li><b><code>core</code> 要有人負責。</b>應用清單、錯誤格式與版本橫跨五段，沒有人管，就會變成五套 SDK。</li>
+<li><b>兩個交界要先講清楚。</b>前端框架管怎麼載入、放在哪裡，widget 管資料長什麼樣子；通知送給人，Hooks 觸發程式。</li>
+</ul>
 
 <h2 id="modules">模組</h2>
 <p>展開可以看完整介面，內容直接讀自 <a href="src/types.ts">src/types.ts</a>。時間沿用專案文件的建議排程，尚未定案。[1][2]</p>
@@ -111,7 +122,7 @@ return &lt;button disabled={!allowed} title={message}&gt;下載停電區域圖&l
 <h2 id="decisions">這一版做的設計決定</h2>
 <p>都是建議，歡迎推翻。</p>
 <ol>
-<li><b>收成一個套件、四個入口。</b>先前草案分成登入、權限判斷、目錄與群組三個套件；[2] 改成一個，是為了讓人與 AI 都只有一個地方要找。內部仍分模組，可以分批交付。</li>
+<li><b>收成一個套件、四個入口（下一版會改）。</b>先前草案分成登入、權限判斷、目錄與群組三個套件；[2] v0.1 收成一個，讓人與 AI 都只有一個地方要找。討論後改為對外統稱 SDK、內部依能力分五段，見<a href="#arch">架構與分工</a>。</li>
 <li><b>權限判斷收 session，不收 user。</b>網路與裝置會改變結果，[3] 只傳使用者就少了一半的資訊。session 只能由 <code>auth.verify()</code> 產生。</li>
 <li><b>判斷結果不只准或不准。</b>回傳原因、可以直接顯示的說明，以及浮水印、只能預覽等附帶條件。</li>
 <li><b>發給部門或全員時，必須指明是誰發的。</b>否則服務可以用自己的身分繞過發布者的管理範圍。</li>
@@ -122,7 +133,8 @@ return &lt;button disabled={!allowed} title={message}&gt;下載停電區域圖&l
 <h2 id="open">待決定</h2>
 <div class="card"><table class="stack"><thead><tr><th scope="col">問題</th><th scope="col">要問誰</th><th scope="col">影響</th></tr></thead><tbody>
 <tr><td>後端先支援哪一種語言？v0.1 用 TypeScript 寫介面，不代表已選定</td><td data-l="要問誰">各服務團隊、J</td><td data-l="影響">正式版的第一個實作</td></tr>
-<tr><td>三個套件合併成一個，是否同意？</td><td data-l="要問誰">J、SP</td><td data-l="影響">版本與維護方式</td></tr>
+<tr><td><code>core</code> 由誰負責？</td><td data-l="要問誰">SP 與各主管</td><td data-l="影響">五段能否維持同一套版本與格式</td></tr>
+<tr><td>五段與 API 閘道各由哪個團隊負責？</td><td data-l="要問誰">SP 與各主管</td><td data-l="影響">交付順序與交界</td></tr>
 <tr><td>依部門發送的資料來源與即時更新</td><td data-l="要問誰">GAM 團隊</td><td data-l="影響"><code>directory</code>、<code>notify</code></td></tr>
 <tr><td>桌面 IM 能否提供系統通知接口？</td><td data-l="要問誰">IM 團隊</td><td data-l="影響"><code>notify</code></td></tr>
 <tr><td>授權結果可以快取多久？v0.1 不快取</td><td data-l="要問誰">資安單位</td><td data-l="影響"><code>authz</code></td></tr>
@@ -136,6 +148,7 @@ return &lt;button disabled={!allowed} title={message}&gt;下載停電區域圖&l
 <li>〈公告服務權限情境〉，<code>notes/公告服務權限情境.md</code>，第三節：情境表。mock 的授權規則與測試都依這張表。行事曆的「忙碌」規則見〈行事曆服務權限情境〉第三節。</li>
 <li>〈能力 4 開放 API〉，<code>notes/能力 4 開放 API 安全閘道與共同貢獻.md</code>；IETF，<a href="https://www.rfc-editor.org/rfc/rfc9457.html">RFC 9457</a>。</li>
 <li>〈能力 4-2 Hooks〉，<code>notes/能力 4-2 Hooks 可掛載的自動化機制.md</code>，第三、五、七節：四個出口、無限迴圈、命名。</li>
+<li>〈SDK 架構：上下分層，左右分團隊〉，<code>notes/SDK 架構 分層與團隊切分.md</code>。五段切分由 Richard 於 2026-12-24 提出，套件名稱與交界為建議。</li>
 </ol>
 <footer>v0.1 討論稿，2026-12-24。畫面中的人名與數字皆為示意。</footer>
 </main>
