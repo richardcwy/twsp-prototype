@@ -1,4 +1,5 @@
 var LOG=[
+ {v:'2026.12.25-1',t:'2026-12-25 10:42',topic:'backlog',title:'Backlog 新增 B-02 當班的人',added:[],changed:['s-backlog'],note:'公告、通知與戰情群組要能找到現在當班的人。列出用途、兩種做法、兩條規則與評估前要回答的問題；尚未決定要不要做。'},
  {v:'2026.12.24-22',t:'2026-12-24 15:05',topic:'weekly',title:'週會：行事曆匯入 Outlook／Teams，widget 嵌進文件',added:[],changed:['s-weekly-20261228'],note:'會議仍在 Outlook／Teams 建立，匯進 TW$P 後和公告時段、待辦到期日放在同一份行事曆上看。新增延伸概念：同一個 widget 也能嵌進文件，來源與檢視可設定，讀者只看到有權看的項目。'},
  {v:'2026.12.24-21',t:'2026-12-24 15:03',topic:'sdk',title:'SDK：權限要附上用途',added:[],changed:[],note:'defineApp 的 scopes 改為「權限＋用途」，用途就是使用者看到的文字，沒寫會當場報錯。既有畫面沒有改動。'},
  {v:'2026.12.24-20',t:'2026-12-24 14:47',topic:'sdk',title:'能力 3 改名為「應用/服務平台」；SDK 清單採用服務資訊的欄位',added:[],changed:['s-philosophy'],note:'平台哲學第 3 項由「應用平台／應用框架」改名。SDK 的 defineApp 改填單位代碼、至少兩位維護者、支援窗口與一句話說明，和服務註冊用同一份，寫錯當場報錯。'},

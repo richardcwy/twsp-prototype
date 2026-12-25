@@ -4,8 +4,8 @@
 <h1>Backlog：未確認的想法與需求</h1>
 <p class="lead">有人提過、值得記下來的想法都收在這裡。列在這裡不代表要做，也不代表排進時程。</p>
 
-<section class="card" aria-labelledby="bl-a"><div class="hd"><h2 id="bl-a">清單</h2><span class="tag n">目前 1 項</span></div>
-<div class="tw"><table><thead><tr><th scope="col">編號</th><th scope="col">想法或需求</th><th scope="col">相關能力</th><th scope="col">提出日期</th><th scope="col">狀態</th></tr></thead><tbody><tr><th scope="row">B-01</th><td>類似 Airtable 的多維表格服務</td><td>5 共用服務、1-4 授權、4-2 Hooks、5-5 流程與表單</td><td>2026-12-24</td><td><span class="tag o">待評估</span></td></tr></tbody></table></div>
+<section class="card" aria-labelledby="bl-a"><div class="hd"><h2 id="bl-a">清單</h2><span class="tag n">目前 2 項</span></div>
+<div class="tw"><table><thead><tr><th scope="col">編號</th><th scope="col">想法或需求</th><th scope="col">相關能力</th><th scope="col">提出日期</th><th scope="col">狀態</th></tr></thead><tbody><tr><th scope="row">B-01</th><td>類似 Airtable 的多維表格服務</td><td>5 共用服務、1-4 授權、4-2 Hooks、5-5 流程與表單</td><td>2026-12-24</td><td><span class="tag o">待評估</span></td></tr><tr><th scope="row">B-02</th><td>當班的人：依班表找到現在該找誰</td><td>1-3 群組、5-1 通知、5-7 公告、5-8 行事曆、12 支援</td><td>2026-12-24</td><td><span class="tag o">待評估</span></td></tr></tbody></table></div>
 <p class="p">狀態有四種：待評估、評估中、已採納、不做。已採納與不做的項目也留在清單裡，方便日後查原因。</p></section>
 
 <section class="card" aria-labelledby="bl-b"><div class="hd"><h2 id="bl-b">B-01 類似 Airtable 的多維表格服務</h2><span class="tag o">初步整理，尚未確認</span></div>
@@ -17,6 +17,17 @@
 </div>
 <h3>放進 TW$P 的樣子</h3><ul><li>資料庫 → 資料表 → 紀錄，由<a href="#s-sharedgroup">共用群組</a>啟用，也能開在頻道分頁</li><li>紀錄異動接 Hooks，要核准送<a href="#s-approval">簽核</a>，要人做事就建<a href="#s-task">待辦</a></li><li>行事曆與待辦的資料可以引用進來看，不複製，權限由來源服務判斷</li></ul>
 <h3>評估前要回答</h3><ol><li>有哪些真實需求？先收集 3 到 5 張部門正在用的 Excel。</li><li>自建，還是採用現成產品？</li><li>和表單引擎的分界在哪裡？</li><li>何時做？建議排在 IAM 與 Hooks 之後。</li></ol></section>
+
+<section class="card" aria-labelledby="bl-d"><div class="hd"><h2 id="bl-d">B-02 當班的人：依班表找到現在該找誰</h2><span class="tag o">初步整理，尚未確認</span></div>
+<p class="p"><b>缺口：</b>現場要「交接不漏資訊」，戰情群組要顯示目前值班與下一班，但值班表從哪裡來還沒有定。</p>
+<p class="p"><b>建議定位：</b>平台要能回答「現在是誰當班」，不是做一套排班系統。班表仍由既有系統或單位維護，TW$P 只讀取。</p>
+<div class="two">
+<div><h3>可以用在哪裡</h3><ul><li><a href="#s-announce">公告</a>與通知：只發給現在當班的人</li><li><a href="#s-chat">戰情群組</a>：目前值班與下一班由班表帶出</li><li>聊天：@當班就找得到人</li><li>交接：未結的待辦與還沒確認的公告，列給下一班</li></ul></div>
+<div><h3>兩條規則（建議）</h3><ul><li>當班決定通知誰，不決定誰有權限；下班就收回權限，交接會做不下去</li><li>沒有人當班或查不到班表時，要有備援對象，不能無聲漏掉</li></ul></div>
+</div>
+<h3>兩種做法</h3>
+<div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">A. GAM 提供當班群組</th><th scope="col">B. 送出當下查班表（建議先評估）</th></tr></thead><tbody><tr><th scope="row">怎麼運作</th><td>成員隨班表自動加入、移出</td><td>GAM 只管輪班團隊有誰，送出時再問班表現在是誰</td></tr><tr><th scope="row">代價</th><td>每次換班都有大量異動，更新太慢就會找錯人</td><td>要有共用的查詢介面，班表來源也要夠穩定</td></tr></tbody></table></div>
+<h3>評估前要回答</h3><ol><li>班表現在放在哪些系統？由誰維護？</li><li>臨時換班、代班多久會反映到系統？</li><li>GAM 能不能支援依班表變動的群組？</li><li>班表屬於個人出勤資料，顯示到什麼程度需要人資同意？</li><li>何時做？先看桌面版的公告與戰情群組。</li></ol></section>
 
 <section class="card" aria-labelledby="bl-c"><h2 id="bl-c">和其他頁面的分工</h2>
 <div class="tw"><table><thead><tr><th scope="col">放哪裡</th><th scope="col">收什麼</th></tr></thead><tbody><tr><th scope="row">Backlog</th><td>還沒決定要不要做的想法與需求</td></tr><tr><th scope="row"><a href="#s-philosophy">平台哲學</a></th><td>已列入平台能力；做法還沒定的，記在文件的待決定事項</td></tr><tr><th scope="row"><a href="#s-onboarding">Roadmap</a></th><td>已經決定要做、正在排順序的項目</td></tr></tbody></table></div></section>
